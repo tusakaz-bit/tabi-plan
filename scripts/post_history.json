@@ -1,5 +1,35 @@
 [
   {
+    "hotelNo": null,
+    "hotelName": "ホテルマイステイズ福岡天神南",
+    "postedAt": "2026-11-30T03:21:49.801Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ｈｏｔｅｌ　ＧＯＣＯ　ｓｔａｙ　京都四条河原町",
+    "postedAt": "2026-11-30T03:21:39.828Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "京都山科　ホテル山楽",
+    "postedAt": "2026-11-30T03:21:17.018Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルアマネク新宿歌舞伎町",
+    "postedAt": "2026-11-30T03:20:56.690Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "磯部温泉　雀のお宿　磯部館",
+    "postedAt": "2026-11-30T03:20:35.433Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 75325,
     "hotelName": "天然温泉　御所の湯　スーパーホテル京都・四条河原町",
     "postedAt": "2026-11-30T03:16:40.643Z",
