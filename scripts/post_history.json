@@ -1,5 +1,41 @@
 [
   {
+    "hotelNo": null,
+    "hotelName": "ホテルベルマーレ",
+    "postedAt": "2026-12-01T10:39:25.991Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "四万温泉　豊島屋",
+    "postedAt": "2026-12-01T10:39:25.991Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "デュークスホテル中洲",
+    "postedAt": "2026-12-01T10:39:10.719Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "バウンシー・バイ・リーガ　福岡博多（リーガロイヤルホテルグループ）（２０２６年９月１日オープン）",
+    "postedAt": "2026-12-01T10:38:50.205Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "変なホテルプレミア京都　五条烏丸（旧ウォーターマークホテル京都）",
+    "postedAt": "2026-12-01T10:38:28.364Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "三井ガーデンホテル京都河原町浄教寺",
+    "postedAt": "2026-12-01T10:38:08.332Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 1753,
     "hotelName": "からすま京都ホテル",
     "postedAt": "2026-12-01T10:34:23.351Z",
