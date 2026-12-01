@@ -1,5 +1,11 @@
 [
   {
+    "hotelNo": 1753,
+    "hotelName": "からすま京都ホテル",
+    "postedAt": "2026-12-01T10:34:23.351Z",
+    "category": "pickup"
+  },
+  {
     "hotelNo": null,
     "hotelName": "ホテルマイステイズ福岡天神南",
     "postedAt": "2026-11-30T03:21:49.801Z",
