@@ -449,9 +449,24 @@ async function run() {
         </section>`;
         }
 
+        // 英語版都市ページが存在する場合は相互 hreflang と専用言語切替リンクを出力
+        const citiesEnPath = path.join(__dirname, '../data/cities_en.json');
+        let citiesEn = {};
+        if (fs.existsSync(citiesEnPath)) {
+            try { citiesEn = JSON.parse(fs.readFileSync(citiesEnPath, 'utf8')); } catch (e) {}
+        }
+        const hasEnCity = Boolean(citiesEn[city.en]);
+        const hreflangTags = hasEnCity
+            ? `<link rel="alternate" hreflang="ja" href="https://tabi-plan.org/${city.en}/">\n    <link rel="alternate" hreflang="en" href="https://tabi-plan.org/en/${city.en}/">\n    <link rel="alternate" hreflang="x-default" href="https://tabi-plan.org/en/${city.en}/">`
+            : '';
+        const enSwitchHref = hasEnCity ? `../en/${city.en}/` : '../en/';
+        const enSwitchLink = `<a href="${enSwitchHref}" hreflang="en" style="padding: 0.2rem 0.55rem; border: 1px solid rgba(255,255,255,0.4); border-radius: 4px; font-size: 0.8rem;" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>`;
+
         const data = {
             '{{CITY_NAME}}': city.name,
             '{{CITY_EN}}': city.en,
+            '{{HREFLANG_TAGS}}': hreflangTags,
+            '{{EN_SWITCH_LINK}}': enSwitchLink,
             '{{HERO_BG_IMAGE}}': city.bgImage,
             '{{OG_IMAGE}}': `https://tabi-plan.org/${CITY_BG_FILENAME[city.en]}`,
             '{{PAGE_TITLE}}': pageTitle,

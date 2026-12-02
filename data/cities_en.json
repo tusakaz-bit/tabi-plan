@@ -1,0 +1,36 @@
+{
+  "fukuoka": {
+    "slug": "fukuoka",
+    "name_en": "Fukuoka",
+    "ja_path": "/fukuoka/",
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Fukuoka near Hakata Station & Tenjin (2026) | TABI-PLAN",
+      "meta_description": "Discover the best clean, safe, and high-value hotels in Fukuoka near Hakata Station and Tenjin. Handpicked stays for solo female travelers, families, and budget trips.",
+      "og_image": "https://tabi-plan.org/bg_fukuoka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Fukuoka near Hakata Station & Tenjin",
+      "subtitle": "Clean, safe, and transit-friendly stays curated for international travelers visiting Kyushu's vibrant gateway.",
+      "bg_image": "/bg_fukuoka_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Why Fukuoka is One of Japan's Easiest Cities for Airport-to-Hotel Access",
+        "body_html": "<p>Fukuoka Airport is uniquely located just <strong>5 minutes by subway from Hakata Station</strong> and 11 minutes from Tenjin. Staying near Hakata or Nakasu-Kawabata means you can drop your luggage within 20 minutes of clearing customs and head straight out for tonkotsu ramen and yatai street food.</p>"
+      },
+      {
+        "heading": "Choosing the Right Area: Hakata vs. Tenjin vs. Nakasu",
+        "body_html": "<ul><li><strong>Hakata Station Area:</strong> Best for JR Kyushu Rail Pass holders, Shinkansen day trips, and budget-friendly business hotels.</li><li><strong>Nakasu-Kawabata:</strong> Sits halfway between Hakata and Tenjin, offering riverfront charm, yatai stalls, and quick subway transfers.</li><li><strong>Tenjin Area:</strong> Ideal for shopping, nightlife, and stylish boutique stays.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Best Hotels for Female Solo Travelers in Fukuoka",
+        "url": "/en/guides/fukuoka-solo-female-travel-hotels/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-02"
+  }
+}

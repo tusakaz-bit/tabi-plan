@@ -3,6 +3,7 @@
   "name": "tabi-plan",
   "compatibility_date": "2026-05-06",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "html_handling": "auto-trailing-slash"
   }
 }

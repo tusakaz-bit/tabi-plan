@@ -1,0 +1,83 @@
+{
+  "fukuoka-resol-trinity-hakata": {
+    "id": "fukuoka-resol-trinity-hakata",
+    "city": "fukuoka",
+    "name_en": "Hotel Resol Trinity Hakata",
+    "area": "Nakasu-Kawabata / Between Hakata & Tenjin",
+    "station": "Nakasu-Kawabata Subway Station",
+    "walk_minutes": 1,
+    "targets": [
+      "Solo Female",
+      "Business",
+      "Couples"
+    ],
+    "highlights": [
+      "1 min walk from Subway (Direct from Fukuoka Airport)",
+      "Top-floor public bath & relaxing lounge",
+      "Ladies-only floor with elevator keycard security",
+      "Easy walking access to Nakasu food stalls & Tenjin"
+    ],
+    "description_en": "Located just a 1-minute walk from Nakasu-Kawabata Station (only 9 minutes by subway from Fukuoka Airport), Hotel Resol Trinity Hakata combines hotel-grade security with serene Japanese hospitality. Guests love the top-floor communal bath, spacious bathrooms, and quiet rooms right next to Fukuoka's famous dining districts.",
+    "price_from_jpy": 12000,
+    "price_from_usd": 80,
+    "rating": 4.5,
+    "review_count": 1850,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "fukuoka-blossom-hakata-premier": {
+    "id": "fukuoka-blossom-hakata-premier",
+    "city": "fukuoka",
+    "name_en": "THE BLOSSOM HAKATA Premier",
+    "area": "Hakata Station Area",
+    "station": "JR Hakata Station (Hakata Exit)",
+    "walk_minutes": 7,
+    "targets": [
+      "Family",
+      "Couples",
+      "Luxury Value"
+    ],
+    "highlights": [
+      "7 min walk from JR Hakata Shinkansen Station",
+      "Japanese-style public bath & sauna",
+      "Spacious family-friendly rooms with Hakata-ori textile design",
+      "24-hour multilingual front desk & luggage storage"
+    ],
+    "description_en": "A refined urban retreat operated by JR Kyushu, THE BLOSSOM HAKATA Premier is ideal for families and travelers catching early Shinkansen trains. Enjoy authentic Hakata craft interiors, a spacious public bath with sauna, and effortless access to Canal City Hakata.",
+    "price_from_jpy": 18500,
+    "price_from_usd": 123,
+    "rating": 4.6,
+    "review_count": 1420,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "fukuoka-hakata-green-annex": {
+    "id": "fukuoka-hakata-green-annex",
+    "city": "fukuoka",
+    "name_en": "Hakata Green Hotel Annex",
+    "area": "Hakata Station Chikushi Exit",
+    "station": "JR Hakata Station (Chikushi Exit)",
+    "walk_minutes": 1,
+    "targets": [
+      "Budget",
+      "Solo Travel",
+      "Transit"
+    ],
+    "highlights": [
+      "1 min walk from JR Hakata Station Chikushi Exit",
+      "13:00 early check-in & 12:00 late check-out",
+      "Clean, practical rooms at budget-friendly rates",
+      "Convenience store & ramen street right outside"
+    ],
+    "description_en": "Unbeatable convenience just steps from JR Hakata Station's Chikushi Exit. Hakata Green Hotel Annex is a favorite among budget-conscious solo travelers and rail pass holders thanks to its generous check-in/out hours, spotless rooms, and unbeatable transit access.",
+    "price_from_jpy": 8500,
+    "price_from_usd": 57,
+    "rating": 4.2,
+    "review_count": 2950,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "",
+    "rakuten_en_url": ""
+  }
+}

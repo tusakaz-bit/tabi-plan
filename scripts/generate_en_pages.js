@@ -5,8 +5,15 @@ const BASE_URL = 'https://tabi-plan.org';
 const PUBLIC_ROOT = path.resolve(__dirname, '..');
 const EN_OUTPUT_ROOT = path.join(PUBLIC_ROOT, 'en');
 const SITEMAP_PATH = path.join(PUBLIC_ROOT, 'sitemap.xml');
+
+// 既存の特集ガイド用JSON（互換維持）
 const EN_HOTELS_PATH = path.join(__dirname, 'en_hotels.json');
 const EN_GUIDES_PATH = path.join(__dirname, 'en_guides_config.json');
+
+// 新設：英語版都市別ガイド・ホテル専用データ（data/ 配下）
+const DATA_HOTELS_EN_PATH = path.join(PUBLIC_ROOT, 'data/hotels_en.json');
+const DATA_CITIES_EN_PATH = path.join(PUBLIC_ROOT, 'data/cities_en.json');
+
 const EN_GUIDE_TEMPLATE_PATH = path.join(__dirname, 'themes/en_guide_template.html');
 const HEADER_EN_PATH = path.join(__dirname, 'themes/partials/header_en.html');
 const FOOTER_EN_PATH = path.join(__dirname, 'themes/partials/footer_en.html');
@@ -16,28 +23,40 @@ const FOOTER_EN_PATH = path.join(__dirname, 'themes/partials/footer_en.html');
  */
 const OTA_BUTTON_STYLES = {
     booking: {
-        label: 'Check Booking.com',
+        label: 'Check on Booking.com',
         bgColor: '#003580',
         textColor: '#ffffff',
+        border: 'none',
         icon: 'fa-solid fa-hotel'
     },
     agoda: {
-        label: 'Check Agoda',
+        label: 'Check on Agoda',
         bgColor: '#E12D2D',
         textColor: '#ffffff',
+        border: 'none',
+        isPrimary: true,
         icon: 'fa-solid fa-tag'
     },
+    tripcom: {
+        label: 'Check on Trip.com',
+        bgColor: '#eff6ff',
+        textColor: '#1d4ed8',
+        border: '1.5px solid #287DFA',
+        icon: 'fa-solid fa-suitcase-rolling'
+    },
+    rakuten_en: {
+        label: 'Check on Rakuten Travel',
+        bgColor: '#fff1f2',
+        textColor: '#be123c',
+        border: '1.5px solid #BF0000',
+        icon: 'fa-solid fa-torii-gate'
+    },
     expedia: {
-        label: 'Check Expedia',
+        label: 'Check on Expedia',
         bgColor: '#00355F',
         textColor: '#FFCB00',
+        border: 'none',
         icon: 'fa-solid fa-plane-departure'
-    },
-    tripcom: {
-        label: 'Check Trip.com',
-        bgColor: '#287DFA',
-        textColor: '#ffffff',
-        icon: 'fa-solid fa-suitcase-rolling'
     }
 };
 
@@ -64,9 +83,9 @@ function loadEnPartials() {
 }
 
 /**
- * 英語ページ用の canonical および hreflang メタタグを生成する
- * - jaEquivalentPath が存在する場合: hreflang="ja", hreflang="en", canonical を出力
- * - jaEquivalentPath が null または空の場合: 自己参照 canonical のみを出力（hreflangは出力しない）
+ * 英語ページ用の canonical および hreflang（ja / en / x-default）メタタグを生成する
+ * - jaEquivalentPath が存在する場合: canonical + hreflang="ja" + hreflang="en" + hreflang="x-default"
+ * - jaEquivalentPath が null または空の場合: 自己参照 canonical のみを出力
  */
 function buildEnSeoMetaTags(enPath, jaEquivalentPath) {
     const normalizedEnPath = normalizeUrlPath(enPath);
@@ -82,6 +101,7 @@ function buildEnSeoMetaTags(enPath, jaEquivalentPath) {
 
         tags.push(`<link rel="alternate" hreflang="ja" href="${jaUrl}">`);
         tags.push(`<link rel="alternate" hreflang="en" href="${canonicalUrl}">`);
+        tags.push(`<link rel="alternate" hreflang="x-default" href="${canonicalUrl}">`);
     }
 
     return {
@@ -148,56 +168,69 @@ function renderEnPage({ enPath, jaEquivalentPath, title, metaDescription, ogImag
 }
 
 /**
- * enabled: true かつ有効なURLを持つOTAボタンHTMLを生成する
+ * OTAボタン配列からHTMLを生成する共通ヘルパー
+ * @param {Array<{provider: string, url: string}>} linkEntries
  */
-function renderOtaButtons(otaLinks) {
-    if (!otaLinks || typeof otaLinks !== 'object') return '';
-
-    const buttonsHtml = Object.entries(otaLinks)
-        .filter(([, config]) => {
-            return config && config.enabled === true && typeof config.url === 'string' && config.url.trim() !== '';
-        })
-        .map(([provider, config]) => {
-            const style = OTA_BUTTON_STYLES[provider] || {
-                label: `Check ${provider}`,
-                bgColor: '#334155',
-                textColor: '#ffffff',
-                icon: 'fa-solid fa-arrow-up-right-from-square'
-            };
-
-            return `
-                <a href="${config.url}"
-                   target="_blank"
-                   rel="sponsored noopener noreferrer"
-                   style="flex: 1 1 180px; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 46px; padding: 0.7rem 1rem; background-color: ${style.bgColor}; color: ${style.textColor}; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,0.12); transition: opacity 0.2s;">
-                    <i class="${style.icon}"></i>
-                    <span>${style.label}</span>
-                    <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem; opacity: 0.85;"></i>
-                </a>`;
-        })
-        .join('');
-
-    if (!buttonsHtml) {
+function renderOtaButtonList(linkEntries) {
+    const validLinks = (linkEntries || []).filter(item => item && typeof item.url === 'string' && item.url.trim() !== '');
+    if (validLinks.length === 0) {
         return `<p style="font-size: 0.85rem; color: #64748b; margin: 1rem 0 0;">Availability links updating soon.</p>`;
     }
+
+    const buttonsHtml = validLinks.map(({ provider, url }) => {
+        const style = OTA_BUTTON_STYLES[provider] || {
+            label: `Check on ${provider}`,
+            bgColor: '#334155',
+            textColor: '#ffffff',
+            border: 'none',
+            icon: 'fa-solid fa-arrow-up-right-from-square'
+        };
+
+        const shadow = style.isPrimary
+            ? '0 4px 12px rgba(225, 45, 45, 0.28)'
+            : '0 2px 6px rgba(15, 23, 42, 0.08)';
+
+        return `
+            <a href="${url}"
+               rel="nofollow sponsored noopener"
+               target="_blank"
+               style="flex: 1 1 170px; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 46px; padding: 0.7rem 1rem; background-color: ${style.bgColor}; color: ${style.textColor}; border: ${style.border || 'none'}; border-radius: 8px; font-weight: 700; font-size: 0.9rem; text-decoration: none; box-shadow: ${shadow}; transition: opacity 0.2s;">
+                <i class="${style.icon}"></i>
+                <span>${style.label}</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.72rem; opacity: 0.85;"></i>
+            </a>`;
+    }).join('');
 
     return `
         <div class="en-ota-buttons" style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem;">
             ${buttonsHtml}
-        </div>`;
+        </div>
+        <p style="font-size: 0.78rem; color: #64748b; margin: 0.65rem 0 0; line-height: 1.45;">
+            Prices and availability vary by date. Clicking will redirect to our partner booking site.
+        </p>`;
 }
 
 /**
- * 1件分の英語ホテルカードHTMLを生成する
+ * enabled: true かつ有効なURLを持つOTAボタンHTMLを生成する（特集ガイド用）
+ */
+function renderOtaButtons(otaLinks) {
+    if (!otaLinks || typeof otaLinks !== 'object') return '';
+    const entries = Object.entries(otaLinks)
+        .filter(([, cfg]) => cfg && cfg.enabled === true && typeof cfg.url === 'string' && cfg.url.trim() !== '')
+        .map(([provider, cfg]) => ({ provider, url: cfg.url }));
+    return renderOtaButtonList(entries);
+}
+
+/**
+ * 1件分の英語ホテルカードHTMLを生成する（en_hotels.json スキーマ用・画像非使用スペック比較UI）
  */
 function renderHotelCard(hotel) {
     const en = hotel.en || {};
     const rating = hotel.rating || {};
-    const media = hotel.media || {};
     const priceEst = en.priceEstimate || {};
 
     const highlightsHtml = Array.isArray(en.highlights) && en.highlights.length > 0
-        ? `<div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.75rem 0;">
+        ? `<div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.85rem 0;">
             ${en.highlights.map(tag => `<span style="background: rgba(144, 180, 206, 0.18); color: #1e293b; font-size: 0.78rem; font-weight: 600; padding: 0.25rem 0.6rem; border-radius: 999px;">${tag}</span>`).join('')}
            </div>`
         : '';
@@ -216,40 +249,108 @@ function renderHotelCard(hotel) {
            </div>`
         : '';
 
-    const imageHtml = media.imagePath
-        ? `<div style="width: 100%; height: 220px; overflow: hidden; border-radius: 12px 12px 0 0; background: #e2e8f0;">
-            <img src="${media.imagePath}" alt="${media.imageAlt || en.name || 'Hotel photo'}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-           </div>`
-        : '';
-
     const otaButtonsHtml = renderOtaButtons(hotel.otaLinks);
 
     return `
-        <article class="glass-container en-hotel-card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; text-align: left;">
-            ${imageHtml}
-            <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem;">
-                    <span style="font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #3b82f6;">
-                        <i class="fa-solid fa-location-dot"></i> ${hotel.area || hotel.city || 'Japan'}
-                    </span>
-                    ${ratingHtml}
-                </div>
+        <article class="glass-container en-hotel-card" style="padding: 1.5rem; border-top: 4px solid #3b82f6; display: flex; flex-direction: column; text-align: left;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.65rem;">
+                <span style="font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; background: #eff6ff; padding: 0.25rem 0.6rem; border-radius: 6px;">
+                    <i class="fa-solid fa-location-dot"></i> ${hotel.area || hotel.city || 'Japan'}
+                </span>
+                ${ratingHtml}
+            </div>
 
-                <h3 style="font-size: 1.25rem; font-weight: 800; color: #0f172a; margin: 0 0 0.4rem; line-height: 1.35;">
-                    ${en.name || hotel.id}
-                </h3>
+            <h3 style="font-size: 1.28rem; font-weight: 800; color: #0f172a; margin: 0 0 0.45rem; line-height: 1.35;">
+                ${en.name || hotel.id}
+            </h3>
 
-                ${en.catchcopy ? `<p style="font-size: 0.9rem; font-weight: 600; color: #334155; margin: 0 0 0.75rem; line-height: 1.5;">${en.catchcopy}</p>` : ''}
+            ${en.catchcopy ? `<p style="font-size: 0.9rem; font-weight: 600; color: #334155; margin: 0 0 0.75rem; line-height: 1.5;">${en.catchcopy}</p>` : ''}
 
-                ${en.access ? `<p style="font-size: 0.85rem; color: #475569; margin: 0 0 0.5rem;"><i class="fa-solid fa-train" style="color: #90B4CE;"></i> ${en.access}</p>` : ''}
-
+            <div style="background: rgba(248, 250, 252, 0.9); border: 1px solid rgba(148, 163, 184, 0.25); border-radius: 8px; padding: 0.75rem 0.9rem; margin-bottom: 0.75rem; display: flex; flex-direction: column; gap: 0.35rem;">
+                ${en.access ? `<div style="font-size: 0.85rem; font-weight: 600; color: #0f172a;"><i class="fa-solid fa-train" style="color: #0284c7; margin-right: 0.35rem;"></i> ${en.access}</div>` : ''}
                 ${priceHtml}
-                ${highlightsHtml}
+            </div>
 
-                <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin: 0.75rem 0 0; flex: 1;">
-                    ${en.description || ''}
-                </p>
+            ${highlightsHtml}
 
+            <p style="font-size: 0.94rem; color: #334155; line-height: 1.7; margin: 0.4rem 0 0; flex: 1;">
+                ${en.description || ''}
+            </p>
+
+            ${otaButtonsHtml}
+        </article>`;
+}
+
+/**
+ * data/hotels_en.json スキーマ用の英語都市別ホテルカードHTMLを生成する
+ * - 画像は一切使用せず、タイポグラフィ・駅徒歩・エリアバッジ・スペック比較UIで構成
+ * - agoda_url / tripcom_url / rakuten_en_url の差し替えで自動反映
+ */
+function renderCityHotelCard(hotel) {
+    const targetsHtml = Array.isArray(hotel.targets) && hotel.targets.length > 0
+        ? `<div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.65rem;">
+            ${hotel.targets.map(t => `<span style="background: #e0f2fe; color: #0369a1; font-size: 0.74rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 4px;">${t}</span>`).join('')}
+           </div>`
+        : '';
+
+    const highlightsHtml = Array.isArray(hotel.highlights) && hotel.highlights.length > 0
+        ? `<ul style="padding-left: 1.2rem; margin: 0.85rem 0; font-size: 0.88rem; color: #334155; line-height: 1.6;">
+            ${hotel.highlights.map(item => `<li style="margin-bottom: 0.25rem;">${item}</li>`).join('')}
+           </ul>`
+        : '';
+
+    const walkSpec = hotel.station && hotel.walk_minutes !== undefined
+        ? `<div style="font-size: 0.86rem; font-weight: 700; color: #0f172a;">
+            <i class="fa-solid fa-person-walking" style="color: #0284c7; margin-right: 0.35rem;"></i> ${hotel.walk_minutes} min walk from ${hotel.station}
+           </div>`
+        : '';
+
+    const priceSpec = hotel.price_from_jpy
+        ? `<div style="font-size: 0.95rem; font-weight: 800; color: #dc2626;">
+            Est. From ¥${Number(hotel.price_from_jpy).toLocaleString()}
+            ${hotel.price_from_usd ? `<span style="font-size: 0.82rem; color: #475569; font-weight: 500;"> (approx. $${hotel.price_from_usd}/night)</span>` : ''}
+           </div>`
+        : '';
+
+    const ratingHtml = hotel.rating
+        ? `<div style="font-size: 0.88rem; font-weight: 700; color: #d97706;">
+            <i class="fa-solid fa-star"></i> ${hotel.rating}
+            ${hotel.review_count ? `<span style="color: #64748b; font-weight: 400;">(${Number(hotel.review_count).toLocaleString()} reviews)</span>` : ''}
+           </div>`
+        : '';
+
+    const otaButtonsHtml = renderOtaButtonList([
+        { provider: 'agoda', url: hotel.agoda_url },
+        { provider: 'tripcom', url: hotel.tripcom_url },
+        { provider: 'rakuten_en', url: hotel.rakuten_en_url }
+    ]);
+
+    return `
+        <article class="glass-container en-hotel-card" style="padding: 1.5rem; border-top: 4px solid #0284c7; display: flex; flex-direction: column; text-align: left;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem;">
+                <span style="font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; background: #eff6ff; padding: 0.25rem 0.6rem; border-radius: 6px;">
+                    <i class="fa-solid fa-location-dot"></i> ${hotel.area || hotel.city}
+                </span>
+                ${ratingHtml}
+            </div>
+
+            ${targetsHtml}
+
+            <h3 style="font-size: 1.28rem; font-weight: 800; color: #0f172a; margin: 0 0 0.65rem; line-height: 1.35;">
+                ${hotel.name_en}
+            </h3>
+
+            <div style="background: rgba(248, 250, 252, 0.9); border: 1px solid rgba(148, 163, 184, 0.25); border-radius: 8px; padding: 0.75rem 0.9rem; margin-bottom: 0.75rem; display: flex; flex-direction: column; gap: 0.35rem;">
+                ${walkSpec}
+                ${priceSpec}
+            </div>
+
+            <p style="font-size: 0.92rem; color: #334155; line-height: 1.65; margin: 0;">
+                ${hotel.description_en || ''}
+            </p>
+
+            ${highlightsHtml}
+            <div style="margin-top: auto;">
                 ${otaButtonsHtml}
             </div>
         </article>`;
@@ -285,6 +386,39 @@ function buildEnGuidesGridHtml() {
 }
 
 /**
+ * トップページ（/en/）の都市別カードHTMLを生成する
+ * 公開済みの都市（data/cities_en.json に存在）は /en/[city]/ へ直接リンクする
+ */
+function buildEnDestinationsGridHtml() {
+    const citiesData = fs.existsSync(DATA_CITIES_EN_PATH)
+        ? JSON.parse(fs.readFileSync(DATA_CITIES_EN_PATH, 'utf8'))
+        : {};
+
+    const destinations = [
+        { slug: 'fukuoka', name: 'Fukuoka', areas: 'Hakata Station, Tenjin & Nakasu', fallbackHref: '/en/fukuoka/' },
+        { slug: 'tokyo', name: 'Tokyo', areas: 'Shinjuku, Shibuya, Tokyo Station & Akihabara', fallbackHref: '/en/guides/tokyo-clean-station-hotels/' },
+        { slug: 'kyoto', name: 'Kyoto', areas: 'Kyoto Station, Shijo-Kawaramachi & Gion', fallbackHref: '/en/guides/kyoto-central-value-hotels/' },
+        { slug: 'osaka', name: 'Osaka', areas: 'Namba, Shinsaibashi & Shin-Osaka', fallbackHref: '#guides' },
+        { slug: 'kanazawa', name: 'Kanazawa', areas: 'Kanazawa Station, Kenrokuen & Higashi Chaya', fallbackHref: '#guides' }
+    ];
+
+    return destinations.map(dest => {
+        const isPublishedCity = Boolean(citiesData[dest.slug]);
+        const href = isPublishedCity ? `/en/${dest.slug}/` : dest.fallbackHref;
+        const badge = isPublishedCity
+            ? `<span style="display: inline-block; margin-top: 0.6rem; font-size: 0.8rem; font-weight: 700; color: #0284c7;">Explore City Guide <i class="fa-solid fa-arrow-right"></i></span>`
+            : '';
+
+        return `
+            <a href="${href}" class="glass-container" style="padding: 1.25rem; text-decoration: none; color: inherit; text-align: left; display: block;">
+                <h3 style="margin: 0 0 0.35rem; color: #0f172a;">${dest.name}</h3>
+                <p style="margin: 0; font-size: 0.88rem; color: #475569;">${dest.areas}</p>
+                ${badge}
+            </a>`;
+    }).join('');
+}
+
+/**
  * 英語固定ページ（/en/, /en/about/, /en/privacy/）の定義一覧
  */
 const STATIC_EN_PAGES = [
@@ -294,10 +428,11 @@ const STATIC_EN_PAGES = [
         sitemapPriority: '0.9',
         sitemapChangefreq: 'weekly',
         title: 'TABI-PLAN | Curated Clean & High-Value Hotels Across Japan',
-        metaDescription: 'Discover handpicked, clean, and well-located hotels in Tokyo, Kyoto, Osaka, Fukuoka, and Sapporo. Independent travel guides for international visitors to Japan.',
-        jaEquivalentPath: null,
+        metaDescription: 'Discover handpicked, clean, and well-located hotels in Tokyo, Kyoto, Osaka, Fukuoka, and Kanazawa. Independent travel guides for international visitors to Japan.',
+        jaEquivalentPath: '/',
         heroBgImage: "url('/bg_tokyo_new.jpg')",
         getMainContentHtml: () => {
+            const destinationsGridHtml = buildEnDestinationsGridHtml();
             const guidesGridHtml = buildEnGuidesGridHtml();
             return `
             <section class="niche-hero" style="padding: 8rem 5% 3.5rem; text-align: center;">
@@ -307,13 +442,16 @@ const STATIC_EN_PAGES = [
                         Handpicked clean, safe, and station-adjacent hotels across Japan—curated with local insight for international travelers.
                     </p>
                     <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 0.75rem;">
-                        <a href="#guides" style="background: #ffffff; color: #0f172a; padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 700; text-decoration: none;">
-                            Explore Hotel Guides
+                        <a href="/en/fukuoka/" style="background: #ffffff; color: #0f172a; padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 700; text-decoration: none;">
+                            Explore Fukuoka Hotels
                         </a>
-                        <a href="/en/about/" style="background: rgba(255,255,255,0.18); color: #ffffff; border: 1px solid rgba(255,255,255,0.4); padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 600; text-decoration: none;">
-                            How We Curate
+                        <a href="#guides" style="background: rgba(255,255,255,0.18); color: #ffffff; border: 1px solid rgba(255,255,255,0.4); padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 600; text-decoration: none;">
+                            Browse All Guides
                         </a>
                     </div>
+                    <p style="font-size: 0.8rem; color: rgba(255,255,255,0.8); max-width: 720px; margin: 1.25rem auto 0; line-height: 1.5;">
+                        Affiliate Disclosure: TABI-PLAN contains affiliate links. If you book through these links, we may earn a small commission at no extra cost to you.
+                    </p>
                 </div>
             </section>
 
@@ -321,26 +459,7 @@ const STATIC_EN_PAGES = [
                 <div class="container" style="max-width: 1100px; padding: 0 15px;">
                     <h2 style="font-size: 1.4rem; color: #0f172a; margin-bottom: 1.25rem; text-align: left;">Popular Destinations in Japan</h2>
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
-                        <a href="#guides" class="glass-container" style="padding: 1.25rem; text-decoration: none; color: inherit; text-align: left;">
-                            <h3 style="margin: 0 0 0.35rem; color: #0f172a;">Tokyo</h3>
-                            <p style="margin: 0; font-size: 0.88rem; color: #475569;">Shinjuku, Shibuya, Tokyo Station &amp; Asakusa</p>
-                        </a>
-                        <a href="#guides" class="glass-container" style="padding: 1.25rem; text-decoration: none; color: inherit; text-align: left;">
-                            <h3 style="margin: 0 0 0.35rem; color: #0f172a;">Kyoto</h3>
-                            <p style="margin: 0; font-size: 0.88rem; color: #475569;">Kyoto Station, Kawaramachi &amp; Gion</p>
-                        </a>
-                        <a href="#guides" class="glass-container" style="padding: 1.25rem; text-decoration: none; color: inherit; text-align: left;">
-                            <h3 style="margin: 0 0 0.35rem; color: #0f172a;">Osaka</h3>
-                            <p style="margin: 0; font-size: 0.88rem; color: #475569;">Namba, Shinsaibashi &amp; Shin-Osaka</p>
-                        </a>
-                        <a href="#guides" class="glass-container" style="padding: 1.25rem; text-decoration: none; color: inherit; text-align: left;">
-                            <h3 style="margin: 0 0 0.35rem; color: #0f172a;">Fukuoka</h3>
-                            <p style="margin: 0; font-size: 0.88rem; color: #475569;">Hakata &amp; Tenjin</p>
-                        </a>
-                        <a href="#guides" class="glass-container" style="padding: 1.25rem; text-decoration: none; color: inherit; text-align: left;">
-                            <h3 style="margin: 0 0 0.35rem; color: #0f172a;">Sapporo</h3>
-                            <p style="margin: 0; font-size: 0.88rem; color: #475569;">Sapporo Station &amp; Susukino</p>
-                        </a>
+                        ${destinationsGridHtml}
                     </div>
                 </div>
             </section>
@@ -495,7 +614,6 @@ const STATIC_EN_PAGES = [
 
 /**
  * 英語ページを sitemap.xml へ安全に追記または lastmod 更新する（既存日本語URLは変更しない）
- * @param {Array<{url: string, lastmod: string, changefreq: string, priority: string}>} entries
  */
 function updateSitemapForEnPages(entries) {
     if (!fs.existsSync(SITEMAP_PATH)) {
@@ -529,7 +647,6 @@ function updateSitemapForEnPages(entries) {
 
 /**
  * 英語固定ページ（/en/, /en/about/, /en/privacy/）をビルドして安全に書き出す
- * @returns {Array} サイトマップ登録用エントリ配列
  */
 function buildEnStaticPages() {
     console.log('\nBuilding English static pages (Top / About / Privacy)...');
@@ -565,8 +682,122 @@ function buildEnStaticPages() {
 }
 
 /**
+ * 英語都市別ガイドページ（/en/[city]/）を data/cities_en.json & data/hotels_en.json からビルドする
+ */
+function buildEnCityPages() {
+    if (!fs.existsSync(DATA_CITIES_EN_PATH) || !fs.existsSync(DATA_HOTELS_EN_PATH)) {
+        console.log('⚠️ data/cities_en.json または data/hotels_en.json が見つからないため都市別ビルドをスキップします。');
+        return [];
+    }
+
+    console.log('\nBuilding English city guide pages (/en/[city]/)...');
+    const citiesConfig = JSON.parse(fs.readFileSync(DATA_CITIES_EN_PATH, 'utf8'));
+    const hotelsData = JSON.parse(fs.readFileSync(DATA_HOTELS_EN_PATH, 'utf8'));
+    const todayStr = new Date().toISOString().split('T')[0];
+    const sitemapEntries = [];
+
+    for (const [key, city] of Object.entries(citiesConfig)) {
+        const slug = city.slug || key;
+        const enPagePath = `/en/${slug}/`;
+
+        // 対象都市のホテルを抽出
+        const cityHotels = Object.values(hotelsData).filter(h => (h.city || '').toLowerCase() === slug.toLowerCase());
+        const hotelsGridHtml = cityHotels.length > 0
+            ? cityHotels.map(hotel => renderCityHotelCard(hotel)).join('')
+            : `<p style="color: #475569;">Curated hotel picks for ${city.name_en} are coming soon.</p>`;
+
+        // 都市イントロ解説
+        const introHtml = (city.intro_sections || [])
+            .map(sec => `
+                <div style="margin-bottom: 1.5rem;">
+                    <h2 style="font-size: 1.25rem; font-weight: 700; color: #0f172a; margin-bottom: 0.65rem; text-align: left;">${sec.heading}</h2>
+                    <div style="font-size: 1rem; line-height: 1.75; color: #334155; text-align: left;">${sec.body_html}</div>
+                </div>`)
+            .join('');
+
+        // 関連特集ガイドリンク
+        const relatedHtml = Array.isArray(city.related_guides) && city.related_guides.length > 0
+            ? `<div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(144,180,206,0.3);">
+                <h3 style="font-size: 1.05rem; font-weight: 700; color: #0f172a; margin-bottom: 0.65rem;">Related Curated Guides</h3>
+                <ul style="padding-left: 1.25rem; margin: 0;">
+                    ${city.related_guides.map(g => `<li><a href="${g.url}" style="color: #0284c7; font-weight: 600; text-decoration: none;">${g.title} <i class="fa-solid fa-arrow-right"></i></a></li>`).join('')}
+                </ul>
+               </div>`
+            : '';
+
+        const mainContentHtml = `
+            <section class="niche-hero" style="padding: 7rem 5% 2.5rem; text-align: center;">
+                <div class="container">
+                    <div class="breadcrumbs" style="max-width: 1100px; margin: 0 auto 1.5rem; text-align: left; font-size: 0.85rem;">
+                        <a href="/en/">Home</a> <i class="fa-solid fa-chevron-right" style="font-size: 0.6rem; margin: 0 0.5rem;"></i>
+                        <span>${city.name_en} Hotels</span>
+                    </div>
+                    <h1 class="niche-title" style="margin-bottom: 0.75rem;">${city.hero?.h1 || `Best Hotels in ${city.name_en}`}</h1>
+                    ${city.hero?.subtitle ? `<p style="color: rgba(255,255,255,0.9); max-width: 760px; margin: 0 auto 0.75rem;">${city.hero.subtitle}</p>` : ''}
+                    <p style="font-size: 0.8rem; color: rgba(255,255,255,0.85); max-width: 760px; margin: 0 auto; line-height: 1.5;">
+                        Affiliate Disclosure: TABI-PLAN contains affiliate links. If you book through these links, we may earn a small commission at no extra cost to you.
+                    </p>
+                </div>
+            </section>
+
+            ${introHtml ? `
+            <section id="niche-guide" style="padding: 1.5rem 0;">
+                <div class="container" style="max-width: 1100px; padding: 0 15px;">
+                    <div class="glass-container" style="padding: 1.75rem; text-align: left;">
+                        ${introHtml}
+                        ${relatedHtml}
+                    </div>
+                </div>
+            </section>` : ''}
+
+            <section id="hotels" class="hotels-section" style="padding: 2rem 0 3rem;">
+                <div class="container" style="max-width: 1100px; padding: 0 15px;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
+                        <h2 class="section-title" style="margin-bottom: 0; text-align: left;">Top Handpicked Hotels in ${city.name_en}</h2>
+                        ${city.updated_at ? `<p style="font-size: 0.85rem; color: #64748b; margin: 0;">Last Updated: ${city.updated_at}</p>` : ''}
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.5rem;">
+                        ${hotelsGridHtml}
+                    </div>
+                </div>
+            </section>
+
+            ${city.gyg_widget_html && city.gyg_widget_html.trim() !== '' ? `
+            <section id="tours" style="padding: 1rem 0 4rem;">
+                <div class="container" style="max-width: 1100px; padding: 0 15px;">
+                    <h2 class="section-title" style="margin-bottom: 1.25rem; text-align: left;">Top Things to Do &amp; Tours in ${city.name_en}</h2>
+                    <div class="glass-container" style="padding: 1.75rem;">
+                        ${city.gyg_widget_html}
+                    </div>
+                </div>
+            </section>` : `
+            <!-- Top Things to Do & Tours in ${city.name_en}: GetYourGuide Widget Placeholder (set gyg_widget_html in data/cities_en.json) -->`}`;
+
+        const html = renderEnPage({
+            enPath: enPagePath,
+            jaEquivalentPath: city.ja_path,
+            title: city.seo?.title || `Best Hotels in ${city.name_en} | TABI-PLAN`,
+            metaDescription: city.seo?.meta_description || '',
+            ogImage: city.seo?.og_image || `${BASE_URL}/bg_tokyo_new.jpg`,
+            heroBgImage: city.hero?.bg_image ? `url('${city.hero.bg_image}')` : "url('/bg_tokyo_new.jpg')",
+            mainContentHtml
+        });
+
+        writeEnHtmlSafely(slug, html);
+
+        sitemapEntries.push({
+            url: `${BASE_URL}${normalizeUrlPath(enPagePath)}`,
+            lastmod: city.updated_at || todayStr,
+            changefreq: 'weekly',
+            priority: '0.85'
+        });
+    }
+
+    return sitemapEntries;
+}
+
+/**
  * 英語特集ガイドページ（/en/guides/[slug]/）をビルドする
- * @returns {Array} サイトマップ登録用エントリ配列
  */
 function buildEnGuidePages() {
     if (!fs.existsSync(EN_GUIDES_PATH) || !fs.existsSync(EN_HOTELS_PATH)) {
@@ -584,7 +815,6 @@ function buildEnGuidePages() {
         const slug = guide.slug || key;
         const enPagePath = `/en/guides/${slug}/`;
 
-        // 1. 解説コラム（guideSections）のHTML生成
         const sectionsHtml = (guide.guideSections || [])
             .map(sec => `
                 <div style="margin-bottom: 1.75rem;">
@@ -602,7 +832,6 @@ function buildEnGuidePages() {
                 </div>
             </section>` : '';
 
-        // 2. 紐づくホテルカードのHTML生成
         const targetHotels = (guide.hotelIds || [])
             .map(id => hotelsData[id])
             .filter(Boolean);
@@ -611,7 +840,6 @@ function buildEnGuidePages() {
             ? targetHotels.map(hotel => renderHotelCard(hotel)).join('')
             : `<p style="color: #475569;">Curated hotel recommendations for this area are being updated.</p>`;
 
-        // 3. ページ本文全体の組み立て
         const mainContentHtml = `
             <section class="niche-hero" style="padding: 7rem 5% 2.5rem; text-align: center;">
                 <div class="container">
@@ -621,7 +849,9 @@ function buildEnGuidePages() {
                     </div>
                     <h1 class="niche-title" style="margin-bottom: 0.75rem;">${guide.hero?.h1 || slug}</h1>
                     ${guide.hero?.subtitle ? `<p style="color: rgba(255,255,255,0.9); max-width: 760px; margin: 0 auto 0.75rem;">${guide.hero.subtitle}</p>` : ''}
-                    <p style="font-size: 0.8rem; color: rgba(255,255,255,0.75);">Disclosure: This guide contains affiliate links. We may earn a commission at no extra cost to you.</p>
+                    <p style="font-size: 0.8rem; color: rgba(255,255,255,0.85); max-width: 760px; margin: 0 auto; line-height: 1.5;">
+                        Affiliate Disclosure: TABI-PLAN contains affiliate links. If you book through these links, we may earn a small commission at no extra cost to you.
+                    </p>
                 </div>
             </section>
 
@@ -639,7 +869,6 @@ function buildEnGuidePages() {
                 </div>
             </section>`;
 
-        // 4. 共通レンダラーでHTML化＆/en/guides/[slug]/index.html へ安全に出力
         const finalHtml = renderEnPage({
             enPath: enPagePath,
             jaEquivalentPath: guide.jaEquivalentPath,
@@ -672,8 +901,9 @@ function runEnBuild() {
     console.log('========================================');
 
     const staticEntries = buildEnStaticPages();
+    const cityEntries = buildEnCityPages();
     const guideEntries = buildEnGuidePages();
-    updateSitemapForEnPages([...staticEntries, ...guideEntries]);
+    updateSitemapForEnPages([...staticEntries, ...cityEntries, ...guideEntries]);
 
     console.log('========================================');
     console.log('English (/en/) Build Completed!');
@@ -692,9 +922,12 @@ module.exports = {
     renderEnPage,
     renderOtaButtons,
     renderHotelCard,
+    renderCityHotelCard,
     buildEnGuidesGridHtml,
+    buildEnDestinationsGridHtml,
     updateSitemapForEnPages,
     buildEnStaticPages,
+    buildEnCityPages,
     buildEnGuidePages,
     runEnBuild
 };
