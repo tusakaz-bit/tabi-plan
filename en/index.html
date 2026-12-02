@@ -33,17 +33,57 @@
     <link rel="stylesheet" href="/style.css?v=20261011-ev">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
+        /* ヘッダー・言語切替UI */
+        .en-nav {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+        .en-nav .lang-switcher {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            margin-left: 1.5rem;
+            padding: 0.28rem 0.65rem;
+            border: 1px solid rgba(15, 23, 42, 0.2);
+            border-radius: 6px;
+            font-size: 0.82rem;
+            color: #0f172a;
+            background: rgba(241, 245, 249, 0.9);
+        }
+        .en-nav .lang-switcher a {
+            margin: 0;
+            padding: 0;
+            color: #334155;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .en-nav .lang-switcher a:hover {
+            color: #0284c7;
+        }
+        .en-nav .lang-switcher .lang-sep {
+            opacity: 0.45;
+        }
+        .en-nav .lang-switcher .lang-current {
+            font-weight: 800;
+            color: #0f172a;
+            text-decoration: underline;
+        }
+
+        /* ファーストビュー（背景暗めオーバーレイで白文字の視認性を確実に担保） */
         .niche-hero {
             padding: 8rem 5% 4rem;
             text-align: center;
             position: relative;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.78) 0%, rgba(15, 23, 42, 0.65) 100%);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
         }
         .breadcrumbs {
             max-width: 1200px;
             margin: 0 auto 2rem;
             text-align: left;
             font-size: 0.85rem;
-            color: rgba(255,255,255,0.85);
+            color: rgba(255,255,255,0.9);
         }
         .breadcrumbs a {
             color: #FFFFFF;
@@ -68,7 +108,45 @@
         #niche-guide li {
             margin-bottom: 0.5rem;
         }
+
+        /* モバイル対応（768px以下） */
         @media (max-width: 768px) {
+            .header {
+                background: #ffffff !important;
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+            }
+            .en-nav {
+                display: none !important;
+                background: #ffffff !important;
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+                z-index: 999;
+                border-bottom: 1px solid rgba(15, 23, 42, 0.12);
+                box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+            }
+            .en-nav.active {
+                display: flex !important;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .en-nav > a {
+                color: #0f172a !important;
+                border-bottom: 1px solid #f1f5f9 !important;
+            }
+            .en-nav .lang-switcher {
+                margin: 0.75rem 2rem 0.5rem;
+                display: inline-flex;
+            }
+            .en-nav .lang-switcher a {
+                width: auto !important;
+                display: inline !important;
+                padding: 0.15rem 0.25rem !important;
+                border-bottom: none !important;
+            }
+            .niche-hero {
+                padding: 6.5rem 5% 2.5rem !important;
+            }
             #niche-guide .container {
                 padding: 0 15px !important;
             }
@@ -94,16 +172,19 @@
     <header class="header">
     <div class="container">
         <a href="/en/" class="logo" style="text-decoration: none;">TABI <span>PLAN</span></a>
-        <nav class="nav" aria-label="Primary Navigation" style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+        <button class="mobile-menu-btn" id="en-mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="en-primary-nav">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="nav en-nav" id="en-primary-nav" aria-label="Primary Navigation">
             <a href="/en/">Home</a>
             <a href="/en/fukuoka/">Fukuoka</a>
             <a href="/en/#guides">Guides</a>
             <a href="/en/about/">About</a>
-            <span class="lang-switcher" style="display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.6rem; border: 1px solid rgba(255,255,255,0.35); border-radius: 6px; font-size: 0.8rem;">
+            <span class="lang-switcher">
                 <i class="fa-solid fa-globe"></i>
-                <a href="/" hreflang="ja" style="padding: 0; opacity: 0.8;" title="Switch to Japanese">JP</a>
-                <span style="opacity: 0.5;">/</span>
-                <span style="font-weight: 800; text-decoration: underline;" aria-current="page">EN</span>
+                <a href="/" hreflang="ja" title="Switch to Japanese">JP</a>
+                <span class="lang-sep">/</span>
+                <span class="lang-current" aria-current="page">EN</span>
             </span>
         </nav>
     </div>
@@ -228,5 +309,25 @@
     </div>
 </footer>
 
+
+    <script>
+        (function () {
+            var menuBtn = document.getElementById('en-mobile-menu-btn');
+            var nav = document.getElementById('en-primary-nav');
+            if (!menuBtn || !nav) return;
+
+            menuBtn.addEventListener('click', function () {
+                var isOpen = nav.classList.toggle('active');
+                menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            });
+
+            nav.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    nav.classList.remove('active');
+                    menuBtn.setAttribute('aria-expanded', 'false');
+                });
+            });
+        })();
+    </script>
 </body>
 </html>

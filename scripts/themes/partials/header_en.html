@@ -1,16 +1,19 @@
 <header class="header">
     <div class="container">
         <a href="/en/" class="logo" style="text-decoration: none;">TABI <span>PLAN</span></a>
-        <nav class="nav" aria-label="Primary Navigation" style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+        <button class="mobile-menu-btn" id="en-mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="en-primary-nav">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="nav en-nav" id="en-primary-nav" aria-label="Primary Navigation">
             <a href="/en/">Home</a>
             <a href="/en/fukuoka/">Fukuoka</a>
             <a href="/en/#guides">Guides</a>
             <a href="/en/about/">About</a>
-            <span class="lang-switcher" style="display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.6rem; border: 1px solid rgba(255,255,255,0.35); border-radius: 6px; font-size: 0.8rem;">
+            <span class="lang-switcher">
                 <i class="fa-solid fa-globe"></i>
-                <a href="{{JA_SWITCH_URL}}" hreflang="ja" style="padding: 0; opacity: 0.8;" title="Switch to Japanese">JP</a>
-                <span style="opacity: 0.5;">/</span>
-                <span style="font-weight: 800; text-decoration: underline;" aria-current="page">EN</span>
+                <a href="{{JA_SWITCH_URL}}" hreflang="ja" title="Switch to Japanese">JP</a>
+                <span class="lang-sep">/</span>
+                <span class="lang-current" aria-current="page">EN</span>
             </span>
         </nav>
     </div>
