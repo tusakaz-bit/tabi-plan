@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": null,
+    "hotelName": "リーガロイヤルグラン沖縄",
+    "postedAt": "2026-12-02T12:56:53.305Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルルートイン熊本駅前",
+    "postedAt": "2026-12-02T12:56:53.304Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ＺＵＭＩ　ＴＥＲＲＡＣＥ　うちなーみやリゾート宮古島＜宮古島＞",
+    "postedAt": "2026-12-02T12:56:53.303Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "東急ステイ福岡天神",
+    "postedAt": "2026-12-02T12:56:45.895Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "金沢湯涌温泉　百楽荘",
+    "postedAt": "2026-12-02T12:56:28.297Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "スマイルホテルプレミアム金沢東口駅前",
+    "postedAt": "2026-12-02T12:56:11.280Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルルートイン金沢駅前",
+    "postedAt": "2026-12-02T12:55:54.193Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 78094,
     "hotelName": "ロワジールスパタワー那覇",
     "postedAt": "2026-12-02T12:52:08.289Z",
