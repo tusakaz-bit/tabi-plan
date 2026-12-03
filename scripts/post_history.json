@@ -1,6 +1,54 @@
 [
   {
     "hotelNo": null,
+    "hotelName": "絶景温泉と魚介満腹の宿　稲取東海ホテル湯苑",
+    "postedAt": "2026-12-02T17:27:58.782Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "シェアハウス新浦安",
+    "postedAt": "2026-12-02T17:27:58.781Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルベネックス米沢",
+    "postedAt": "2026-12-02T17:27:58.781Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "西鉄イン天神",
+    "postedAt": "2026-12-02T17:27:53.645Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "金沢・銭がめ温泉　銭がめ",
+    "postedAt": "2026-12-02T17:27:36.375Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "一里野高原ホテル　ろあん",
+    "postedAt": "2026-12-02T17:27:19.077Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ダイワロイネットホテル金沢駅西口",
+    "postedAt": "2026-12-02T17:27:01.977Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 167812,
+    "hotelName": "天然温泉　奥湯河原の湯　スーパーホテルＰｒｅｍｉｅｒ銀座",
+    "postedAt": "2026-12-02T17:23:16.158Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": null,
     "hotelName": "リーガロイヤルグラン沖縄",
     "postedAt": "2026-12-02T12:56:53.305Z",
     "category": "hatena"
