@@ -1,5 +1,35 @@
 [
   {
+    "hotelNo": null,
+    "hotelName": "カントリーイン　ミルキーハウス",
+    "postedAt": "2026-12-03T21:33:44.333Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルベルマーレ",
+    "postedAt": "2026-12-03T21:33:40.416Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルマイステイズ福岡天神南",
+    "postedAt": "2026-12-03T21:33:18.867Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルインディゴ箱根強羅　ｂｙ　ＩＨＧ",
+    "postedAt": "2026-12-03T21:33:01.272Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "東急ステイ京都阪井座（四条河原町）",
+    "postedAt": "2026-12-03T21:32:43.737Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 178610,
     "hotelName": "ダイワロイネットホテル東京京橋　ＰＲＥＭＩＥＲ",
     "postedAt": "2026-12-03T21:29:02.395Z",
