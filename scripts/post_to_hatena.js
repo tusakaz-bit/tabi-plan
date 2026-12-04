@@ -3,19 +3,27 @@
  * はてなブログへ毎日自動投稿するスクリプト（画像付きホテルカード版）
  *
  * ■ 投稿内容
- *   - 楽天APIから取得した最新ホテル情報（画像付き）
+ *   - 楽天APIから取得した最新ホテル情報（都道府県完全一致・件数保証）
  *   - Gemini AIによるオリジナル紹介文
  *   - tabi-plan.org 公式サイトへの誘導ボタン
  *
  * ■ 毎日ローテーション
  *   niche_config.json に定義されたニッチページを日替わりで選択
+ *   （3件揃わない場合は別エリアへフォールバック、または実件数に合わせてタイトルを動的変更）
  */
 
 const axios = require('axios');
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
-const { getDateString, fetchRakutenApi, generateHtmlBody, RAKUTEN_APP_ID, RAKUTEN_AFFILIATE_ID } = require('./utils');
+const {
+    getDateString,
+    fetchRakutenApi,
+    generateHtmlBody,
+    CITY_PREFECTURE_MAP,
+    RAKUTEN_APP_ID,
+    RAKUTEN_AFFILIATE_ID
+} = require('./utils');
 const { HistoryManager } = require('./history_manager');
 
 const historyManager = new HistoryManager();
@@ -89,13 +97,125 @@ ${tagsXml}
     }
 }
 
+/**
+ * 実際のホテル件数に合わせてタイトルを動的に生成する（件数とタイトルの不一致を完全防止）
+ * @param {string} dateStr - 日付文字列
+ * @param {string} cityName - 都市名
+ * @param {number} count - 実際に掲載されるホテル件数
+ * @returns {string}
+ */
+function buildDynamicHatenaTitle(dateStr, cityName, count) {
+    if (count >= 3) {
+        return `【${dateStr}】${cityName}のおすすめホテル！高コスパで厳選した人気宿 TOP3`;
+    }
+    if (count === 2) {
+        return `【${dateStr}】${cityName}のおすすめホテル！高コスパで厳選した人気宿 厳選2選`;
+    }
+    return `【${dateStr}】${cityName}のおすすめホテル！高コスパで厳選した人気宿`;
+}
+
+/**
+ * ホテル配列に重複なく追加するヘルパー
+ */
+function mergeUniqueHotels(existing, incoming, expectedPrefecture) {
+    const seen = new Set(existing.map(h => h.hotelNo || h.name));
+    const merged = [...existing];
+    for (const h of (incoming || [])) {
+        // 最終都道府県一致チェック
+        if (expectedPrefecture && (h.address1 || '').trim() !== expectedPrefecture) {
+            continue;
+        }
+        const key = h.hotelNo || h.name;
+        if (!seen.has(key)) {
+            seen.add(key);
+            merged.push(h);
+        }
+    }
+    return merged;
+}
+
+/**
+ * 指定されたニッチ条件に対して、都道府県完全一致・最大30件母数から候補を取得して3件選定する
+ * @param {Object} niche - niche_config.json の1エントリ
+ * @returns {Promise<{ hotels: Array, expectedPrefecture: string|null }>}
+ */
+async function fetchVerifiedHotelsForNiche(niche) {
+    const expectedPrefecture = CITY_PREFECTURE_MAP[niche.city] || null;
+    const apiUrl = 'https://openapi.rakuten.co.jp/engine/api/Travel/KeywordHotelSearch/20170426';
+    const baseParams = {
+        applicationId: RAKUTEN_APP_ID,
+        accessKey: 'pk_5MWJwVdIjLhdoj7Zg1RriahaHY2JahwsKyl6c3KDRkG',
+        affiliateId: RAKUTEN_AFFILIATE_ID,
+        format: 'json',
+        keyword: niche.searchParams.keyword,
+        hits: 30, // フィルター後の3件確保を安定させるため最大30件を取得
+        sort: 'standard'
+    };
+
+    const minReview = (niche.filters && niche.filters.minReview) ? niche.filters.minReview : 3.5;
+    const fallbackMinReview = (niche.fallbackFilters && niche.fallbackFilters.minReview) ? niche.fallbackFilters.minReview : 3.0;
+
+    let candidates = [];
+
+    // 1. 通常キーワード＋通常レビュー基準で取得
+    const res1 = await fetchRakutenApi(apiUrl, baseParams, minReview, 'cheap', 30, expectedPrefecture);
+    candidates = mergeUniqueHotels(candidates, res1, expectedPrefecture);
+
+    // 2. 3件未満の場合はフォールバック評価（3.0等）で追加取得
+    if (candidates.length < 3) {
+        const res2 = await fetchRakutenApi(apiUrl, baseParams, fallbackMinReview, 'cheap', 30, expectedPrefecture);
+        candidates = mergeUniqueHotels(candidates, res2, expectedPrefecture);
+    }
+
+    // 3. まだ3件未満かつ extraKeywords が定義されている場合は追加検索
+    if (candidates.length < 3 && niche.searchParams && Array.isArray(niche.searchParams.extraKeywords)) {
+        for (const extraKw of niche.searchParams.extraKeywords) {
+            const extraParams = { ...baseParams, keyword: extraKw };
+            const extraRes = await fetchRakutenApi(apiUrl, extraParams, fallbackMinReview, 'cheap', 30, expectedPrefecture);
+            candidates = mergeUniqueHotels(candidates, extraRes, expectedPrefecture);
+            if (candidates.length >= 10) break;
+        }
+    }
+
+    // 4. それでも3件未満の場合は都市名（例：「福岡」「東京」）で検索し、同一都道府県の優良宿を補充
+    if (candidates.length < 3) {
+        const cityParams = { ...baseParams, keyword: niche.cityName };
+        const cityRes = await fetchRakutenApi(apiUrl, cityParams, minReview, 'cheap', 30, expectedPrefecture);
+        candidates = mergeUniqueHotels(candidates, cityRes, expectedPrefecture);
+    }
+
+    if (candidates.length === 0) {
+        return { hotels: [], expectedPrefecture };
+    }
+
+    // 5. 30日以内の重複を除外して最大3件を選定
+    const hotelExtractor = h => ({
+        hotelNo: h.hotelNo || null,
+        hotelName: h.name
+    });
+
+    let selected = historyManager.selectMultipleHotelsWithInterval(candidates, hotelExtractor, 3, 30);
+
+    // 6. 投稿直前の最終都道府県アサーション（別県混入の完全防止）
+    if (expectedPrefecture) {
+        selected = selected.filter(h => (h.address1 || '').trim() === expectedPrefecture);
+    }
+
+    return { hotels: selected, expectedPrefecture };
+}
+
 // ========================================
 // メイン処理
 // ========================================
-async function run() {
-    console.log('🚀 はてなブログ自動投稿スクリプトを開始します...');
+async function run(options = {}) {
+    const isDryRun = Boolean(
+        options.dryRun ||
+        process.argv.includes('--dry-run') ||
+        process.env.DRY_RUN === 'true'
+    );
 
-    // ---- ① niche_config.json からニッチページを日替わりで選択 ----
+    console.log(`🚀 はてなブログ自動投稿スクリプトを開始します...${isDryRun ? ' [DRY RUN MODE]' : ''}`);
+
     const configPath = path.join(__dirname, 'niche_config.json');
     const niches = JSON.parse(fs.readFileSync(configPath, 'utf8'));
     const nicheKeys = Object.keys(niches);
@@ -103,95 +223,116 @@ async function run() {
     const now = new Date();
     const jstDate = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
     const epochDays = Math.floor(jstDate.getTime() / (24 * 60 * 60 * 1000));
-    const selectedKey = nicheKeys[epochDays % nicheKeys.length];
-    const niche = niches[selectedKey];
+    const startIdx = typeof options.startIndex === 'number' ? options.startIndex : (epochDays % nicheKeys.length);
 
-    console.log(`📌 本日のニッチページ: ${niche.cityName} / ${niche.keyword}`);
+    let chosenNiche = null;
+    let chosenHotels = [];
+    let chosenPrefecture = null;
 
-    // ---- ② 楽天APIからホテルを複数件取得 ----
-    const apiUrl = 'https://openapi.rakuten.co.jp/engine/api/Travel/KeywordHotelSearch/20170426';
-    const params = {
-        applicationId: RAKUTEN_APP_ID,
-        accessKey: 'pk_5MWJwVdIjLhdoj7Zg1RriahaHY2JahwsKyl6c3KDRkG',
-        affiliateId: RAKUTEN_AFFILIATE_ID,
-        format: 'json',
-        keyword: niche.searchParams.keyword,
-        hits: 20,
-        sort: 'standard',
-    };
+    // 原則：3件揃うエリアを選定する（揃わない場合は次のエリアへフォールバック）
+    let bestPartialNiche = null;
+    let bestPartialHotels = [];
+    let bestPartialPrefecture = null;
 
-    // 最大10件取得してフィルタ
-    const minReview = (niche.filters && niche.filters.minReview) ? niche.filters.minReview : 3.5;
-    let hotels = await fetchRakutenApi(apiUrl, params, minReview, 'cheap', 10);
-    if (!hotels || hotels.length === 0) {
-        console.log('⚠️ 通常フィルタでホテルが見つかりません。フォールバックフィルタで再試行...');
-        const fallbackMinReview = (niche.fallbackFilters && niche.fallbackFilters.minReview) ? niche.fallbackFilters.minReview : 3.0;
-        hotels = await fetchRakutenApi(apiUrl, params, fallbackMinReview, 'cheap', 10);
-    }
+    const maxAttempts = Math.min(nicheKeys.length, 6);
+    for (let offset = 0; offset < maxAttempts; offset++) {
+        const key = nicheKeys[(startIdx + offset) % nicheKeys.length];
+        const niche = niches[key];
+        const expectedPref = CITY_PREFECTURE_MAP[niche.city] || '指定なし';
+        console.log(`📌 候補エリア確認 [${offset + 1}/${maxAttempts}]: ${niche.cityName} (${expectedPref}) / ${niche.keyword}`);
 
-    // extraKeywordsによる検索フォールバック（EV充電ニッチなど）
-    if ((!hotels || hotels.length === 0) && niche.searchParams && niche.searchParams.extraKeywords) {
-        for (const extraKw of niche.searchParams.extraKeywords) {
-            const extraParams = { ...params, keyword: extraKw };
-            hotels = await fetchRakutenApi(apiUrl, extraParams, minReview, 'cheap', 10);
-            if (!hotels || hotels.length === 0) {
-                const fallbackMinReview = (niche.fallbackFilters && niche.fallbackFilters.minReview) ? niche.fallbackFilters.minReview : 3.0;
-                hotels = await fetchRakutenApi(apiUrl, extraParams, fallbackMinReview, 'cheap', 10);
-            }
-            if (hotels && hotels.length > 0) break;
+        const { hotels, expectedPrefecture } = await fetchVerifiedHotelsForNiche(niche);
+        console.log(`   → 厳格フィルタ通過件数: ${hotels.length}件 (都道府県: ${expectedPrefecture || '未指定'})`);
+
+        if (hotels.length >= 3) {
+            chosenNiche = niche;
+            chosenHotels = hotels.slice(0, 3);
+            chosenPrefecture = expectedPrefecture;
+            break;
+        }
+
+        if (hotels.length > bestPartialHotels.length) {
+            bestPartialNiche = niche;
+            bestPartialHotels = hotels;
+            bestPartialPrefecture = expectedPrefecture;
         }
     }
 
-    if (!hotels || hotels.length === 0) {
-        console.log('❌ ホテルが見つかりませんでした。投稿をスキップします。');
-        return;
+    // 3件揃うエリアが見つからず、1〜2件のエリアがある場合のみフォールバック採用
+    if (!chosenNiche && bestPartialHotels.length > 0) {
+        console.warn(`⚠️ 3件揃うエリアが見つからなかったため、${bestPartialHotels.length}件のエリア（${bestPartialNiche.cityName}）を採用します。`);
+        chosenNiche = bestPartialNiche;
+        chosenHotels = bestPartialHotels;
+        chosenPrefecture = bestPartialPrefecture;
     }
 
-    // ---- ③ 30日以内の重複を除外して上位3件を選択 ----
-    const hotelExtractor = h => {
-        const hotelNoMatch = (h.url || '').match(/HOTEL\/(\d+)\//);
-        return {
-            hotelNo: hotelNoMatch ? parseInt(hotelNoMatch[1], 10) : null,
-            hotelName: h.name
-        };
-    };
+    // 0件の場合は安全に投稿をスキップして終了
+    if (!chosenNiche || chosenHotels.length === 0) {
+        console.error('❌ すべての候補エリアで有効なホテルが0件だったため、本日の投稿をスキップします。');
+        return { skipped: true, reason: 'No verified hotels found' };
+    }
 
-    const selectedHotels = historyManager.selectMultipleHotelsWithInterval(hotels, hotelExtractor, 3, 30);
-    console.log(`✅ 厳選された3件のホテル:`, selectedHotels.map(h => h.name));
-
-    // ---- ④ 記事タイトルと本文を生成 ----
+    // 件数とタイトルの整合性を保証した動的タイトル生成
     const dateStr = getDateString();
-    const title = `【${dateStr}】${niche.cityName}のおすすめホテル！高コスパで厳選した人気宿 TOP3`;
+    const title = buildDynamicHatenaTitle(dateStr, chosenNiche.cityName, chosenHotels.length);
+
+    console.log(`✅ 最終選定エリア: ${chosenNiche.cityName} (${chosenPrefecture})`);
+    console.log(`✅ 選定ホテル (${chosenHotels.length}件):`);
+    chosenHotels.forEach((h, idx) => {
+        console.log(`   ${idx + 1}. ${h.name} [address1: ${h.address1}, ¥${h.price}]`);
+    });
+    console.log(`📝 記事タイトル: ${title}`);
+
+    if (isDryRun) {
+        console.log('🧪 [DRY RUN] 実投稿および履歴記録をスキップして終了します。');
+        return {
+            skipped: false,
+            dryRun: true,
+            niche: chosenNiche,
+            expectedPrefecture: chosenPrefecture,
+            title,
+            hotels: chosenHotels
+        };
+    }
 
     // 導入文（イントロ）
-    const intro = `${niche.cityName}で「${niche.keyword}」を探しているあなたへ。毎朝自動更新している <a href="https://tabi-plan.org/${niche.city}/${niche.slug}/" style="color: #90B4CE; font-weight: bold;">Tabi Plan ${niche.cityName}特設ページ</a> から、本日の注目ホテルをピックアップしてご紹介します！`;
+    const intro = `${chosenNiche.cityName}で「${chosenNiche.keyword}」を探しているあなたへ。毎朝自動更新している <a href="https://tabi-plan.org/${chosenNiche.city}/${chosenNiche.slug}/" style="color: #90B4CE; font-weight: bold;">Tabi Plan ${chosenNiche.cityName}特設ページ</a> から、本日の注目ホテルをピックアップしてご紹介します！`;
+    const cityObj = { name: chosenNiche.cityName, id: chosenNiche.city };
 
-    // 都市オブジェクト（generateHtmlBody用）
-    const cityObj = { name: niche.cityName, id: niche.city };
-
-    // 画像付きホテルカードHTMLを生成（utils.js の generateHtmlBody を使用）
     console.log('🤖 Gemini AIでホテル紹介文を生成中...');
-    const body = await generateHtmlBody(cityObj, intro, selectedHotels);
+    const body = await generateHtmlBody(cityObj, intro, chosenHotels);
 
-    // ---- ⑤ はてなブログへ投稿 ----
-    const tags = [niche.cityName, 'ホテル', '旅行', '高コスパホテル', 'TabiPlan'];
-    console.log(`📝 投稿タイトル: ${title}`);
+    // はてなブログへ投稿
+    const tags = [chosenNiche.cityName, 'ホテル', '旅行', '高コスパホテル', 'TabiPlan'];
     await postToHatena(title, body, tags);
 
     // 投稿履歴を記録
-    for (const h of selectedHotels) {
-        const info = hotelExtractor(h);
+    for (const h of chosenHotels) {
         historyManager.recordPost({
-            hotelNo: info.hotelNo,
-            hotelName: info.hotelName,
+            hotelNo: h.hotelNo || null,
+            hotelName: h.name,
             category: 'hatena'
         });
     }
 
     console.log('✅ 完了しました。');
+    return {
+        skipped: false,
+        dryRun: false,
+        title,
+        hotels: chosenHotels
+    };
 }
 
-run().catch(err => {
-    console.error('予期しないエラー:', err);
-    process.exit(1);
-});
+if (require.main === module) {
+    run().catch(err => {
+        console.error('予期しないエラー:', err);
+        process.exit(1);
+    });
+}
+
+module.exports = {
+    buildDynamicHatenaTitle,
+    fetchVerifiedHotelsForNiche,
+    run
+};

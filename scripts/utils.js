@@ -15,7 +15,20 @@ const CITIES = [
     { name: '福岡', id: 'fukuoka', middle: 'hukuoka', small: 'fukuoka', detail: '', keyword: '博多駅' }
 ];
 
-async function fetchRakutenApi(url, params, minReviewScore = 3.5, sortType = 'cheap', count = 3) {
+/**
+ * 都市スラッグと楽天トラベルAPIの都道府県名（address1）の対応表
+ */
+const CITY_PREFECTURE_MAP = {
+    tokyo: '東京都',
+    osaka: '大阪府',
+    kyoto: '京都府',
+    sapporo: '北海道',
+    okinawa: '沖縄県',
+    fukuoka: '福岡県',
+    kanazawa: '石川県'
+};
+
+async function fetchRakutenApi(url, params, minReviewScore = 3.5, sortType = 'cheap', count = 3, expectedPrefecture = null) {
     try {
         await sleep(1000); // 楽天APIのレート制限（429エラー）を回避するための待機
         const response = await axios.get(url, { params, headers: { 'Referer': 'https://tabi-plan.org/', 'Origin': 'https://tabi-plan.org' } });
@@ -23,6 +36,11 @@ async function fetchRakutenApi(url, params, minReviewScore = 3.5, sortType = 'ch
             let filteredHotels = response.data.hotels
                 .map(h => h.hotel[0].hotelBasicInfo)
                 .filter(h => h.hotelMinCharge && h.hotelMinCharge >= 3000); // 1000円未満（¥1バグ）を除外
+
+            // 都道府県（address1）による厳格フィルタリング（別県混入の完全防止）
+            if (expectedPrefecture) {
+                filteredHotels = filteredHotels.filter(h => (h.address1 || '').trim() === expectedPrefecture);
+            }
 
             // 民泊・ホステル等の除外
             filteredHotels = filteredHotels.filter(h => {
@@ -53,7 +71,10 @@ async function fetchRakutenApi(url, params, minReviewScore = 3.5, sortType = 'ch
                     const hotelNo = hotel.hotelNo;
                     const affiliateUrl = `https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/tabiplan-web/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F${hotelNo}%2F${hotelNo}.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F${hotelNo}%2F${hotelNo}.html`;
                     return {
+                        hotelNo: hotelNo,
                         name: hotel.hotelName,
+                        address1: (hotel.address1 || '').trim(),
+                        address2: (hotel.address2 || '').trim(),
                         price: hotel.hotelMinCharge,
                         url: affiliateUrl,
                         imageUrl: hotel.hotelImageUrl,
@@ -211,6 +232,7 @@ module.exports = {
     RAKUTEN_APP_ID,
     RAKUTEN_AFFILIATE_ID,
     CITIES,
+    CITY_PREFECTURE_MAP,
     fetchRakutenApi,
     generateHtmlBody,
     getDateString
