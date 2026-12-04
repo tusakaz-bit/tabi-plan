@@ -1,5 +1,35 @@
 [
   {
+    "hotelNo": null,
+    "hotelName": "カントリーイン　ミルキーハウス",
+    "postedAt": "2026-12-04T11:18:43.329Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "東横ＩＮＮ堺駅前",
+    "postedAt": "2026-12-04T11:18:33.201Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "カントリーイン　ミルキーハウス",
+    "postedAt": "2026-12-04T11:18:03.596Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "シーグラス白浜",
+    "postedAt": "2026-12-04T11:17:46.477Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "Ｂ＆Ｂタンデム",
+    "postedAt": "2026-12-04T11:17:26.449Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 184761,
     "hotelName": "東横ＩＮＮ京都二条城南",
     "postedAt": "2026-12-04T11:13:38.659Z",
