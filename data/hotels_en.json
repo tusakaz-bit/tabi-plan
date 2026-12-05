@@ -79,5 +79,329 @@
     "agoda_url": "https://www.kqzyfj.com/click-101945599-17364407?url=https%3A%2F%2Fwww.agoda.com%2Fen-gb%2Fhakata-green-hotel-annex%2Fhotel%2Ffukuoka-jp.html",
     "tripcom_url": "https://www.trip.com/t/GfEKLrqsQX2",
     "rakuten_en_url": ""
+  },
+  "tokyo-hotel-gracery-shinjuku": {
+    "id": "tokyo-hotel-gracery-shinjuku",
+    "city": "tokyo",
+    "name_en": "Hotel Gracery Shinjuku",
+    "area": "Shinjuku / East Exit Entertainment Hub",
+    "station": "JR Shinjuku Station (East Exit)",
+    "walk_minutes": 5,
+    "targets": [
+      "First-Time Visitors",
+      "Couples",
+      "Sightseeing"
+    ],
+    "highlights": [
+      "5 min walk from JR Shinjuku Station & 3 min from Seibu-Shinjuku",
+      "Japanese-style separate soaking tub & washing area in all rooms",
+      "High-floor Tokyo skyline views & iconic Godzilla terrace",
+      "Keycard elevator security & 24-hour multilingual concierge"
+    ],
+    "description_en": "Rising high above central Shinjuku, Hotel Gracery Shinjuku is a favorite among international visitors for its unbeatable access to JR Yamanote trains, Narita Express, and vibrant dining alleys. Every room features a separate bathroom with a deep soaking tub and shower space—rare for central Tokyo hotels—alongside panoramic city views.",
+    "price_from_jpy": 22000,
+    "price_from_usd": 147,
+    "rating": 4.5,
+    "review_count": 4850,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "tokyo-onyado-nono-asakusa": {
+    "id": "tokyo-onyado-nono-asakusa",
+    "city": "tokyo",
+    "name_en": "Onyado Nono Asakusa Natural Hot Spring",
+    "area": "Asakusa / Steps from Senso-ji Temple",
+    "station": "Tsukuba Express Asakusa Station",
+    "walk_minutes": 4,
+    "targets": [
+      "Culture Lovers",
+      "Couples",
+      "Onsen"
+    ],
+    "highlights": [
+      "Steps from Senso-ji Temple & Nakamise shopping street",
+      "Authentic tatami-floored modern ryokan-style hotel",
+      "Natural black-water hot spring bath (onsen) & sauna",
+      "Complimentary late-night ramen (Yonaki Soba) for guests"
+    ],
+    "description_en": "Experience traditional Japanese hospitality with modern hotel convenience just steps from Senso-ji Temple. Onyado Nono Asakusa features soothing tatami mat flooring throughout the building, genuine natural hot spring baths, sauna facilities, and complimentary late-night soy sauce ramen after a full day of exploring Tokyo.",
+    "price_from_jpy": 19500,
+    "price_from_usd": 130,
+    "rating": 4.6,
+    "review_count": 3200,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "tokyo-super-hotel-premier-akihabara": {
+    "id": "tokyo-super-hotel-premier-akihabara",
+    "city": "tokyo",
+    "name_en": "Super Hotel Premier Akihabara",
+    "area": "Akihabara / Central JR Yamanote Hub",
+    "station": "JR Akihabara Station (Showa-dori Exit)",
+    "walk_minutes": 4,
+    "targets": [
+      "Solo Female",
+      "Solo Travel",
+      "Smart Value"
+    ],
+    "highlights": [
+      "4 min walk from JR Akihabara Station (2 stops from Tokyo Sta.)",
+      "Natural hot spring communal bath brought from Okuyugawara",
+      "Keyless PIN-code room locks & dedicated ladies' amenities",
+      "Complimentary evening welcome lounge & pillow bar"
+    ],
+    "description_en": "Just two JR Yamanote stops from Tokyo Shinkansen Station, Super Hotel Premier Akihabara delivers exceptional cleanliness, quiet riverfront evenings, and superb rail connectivity to Ueno, Ginza, and Shinjuku. Guests enjoy natural hot spring baths, high-security PIN-code room entry, and a complimentary evening welcome bar.",
+    "price_from_jpy": 15000,
+    "price_from_usd": 100,
+    "rating": 4.4,
+    "review_count": 2100,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kyoto-cross-hotel-kyoto": {
+    "id": "kyoto-cross-hotel-kyoto",
+    "city": "kyoto",
+    "name_en": "Cross Hotel Kyoto",
+    "area": "Kawaramachi-Sanjo / Walkable to Gion & Pontocho",
+    "station": "Sanjo Keihan & Kyoto Shiyakusho-mae Subway Station",
+    "walk_minutes": 4,
+    "targets": [
+      "Couples",
+      "Family",
+      "Boutique Stay"
+    ],
+    "highlights": [
+      "Prime walkable location between Pontocho Alley, Kamo River & Gion",
+      "Generously sized rooms (starting from 25㎡) for large luggage",
+      "Separate Japanese soaking bathtub & rain shower in every room",
+      "Warm Kyoto-modern architecture & lively ground-floor cafe lounge"
+    ],
+    "description_en": "Tucked between vibrant Kawaramachi-dori and historic Pontocho dining alley, Cross Hotel Kyoto puts Nishiki Market, the Kamo River, and Gion within an easy stroll. Unlike compact business hotels, every guest room offers generous floor space for suitcases and a relaxing separate bath and vanity area.",
+    "price_from_jpy": 21000,
+    "price_from_usd": 140,
+    "rating": 4.7,
+    "review_count": 2650,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kyoto-miyako-city-kintetsu-kyoto-station": {
+    "id": "kyoto-miyako-city-kintetsu-kyoto-station",
+    "city": "kyoto",
+    "name_en": "Miyako City Kintetsu Kyoto Station",
+    "area": "Inside Kyoto Station Building",
+    "station": "JR & Shinkansen Kyoto Station (Hachijo Exit)",
+    "walk_minutes": 1,
+    "targets": [
+      "Transit",
+      "Family",
+      "First-Time Visitors"
+    ],
+    "highlights": [
+      "Directly inside Kyoto Station—step off the Shinkansen under cover",
+      "Free self-service baggage lockers before check-in & after check-out",
+      "Direct KIX Airport Haruka Express & Nara/Fushimi Inari train access",
+      "Spotless soundproofed rooms with keycard elevator security"
+    ],
+    "description_en": "Connected directly inside the Kyoto Station complex, Miyako City Kintetsu Kyoto Station eliminates taxi lines and rainy walks with heavy suitcases. Drop your bags in the complimentary guest lockers minutes after arriving on the Shinkansen or KIX Haruka Express and head straight to Fushimi Inari or Arashiyama.",
+    "price_from_jpy": 16500,
+    "price_from_usd": 110,
+    "rating": 4.5,
+    "review_count": 3100,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kyoto-ab-hotel-shijo-horikawa": {
+    "id": "kyoto-ab-hotel-shijo-horikawa",
+    "city": "kyoto",
+    "name_en": "AB Hotel Kyoto Shijo Horikawa",
+    "area": "Shijo-Horikawa / Central Kyoto",
+    "station": "Hankyu Omiya Station & Shijo Subway Station",
+    "walk_minutes": 7,
+    "targets": [
+      "Budget",
+      "Solo Travel",
+      "High Value"
+    ],
+    "highlights": [
+      "Located directly on Shijo Street with easy bus & rail links",
+      "Separate men's & women's communal public bath for sore feet",
+      "Quick access to Nishiki Market, Nijo Castle & Arashiyama",
+      "Clean, practical rooms at standout Kyoto value rates"
+    ],
+    "description_en": "Situated along central Shijo Street, AB Hotel Kyoto Shijo Horikawa is a smart, wallet-friendly base for travelers who want clean modern rooms and a soothing public bath without paying peak downtown luxury prices. Nearby Hankyu, Randen, and Subway lines make reaching Arashiyama, Gion, and Kyoto Station effortless.",
+    "price_from_jpy": 11000,
+    "price_from_usd": 73,
+    "rating": 4.3,
+    "review_count": 1420,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "osaka-cross-hotel-osaka": {
+    "id": "osaka-cross-hotel-osaka",
+    "city": "osaka",
+    "name_en": "Cross Hotel Osaka",
+    "area": "Namba / Steps from Dotonbori Canal",
+    "station": "Namba Subway Station (Exit 14)",
+    "walk_minutes": 3,
+    "targets": [
+      "Foodies",
+      "Couples",
+      "Family"
+    ],
+    "highlights": [
+      "1 min walk to the iconic Dotonbori Glico Sign & Shinsaibashi Arcade",
+      "Easy walk from Nankai Namba Station (38 min direct from KIX Airport)",
+      "Spacious guest rooms (24㎡+) with deep separate soaking tubs",
+      "Stylish design & sound-insulated comfort right in central Minami"
+    ],
+    "description_en": "Positioned on tree-lined Midosuji Boulevard literally steps from the Dotonbori Glico Sign, Cross Hotel Osaka puts Osaka's famous street food, Kuromon Market, and Shinsaibashi shopping right outside your lobby—while insulating you in spacious, quiet rooms with separate Japanese bath and shower areas.",
+    "price_from_jpy": 20500,
+    "price_from_usd": 137,
+    "rating": 4.6,
+    "review_count": 3400,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "osaka-vessel-inn-shinsaibashi": {
+    "id": "osaka-vessel-inn-shinsaibashi",
+    "city": "osaka",
+    "name_en": "Vessel Inn Shinsaibashi",
+    "area": "Shinsaibashi / Central Midosuji Line",
+    "station": "Shinsaibashi Subway Station (North Exit 2)",
+    "walk_minutes": 5,
+    "targets": [
+      "Solo Female",
+      "Family",
+      "Smart Value"
+    ],
+    "highlights": [
+      "5 min walk from Shinsaibashi Station (direct to Shin-Osaka & Umeda)",
+      "Complimentary welcome drinks & acclaimed local seafood breakfast",
+      "Family-friendly policy & top-notch elevator security",
+      "10 min walk to Dotonbori on a cleaner, quieter side street"
+    ],
+    "description_en": "Just five minutes on foot from Shinsaibashi Subway Station, Vessel Inn Shinsaibashi strikes the ideal balance between lively shopping access and restful sleep. Travelers rave about the spotless modern rooms, generous complimentary amenity bar, welcoming staff, and one-train Midosuji Line access to Shin-Osaka Shinkansen Station.",
+    "price_from_jpy": 13500,
+    "price_from_usd": 90,
+    "rating": 4.4,
+    "review_count": 2280,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "osaka-miyako-city-osaka-tennoji": {
+    "id": "osaka-miyako-city-osaka-tennoji",
+    "city": "osaka",
+    "name_en": "Miyako City Osaka Tennoji",
+    "area": "Tennoji / Direct KIX Airport Hub",
+    "station": "JR & Subway Tennoji Station (Direct Underground Link)",
+    "walk_minutes": 1,
+    "targets": [
+      "Transit",
+      "Budget",
+      "Solo Travel"
+    ],
+    "highlights": [
+      "Direct underground connection to JR & Subway Tennoji Station",
+      "35 min direct train from KIX Airport via JR Haruka Limited Express",
+      "Direct JR Loop Line access to Universal Studios Japan & Osaka Castle",
+      "Adjacent to Abeno Harukas observation deck, malls & Tenshiba Park"
+    ],
+    "description_en": "Directly linked underground to Tennoji Station, Miyako City Osaka Tennoji is one of Osaka's smartest high-value bases. Arrive from Kansai Airport in 35 minutes without stepping outdoors, hop on direct trains to Nara, USJ, or Namba, and enjoy surrounded department store dining and skyline views next door.",
+    "price_from_jpy": 12000,
+    "price_from_usd": 80,
+    "rating": 4.3,
+    "review_count": 2540,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kanazawa-hotel-mystays-premier-kanazawa": {
+    "id": "kanazawa-hotel-mystays-premier-kanazawa",
+    "city": "kanazawa",
+    "name_en": "HOTEL MYSTAYS Premier Kanazawa",
+    "area": "Kanazawa Station West Exit",
+    "station": "JR Kanazawa Station (Kanazawa Port / West Exit)",
+    "walk_minutes": 5,
+    "targets": [
+      "Spacious Rooms",
+      "Family",
+      "Smart Value"
+    ],
+    "highlights": [
+      "All rooms 30㎡ or larger—nearly double typical Japanese hotel sizes",
+      "5 min walk from Hokuriku Shinkansen Kanazawa Station & Shirakawa-go buses",
+      "Complimentary guest fitness gym, library lounge & on-site coin laundry",
+      "Exceptional nightly value for couples, families & longer Japan trips"
+    ],
+    "description_en": "Renowned for having every single room measure 30 square meters or larger, HOTEL MYSTAYS Premier Kanazawa lets you open multiple large suitcases with ease just five minutes from JR Kanazawa Station. Combined with on-site laundry machines and a fitness room, it is an unbeatable mid-trip recharge stop between Tokyo and Kyoto.",
+    "price_from_jpy": 11500,
+    "price_from_usd": 77,
+    "rating": 4.5,
+    "review_count": 3150,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kanazawa-dormy-inn-kanazawa": {
+    "id": "kanazawa-dormy-inn-kanazawa",
+    "city": "kanazawa",
+    "name_en": "Dormy Inn Kanazawa Natural Hot Spring",
+    "area": "Kanazawa Station East Exit (Tsuzumi-mon Side)",
+    "station": "JR Kanazawa Station (Kenrokuen / East Exit)",
+    "walk_minutes": 2,
+    "targets": [
+      "Onsen",
+      "Solo Travel",
+      "Transit"
+    ],
+    "highlights": [
+      "2 min walk from Kanazawa Station's iconic wooden Tsuzumi-mon Gate",
+      "Top-floor genuine natural hot spring indoor/outdoor baths & sauna",
+      "Free late-night Yonaki Soba ramen & post-bath ice pops",
+      "Steps from Kanazawa Loop Bus terminal for Kenrokuen & Higashi Chaya"
+    ],
+    "description_en": "Just a 2-minute walk from Kanazawa Station's famous Tsuzumi-mon Gate and sightseeing bus terminal, Dormy Inn Kanazawa features a genuine natural hot spring bath complex on its top floor. Unwind in the open-air onsen and sauna after exploring samurai lanes, then enjoy free late-night ramen.",
+    "price_from_jpy": 13500,
+    "price_from_usd": 90,
+    "rating": 4.5,
+    "review_count": 2480,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kanazawa-mitsui-garden-hotel-kanazawa": {
+    "id": "kanazawa-mitsui-garden-hotel-kanazawa",
+    "city": "kanazawa",
+    "name_en": "Mitsui Garden Hotel Kanazawa",
+    "area": "Omicho Market & Kanazawa Castle Area",
+    "station": "Minamicho-Oyama-Jinja Bus Stop (3 min walk to Omicho Market)",
+    "walk_minutes": 2,
+    "targets": [
+      "Couples",
+      "Culture Lovers",
+      "Solo Female"
+    ],
+    "highlights": [
+      "3 min walk to Omicho Seafood Market & walkable to Kenrokuen Garden",
+      "Panoramic top-floor public bath overlooking Kanazawa Castle Park",
+      "Elegant interiors showcasing local Kaga Yuzen, Kutani ware & gold leaf",
+      "High keycard security & acclaimed Ishikawa artisanal breakfast buffet"
+    ],
+    "description_en": "Blending contemporary luxury with traditional Ishikawa craftsmanship, Mitsui Garden Hotel Kanazawa sits right in the walkable cultural heart of the city. Stroll to Omicho Market in three minutes, walk to Kanazawa Castle and Kenrokuen Garden, and soak in the scenic top-floor bath overlooking castle greenery.",
+    "price_from_jpy": 16000,
+    "price_from_usd": 107,
+    "rating": 4.6,
+    "review_count": 2190,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
   }
 }

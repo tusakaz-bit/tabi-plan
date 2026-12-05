@@ -32,5 +32,161 @@
     ],
     "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32581\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-partner-id=\"9TIPPBI\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/fukuoka-l32581/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-02"
+  },
+  "tokyo": {
+    "slug": "tokyo",
+    "name_en": "Tokyo",
+    "ja_path": "/tokyo/",
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Tokyo near Shinjuku, Asakusa & Akihabara (2026) | TABI-PLAN",
+      "meta_description": "Discover clean, safe, and station-adjacent hotels in Tokyo across Shinjuku, Asakusa, and Akihabara. Curated stays with easy Haneda & Narita airport transit.",
+      "og_image": "https://tabi-plan.org/bg_tokyo_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Tokyo near Shinjuku, Asakusa & Major JR Hubs",
+      "subtitle": "Spotless, secure, and transit-connected stays curated for effortless sightseeing across Japan's capital.",
+      "bg_image": "/bg_tokyo_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "How to Save Hours of Transit Time When Staying in Tokyo",
+        "body_html": "<p>Tokyo is a sprawling metropolis connected by the JR Yamanote loop line and Tokyo Metro subways. Choosing a hotel within a <strong>5-minute walk of a major rail hub</strong> saves tremendous energy when carrying luggage from <strong>Haneda Airport (25–40 min to central Tokyo)</strong> or <strong>Narita Airport (40–60 min via Narita Express or Keisei Skyliner)</strong>, and makes daily sightseeing seamless.</p>"
+      },
+      {
+        "heading": "Choosing the Right Area: Shinjuku vs. Asakusa vs. Akihabara",
+        "body_html": "<ul><li><strong>Shinjuku:</strong> Tokyo's liveliest entertainment and dining district, with direct trains to Shibuya, Harajuku, Hakone, and Mount Fuji.</li><li><strong>Asakusa:</strong> Rich in traditional Edo atmosphere around Senso-ji Temple, offering direct subway/train links from both Narita and Haneda airports at great value.</li><li><strong>Akihabara &amp; Central JR Line:</strong> Just two stops from Tokyo Shinkansen Station on the JR Yamanote Line—quiet at night, spotless, and ideal for bullet train travelers.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Tokyo",
+        "body_html": "<ul><li><strong>Which Tokyo neighborhood is best for first-time visitors?</strong> Shinjuku is unbeatable for vibrant nightlife and west-side sights (Shibuya &amp; Harajuku), while Asakusa and Akihabara offer calmer evenings, traditional culture, and faster access to Tokyo Shinkansen Station.</li><li><strong>Are Tokyo hotel rooms small for large suitcases?</strong> Compact rooms are common in central Tokyo, so we prioritize hotels with smart under-bed luggage storage, spacious bathrooms, or larger twin layouts, plus reliable front-desk baggage holding.</li><li><strong>Is it better to fly into Haneda or Narita?</strong> Haneda (HND) is much closer to central Tokyo, though Narita (NRT) connects smoothly via the Narita Express (to Shinjuku/Tokyo) and Keisei lines (to Ueno/Asakusa).</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Best Clean & Station-Adjacent Hotels in Tokyo",
+        "url": "/en/guides/tokyo-clean-station-hotels/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-05"
+  },
+  "kyoto": {
+    "slug": "kyoto",
+    "name_en": "Kyoto",
+    "ja_path": "/kyoto/",
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Kyoto near Shijo-Kawaramachi & Kyoto Station (2026) | TABI-PLAN",
+      "meta_description": "Find the best clean, well-located, and high-value hotels in Kyoto near Shijo-Kawaramachi, Gion, and Kyoto Station. Ideal bases for temples, Nishiki Market, and day trips.",
+      "og_image": "https://tabi-plan.org/bg_kyoto_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Kyoto near Shijo-Kawaramachi & Kyoto Station",
+      "subtitle": "Walkable downtown bases and Shinkansen-connected stays for exploring Kyoto's historic temples, shrines, and dining alleys.",
+      "bg_image": "/bg_kyoto_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Navigating Kyoto Without Bus Crowds: Train & Subway Strategy",
+        "body_html": "<p>While Kyoto's city buses can get crowded during cherry blossom and autumn foliage seasons, staying near a <strong>Subway Karasuma, Keihan, Hankyu, or JR station</strong> lets you bypass road traffic completely. From Kansai International Airport (KIX), the <strong>JR Haruka Limited Express reaches Kyoto Station in about 80 minutes</strong> without transfers.</p>"
+      },
+      {
+        "heading": "Choosing the Right Area: Downtown Kawaramachi vs. Kyoto Station vs. Shijo-Horikawa",
+        "body_html": "<ul><li><strong>Shijo-Kawaramachi &amp; Sanjo:</strong> Best for evening strolls along the Kamo River, Pontocho dining alleys, Nishiki Market, and walking directly into Gion.</li><li><strong>Kyoto Station Area:</strong> Unbeatable convenience for Shinkansen arrivals, luggage storage, and fast JR trains to Fushimi Inari, Arashiyama, Nara, and Osaka.</li><li><strong>Shijo-Horikawa (Central Kyoto):</strong> A quieter, budget-friendly corridor with direct transit links to both Arashiyama and Gion, plus relaxing public baths.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Kyoto",
+        "body_html": "<ul><li><strong>Should I stay near Kyoto Station or in downtown Kawaramachi/Gion?</strong> Choose Kyoto Station for short stays, heavy luggage, or frequent day trips; choose Kawaramachi/Sanjo if you want historic streets, cafes, and lively dinner spots right outside your door.</li><li><strong>Does Kyoto charge an accommodation tax?</strong> Yes, Kyoto City levies a small municipal accommodation tax per person per night (varying by room rate), typically payable at check-in if not already included.</li><li><strong>When is the best time of day to visit popular shrines?</strong> Arriving at Fushimi Inari Taisha, Kiyomizu-dera, or Arashiyama Bamboo Grove before 8:00 AM offers peaceful photo opportunities long before tour crowds arrive.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Best Value & Central Hotels in Kyoto",
+        "url": "/en/guides/kyoto-central-value-hotels/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-05"
+  },
+  "osaka": {
+    "slug": "osaka",
+    "name_en": "Osaka",
+    "ja_path": "/osaka/",
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Osaka near Namba, Shinsaibashi & Tennoji (2026) | TABI-PLAN",
+      "meta_description": "Discover clean, safe, and high-value hotels in Osaka near Dotonbori/Namba, Shinsaibashi, and Tennoji. Easy KIX airport access and walkable street food districts.",
+      "og_image": "https://tabi-plan.org/bg_osaka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Osaka near Namba, Shinsaibashi & Tennoji",
+      "subtitle": "Foodie-friendly, transit-connected hotels in Japan's kitchen—with direct airport links and easy day trips across Kansai.",
+      "bg_image": "/bg_osaka_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Why Osaka is the Ultimate Base for Street Food & Kansai Day Trips",
+        "body_html": "<p>Known as <em>Tenka no Daidokoro</em> (the Nation's Kitchen), Osaka combines neon-lit street food culture with direct train links to <strong>Kansai International Airport (KIX in 35–45 minutes)</strong>, Universal Studios Japan (USJ), Kyoto, Nara, and Kobe. Staying along the central <strong>Midosuji Subway Line</strong> connects Shin-Osaka Shinkansen Station, Umeda, Shinsaibashi, Namba, and Tennoji on a single train.</p>"
+      },
+      {
+        "heading": "Choosing the Right Area: Namba vs. Shinsaibashi vs. Tennoji",
+        "body_html": "<ul><li><strong>Namba &amp; Dotonbori:</strong> The energetic heart of Osaka street food (takoyaki, okonomiyaki, kushikatsu) with direct Nankai Rapi:t airport express trains from KIX.</li><li><strong>Shinsaibashi:</strong> Just north of Dotonbori, offering upscale shopping arcades, cleaner and quieter side streets, and effortless subway access for solo travelers and families.</li><li><strong>Tennoji:</strong> A spacious southern hub with direct 35-minute JR Haruka airport trains from KIX, JR Loop Line access to USJ, Abeno Harukas views, and great hotel value.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Osaka",
+        "body_html": "<ul><li><strong>Is Namba or Umeda/Shinsaibashi better for tourists?</strong> Namba puts you right beside Dotonbori's night lights and KIX Nankai trains, while Shinsaibashi is a 10-minute walk away with slightly calmer nights, and Tennoji offers unbeatable JR airport and Loop Line value.</li><li><strong>Can I visit Kyoto and Nara as day trips from an Osaka hotel?</strong> Easily—Nara is 35–45 minutes from Namba or Tennoji, and central Kyoto is under 45–55 minutes away by train, letting you enjoy Osaka's vibrant nightlife every evening.</li><li><strong>What is the fastest way from KIX Airport to Osaka hotels?</strong> Take the Nankai Rapi:t Limited Express (38 min) straight to Namba, or the JR Haruka Express (35 min) directly to Tennoji.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Explore Kyoto City Hotel Guide (Easy Day Trip or Next Stop)",
+        "url": "/en/kyoto/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-05"
+  },
+  "kanazawa": {
+    "slug": "kanazawa",
+    "name_en": "Kanazawa",
+    "ja_path": "/kanazawa/",
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Kanazawa near Kanazawa Station, Omicho Market & Kenrokuen (2026) | TABI-PLAN",
+      "meta_description": "Handpicked clean, spacious, and high-value hotels in Kanazawa near JR Kanazawa Station, Omicho Market, and Kenrokuen Garden. Ideal for Hokuriku Shinkansen travelers.",
+      "og_image": "https://tabi-plan.org/bg_kanazawa_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Kanazawa near Kanazawa Station & Omicho Market",
+      "subtitle": "Refined stays with spacious rooms, hot spring baths, and easy access to samurai districts, geisha teahouses, and Kenrokuen Garden.",
+      "bg_image": "/bg_kanazawa_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Why Kanazawa Offers Some of Japan's Best Hotel Value & Cultural Charm",
+        "body_html": "<p>Connected directly to Tokyo in <strong>2.5 hours via the Hokuriku Shinkansen</strong> and easily linked to Kyoto and Osaka via Tsuruga, Kanazawa preserves authentic Edo-era samurai and geisha districts without Kyoto-level crowds. Better yet, Kanazawa hotels offer <strong>noticeably larger rooms, natural hot spring baths, and lower nightly rates</strong> than Tokyo or Kyoto.</p>"
+      },
+      {
+        "heading": "Choosing the Right Area: Kanazawa Station vs. Omicho Market & Castle Park",
+        "body_html": "<ul><li><strong>Kanazawa Station Area (East &amp; West Exits):</strong> Best for Shinkansen convenience, highway buses to Shirakawa-go and Takayama, spacious modern rooms, and station-side hot spring hotels.</li><li><strong>Omicho Market &amp; Kanazawa Castle Area:</strong> Sits right in the walkable historic center—ideal for fresh seafood breakfasts at Omicho Market and morning walks to Kenrokuen Garden and Higashi Chaya District.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Kanazawa",
+        "body_html": "<ul><li><strong>How many nights should I spend in Kanazawa?</strong> Two to three nights is ideal: two full days for Kenrokuen Garden, Higashi Chaya, Nagamachi Samurai District, and the 21st Century Museum of Contemporary Art, plus an optional half-day trip to UNESCO-listed Shirakawa-go.</li><li><strong>Is it easy to walk from Kanazawa Station to major sights?</strong> Omicho Market is a pleasant 15-minute walk (or 5-minute bus ride) from Kanazawa Station, and the Kanazawa Loop Bus connects the station to Kenrokuen and Higashi Chaya every 15 minutes.</li><li><strong>Are public hot spring baths (onsen) foreigner-friendly in Kanazawa hotels?</strong> Yes—modern hotels in Kanazawa provide clear English bathing etiquette guides in guest rooms, along with complimentary towels and amenities.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Explore Tokyo City Hotel Guide (2.5 hrs via Hokuriku Shinkansen)",
+        "url": "/en/tokyo/"
+      },
+      {
+        "title": "Explore Kyoto City Hotel Guide (Golden Route Extension)",
+        "url": "/en/kyoto/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-05"
   }
 }
