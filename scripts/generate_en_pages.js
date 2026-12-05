@@ -798,16 +798,23 @@ function buildEnCityPages() {
 
 /**
  * 英語特集ガイドページ（/en/guides/[slug]/）をビルドする
+ * data/hotels_en.json を優先参照し、都市ページとホテル情報・アフィリエイトリンクを統一する
  */
 function buildEnGuidePages() {
-    if (!fs.existsSync(EN_GUIDES_PATH) || !fs.existsSync(EN_HOTELS_PATH)) {
-        console.log('⚠️ 英語用設定JSONが見つからないためスキップします。');
+    if (!fs.existsSync(EN_GUIDES_PATH)) {
+        console.log('⚠️ en_guides_config.json が見つからないためスキップします。');
         return [];
     }
 
     console.log('\nBuilding English guide pages (/en/guides/[slug]/)...');
     const guidesConfig = JSON.parse(fs.readFileSync(EN_GUIDES_PATH, 'utf8'));
-    const hotelsData = JSON.parse(fs.readFileSync(EN_HOTELS_PATH, 'utf8'));
+    const legacyHotelsData = fs.existsSync(EN_HOTELS_PATH)
+        ? JSON.parse(fs.readFileSync(EN_HOTELS_PATH, 'utf8'))
+        : {};
+    const cityHotelsData = fs.existsSync(DATA_HOTELS_EN_PATH)
+        ? JSON.parse(fs.readFileSync(DATA_HOTELS_EN_PATH, 'utf8'))
+        : {};
+    const hotelsData = { ...legacyHotelsData, ...cityHotelsData };
     const todayStr = new Date().toISOString().split('T')[0];
     const sitemapEntries = [];
 
@@ -837,7 +844,7 @@ function buildEnGuidePages() {
             .filter(Boolean);
 
         const hotelsGridHtml = targetHotels.length > 0
-            ? targetHotels.map(hotel => renderHotelCard(hotel)).join('')
+            ? targetHotels.map(hotel => (hotel.name_en ? renderCityHotelCard(hotel) : renderHotelCard(hotel))).join('')
             : `<p style="color: #475569;">Curated hotel recommendations for this area are being updated.</p>`;
 
         const mainContentHtml = `

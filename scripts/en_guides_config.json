@@ -20,7 +20,7 @@
       }
     ],
     "hotelIds": [
-      "resol-trinity-hakata"
+      "fukuoka-resol-trinity-hakata"
     ],
     "updatedAt": "2026-11-14"
   },
@@ -45,7 +45,7 @@
       }
     ],
     "hotelIds": [
-      "super-hotel-premier-akihabara"
+      "tokyo-super-hotel-premier-akihabara"
     ],
     "updatedAt": "2026-11-23"
   },
@@ -70,7 +70,7 @@
       }
     ],
     "hotelIds": [
-      "ab-hotel-kyoto-shijo-horikawa"
+      "kyoto-ab-hotel-shijo-horikawa"
     ],
     "updatedAt": "2026-11-23"
   }
