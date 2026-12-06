@@ -33,6 +33,12 @@
     <link rel="stylesheet" href="/style.css?v=20261011-ev">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        section[id] {
+            scroll-margin-top: 84px;
+        }
         /* ヘッダー・言語切替UI */
         .header .logo {
             flex-shrink: 0;
@@ -242,8 +248,8 @@
                         Handpicked clean, safe, and station-adjacent hotels across Japan—curated with local insight for international travelers.
                     </p>
                     <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 0.75rem;">
-                        <a href="/en/fukuoka/" style="background: #ffffff; color: #0f172a; padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 700; text-decoration: none;">
-                            Explore Fukuoka Hotels
+                        <a href="#destinations" style="background: #ffffff; color: #0f172a; padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 700; text-decoration: none;">
+                            Explore Destinations
                         </a>
                         <a href="#guides" style="background: rgba(255,255,255,0.18); color: #ffffff; border: 1px solid rgba(255,255,255,0.4); padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 600; text-decoration: none;">
                             Browse All Guides
@@ -255,7 +261,7 @@
                 </div>
             </section>
 
-            <section id="areas" style="padding: 1rem 0 2rem;">
+            <section id="destinations" style="padding: 1rem 0 2rem;">
                 <div class="container" style="max-width: 1100px; padding: 0 15px;">
                     <h2 style="font-size: 1.4rem; color: #0f172a; margin-bottom: 1.25rem; text-align: left;">Popular Destinations in Japan</h2>
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">

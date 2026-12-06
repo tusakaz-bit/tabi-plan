@@ -442,8 +442,8 @@ const STATIC_EN_PAGES = [
                         Handpicked clean, safe, and station-adjacent hotels across Japan—curated with local insight for international travelers.
                     </p>
                     <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 0.75rem;">
-                        <a href="/en/fukuoka/" style="background: #ffffff; color: #0f172a; padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 700; text-decoration: none;">
-                            Explore Fukuoka Hotels
+                        <a href="#destinations" style="background: #ffffff; color: #0f172a; padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 700; text-decoration: none;">
+                            Explore Destinations
                         </a>
                         <a href="#guides" style="background: rgba(255,255,255,0.18); color: #ffffff; border: 1px solid rgba(255,255,255,0.4); padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 600; text-decoration: none;">
                             Browse All Guides
@@ -455,7 +455,7 @@ const STATIC_EN_PAGES = [
                 </div>
             </section>
 
-            <section id="areas" style="padding: 1rem 0 2rem;">
+            <section id="destinations" style="padding: 1rem 0 2rem;">
                 <div class="container" style="max-width: 1100px; padding: 0 15px;">
                     <h2 style="font-size: 1.4rem; color: #0f172a; margin-bottom: 1.25rem; text-align: left;">Popular Destinations in Japan</h2>
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
@@ -506,6 +506,16 @@ const STATIC_EN_PAGES = [
                     <p style="margin-bottom: 1.5rem;">
                         Planning a trip to Japan involves navigating thousands of hotel options, complex transit hubs, and varying local amenities. Our mission is to simplify accommodation research by curating reliable hotels based on practical criteria that matter most to travelers—such as station proximity, cleanliness, security, luggage convenience, and overall value.
                     </p>
+
+                    <h2 style="font-size: 1.3rem; font-weight: 700; color: #0f172a; margin: 1.75rem 0 0.75rem;">Curated by a Local Japanese Editor Based in Fukuoka, Kyushu</h2>
+                    <p style="margin-bottom: 1rem;">
+                        TABI-PLAN is independently operated by a Japanese travel planner based in <strong>Fukuoka, the vibrant gateway to Kyushu</strong>. Rather than relying on generic automated lists, we evaluate every destination—from major hubs like <strong>Tokyo, Kyoto, Osaka, and Kanazawa</strong> to <strong>Fukuoka and Kyushu</strong>—using first-hand local knowledge of Japan's rail networks and neighborhood layouts.
+                    </p>
+                    <ul style="padding-left: 1.5rem; margin: 0 0 1.5rem;">
+                        <li style="margin-bottom: 0.6rem;"><strong>Station Exits &amp; Luggage-Friendly Routes:</strong> Japanese mega-stations can be confusing with heavy suitcases. We prioritize hotels with clear exit access, flat walking routes, and fast transfers from Shinkansen platforms and airports.</li>
+                        <li style="margin-bottom: 0.6rem;"><strong>Authentic Comfort &amp; Peace of Mind:</strong> We look closely at features international travelers love—such as relaxing Japanese public baths (<em>onsen</em> or communal baths), separate soaking tubs, keycard elevator security, and ladies-only floors.</li>
+                        <li style="margin-bottom: 0.6rem;"><strong>Zero Paid Rankings:</strong> Our hotel selections are never determined by advertising fees. Every stay is handpicked for genuine cleanliness, station convenience, and strong value for international visitors.</li>
+                    </ul>
 
                     <h2 style="font-size: 1.3rem; font-weight: 700; color: #0f172a; margin: 1.75rem 0 0.75rem;">What We Cover</h2>
                     <ul style="padding-left: 1.5rem; margin: 0 0 1.5rem;">
