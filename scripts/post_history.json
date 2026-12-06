@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 5012,
+    "hotelName": "天然温泉　八百治の湯　八百治博多ホテル",
+    "postedAt": "2026-12-06T03:08:01.765Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 184507,
+    "hotelName": "クロスライフ博多天神（オリックスホテルズ＆リゾーツ）",
+    "postedAt": "2026-12-06T03:08:01.764Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 44139,
+    "hotelName": "博多温泉　旅館　富士の苑",
+    "postedAt": "2026-12-06T03:08:01.764Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "エスリードホテル難波サウスＩＩＩ",
+    "postedAt": "2026-12-06T03:07:56.163Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "コートヤード・バイ・マリオット新大阪ステーション",
+    "postedAt": "2026-12-06T03:07:38.980Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "アパホテル〈福岡天神〉（２０２６年９月リブランドオープン）",
+    "postedAt": "2026-12-06T03:07:21.827Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "スーパーホテルＰｒｅｍｉｅｒ博多駅・筑紫口天然温泉",
+    "postedAt": "2026-12-06T03:07:04.594Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 187176,
     "hotelName": "トーセイホテル　ココネ築地銀座プレミア",
     "postedAt": "2026-12-06T03:03:21.940Z",
