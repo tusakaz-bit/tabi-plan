@@ -188,5 +188,119 @@
     ],
     "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"kanazawa\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"kanazawa\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/kanazawa-l32537/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-05"
+  },
+  "kumamoto": {
+    "slug": "kumamoto",
+    "name_en": "Kumamoto",
+    "ja_path": null,
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Kumamoto near Kumamoto Station & Kumamoto Castle (2026) | TABI-PLAN",
+      "meta_description": "Discover clean, safe, and well-located hotels in Kumamoto near JR Shinkansen Kumamoto Station and Sakuramachi/Shimotori. Easy 35-min bullet train access from Fukuoka.",
+      "og_image": "https://tabi-plan.org/bg_fukuoka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Kumamoto near Kumamoto Station & Kumamoto Castle",
+      "subtitle": "Modern station-front stays and hot spring hotels just 35 minutes from Fukuoka—your gateway to Kumamoto Castle and Mount Aso.",
+      "bg_image": "/bg_fukuoka_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Getting to Kumamoto from Fukuoka (Hakata Station & Fukuoka Airport)",
+        "body_html": "<p>Kumamoto is one of the easiest day or overnight trips from Fukuoka:</p><ul><li><strong>By Kyushu Shinkansen (Fastest):</strong> Direct bullet trains (<em>Mizuho</em>, <em>Sakura</em>, or <em>Tsubame</em>) from <strong>JR Hakata Station reach JR Kumamoto Station in just 32–40 minutes</strong>.</li><li><strong>By Highway Bus (Direct from Airport):</strong> The <em>Hinokuni-go</em> express bus departs directly from <strong>Fukuoka Airport (International &amp; Domestic Terminals)</strong> and Hakata/Tenjin to <strong>Kumamoto Sakuramachi Bus Terminal in about 1 hr 45 min – 2 hrs</strong> with no transfers.</li></ul>"
+      },
+      {
+        "heading": "Choosing the Right Area: Kumamoto Station vs. Sakuramachi & Shimotori",
+        "body_html": "<ul><li><strong>Kumamoto Station Area:</strong> Best for Shinkansen travelers, Mount Aso JR trains, and hassle-free luggage storage inside the modern Amu Plaza station complex.</li><li><strong>Sakuramachi &amp; Shimotori Arcade (Karashimacho):</strong> Connected by a 15-minute streetcar ride from Kumamoto Station; puts you steps from Kumamoto Castle, Sakuramachi Bus Terminal, and local <em>tonkotsu</em> ramen and <em>basashi</em> dining streets.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Kumamoto",
+        "body_html": "<ul><li><strong>Should I stay near Kumamoto Station or downtown near Kumamoto Castle?</strong> Choose Kumamoto Station if you are using the JR Kyushu Rail Pass for Mount Aso or Kagoshima day trips; choose Sakuramachi/Karashimacho if you want evening shopping arcades, restaurants, and castle views right outside your hotel.</li><li><strong>How do I get around Kumamoto city?</strong> The Kumamoto City Tram (streetcar) runs frequently between JR Kumamoto Station, Karashimacho, and Kumamoto Castle at a flat fare, and accepts IC cards (Suica/PASMO/NIMOCA).</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Explore Fukuoka City Hotel Guide (35 min via Shinkansen)",
+        "url": "/en/fukuoka/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-06"
+  },
+  "oita": {
+    "slug": "oita",
+    "name_en": "Oita (Beppu & Yufuin)",
+    "ja_path": null,
+    "status": "published",
+    "seo": {
+      "title": "Best Onsen Hotels in Beppu & Yufuin, Oita (2026) | TABI-PLAN",
+      "meta_description": "Curated hot spring hotels and ryokan stays near Beppu Station and Yufuin Station in Oita, Kyushu. Direct Sonic train and airport highway bus access from Fukuoka.",
+      "og_image": "https://tabi-plan.org/bg_fukuoka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Onsen Hotels in Beppu & Yufuin, Oita",
+      "subtitle": "Walkable hot spring hotels and scenic ryokan stays in Japan's premier onsen prefecture—accessible directly from Fukuoka.",
+      "bg_image": "/bg_fukuoka_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Getting to Beppu & Yufuin from Fukuoka (Hakata Station & Fukuoka Airport)",
+        "body_html": "<p>Oita's iconic hot spring towns—Beppu and Yufuin—are effortlessly connected to Fukuoka by scenic trains and direct airport buses:</p><ul><li><strong>To Beppu by JR Limited Express <em>Sonic</em>:</strong> Frequent direct trains from <strong>JR Hakata Station to JR Beppu Station take about 2 hours</strong>.</li><li><strong>To Yufuin by JR <em>Yufuin no Mori</em>:</strong> The famous sightseeing express train runs from <strong>Hakata Station to Yufuin Station in about 2 hours 15 minutes</strong> (advance seat reservation recommended).</li><li><strong>By Direct Highway Bus from Fukuoka Airport:</strong> Both the <em>Toyonokuni-go</em> (to Beppu Kitahama, ~2 hrs 10 min) and <em>Yufuin-go</em> (to Yufuin Station, ~1 hr 45 min) depart directly from <strong>Fukuoka Airport</strong> and Hakata Bus Terminal—no train transfers required with luggage.</li></ul>"
+      },
+      {
+        "heading": "Choosing Between Beppu and Yufuin",
+        "body_html": "<ul><li><strong>Beppu Station Area:</strong> Japan's highest-volume hot spring city, featuring steaming Hells of Beppu (<em>Jigoku Meguri</em>), lively retro streets, abundant affordable onsen hotels, and convenient local buses.</li><li><strong>Yufuin Station Area:</strong> A tranquil mountain valley town framed by Mount Yufu, known for boutique cafes, Kinrin Lake morning mist, and traditional open-air ryokan baths.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Oita",
+        "body_html": "<ul><li><strong>Can I visit Beppu and Yufuin on the same trip?</strong> Yes—Beppu and Yufuin are connected by a scenic 50-minute Kamenoi local bus ride over Mount Tsurumi or by JR train via Oita Station.</li><li><strong>Are Beppu and Yufuin hotel onsen baths tattoo-friendly?</strong> Communal baths generally restrict visible tattoos unless covered with small waterproof stickers, though many hotels in Beppu and Yufuin offer private reservable family baths (<em>kashikiri-buro</em>) or rooms with private open-air tubs.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Explore Fukuoka City Hotel Guide (Gateway for Yufuin & Beppu)",
+        "url": "/en/fukuoka/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-06"
+  },
+  "nagasaki": {
+    "slug": "nagasaki",
+    "name_en": "Nagasaki",
+    "ja_path": null,
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Nagasaki near Nagasaki Station & Shinchi Chinatown (2026) | TABI-PLAN",
+      "meta_description": "Handpicked clean, transit-friendly hotels in Nagasaki near JR Nagasaki Station, Shinchi Chinatown, and Shianbashi. Direct Shinkansen and highway bus access from Fukuoka.",
+      "og_image": "https://tabi-plan.org/bg_fukuoka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Nagasaki near Nagasaki Station & Chinatown",
+      "subtitle": "Station-connected stays and walkable downtown hotels for exploring Nagasaki's historic port, Peace Park, and Mount Inasa night views.",
+      "bg_image": "/bg_fukuoka_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Getting to Nagasaki from Fukuoka (Hakata Station & Fukuoka Airport)",
+        "body_html": "<p>Nagasaki's harborfront city center is connected to Fukuoka by the Nishi-Kyushu Shinkansen and direct highway buses:</p><ul><li><strong>By Rail (<em>Relay Kamome</em> + Nishi-Kyushu Shinkansen <em>Kamome</em>):</strong> Take the express from <strong>JR Hakata Station</strong> to Takeo-Onsen Station for a seamless cross-platform transfer onto the Shinkansen—reaching <strong>JR Nagasaki Station in about 1 hr 20 – 1 hr 30 min</strong>.</li><li><strong>By Direct Highway Bus (<em>Kyushu-go</em>):</strong> Direct buses run every 20–30 minutes from <strong>Fukuoka Airport</strong>, Hakata Bus Terminal, and Tenjin straight to <strong>Nagasaki Station in about 2 hrs – 2 hrs 20 min</strong> with zero transfers.</li></ul>"
+      },
+      {
+        "heading": "Choosing the Right Area: Nagasaki Station vs. Shinchi Chinatown & Shianbashi",
+        "body_html": "<ul><li><strong>Nagasaki Station Area:</strong> Ideal for Shinkansen and highway bus arrivals, Amu Plaza shopping, and easy streetcar access north to Peace Park and Atomic Bomb Museum.</li><li><strong>Shinchi Chinatown &amp; Hamamachi/Shianbashi:</strong> Just 5–8 minutes by streetcar from Nagasaki Station; puts you within walking distance of Dejima, Glover Garden, Shinchi Chinatown, and lively <em>champon</em> restaurants.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Nagasaki",
+        "body_html": "<ul><li><strong>How do I get around Nagasaki's sights?</strong> Nagasaki's nostalgic streetcars (trams) cover almost every major attraction—including Nagasaki Station, Peace Park, Dejima, Chinatown, and Glover Garden—at a simple flat fare per ride.</li><li><strong>What is the best way to see the Mount Inasa night view?</strong> Take a short bus or hotel shuttle to the Nagasaki Ropeway base station around sunset; staying near Nagasaki Station or downtown makes evening returns effortless.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Explore Fukuoka City Hotel Guide (1.5 hrs via Shinkansen)",
+        "url": "/en/fukuoka/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-06"
   }
 }

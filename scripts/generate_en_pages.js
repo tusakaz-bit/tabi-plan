@@ -398,8 +398,11 @@ function buildEnDestinationsGridHtml() {
         { slug: 'fukuoka', name: 'Fukuoka', areas: 'Hakata Station, Tenjin & Nakasu', fallbackHref: '/en/fukuoka/' },
         { slug: 'tokyo', name: 'Tokyo', areas: 'Shinjuku, Shibuya, Tokyo Station & Akihabara', fallbackHref: '/en/guides/tokyo-clean-station-hotels/' },
         { slug: 'kyoto', name: 'Kyoto', areas: 'Kyoto Station, Shijo-Kawaramachi & Gion', fallbackHref: '/en/guides/kyoto-central-value-hotels/' },
-        { slug: 'osaka', name: 'Osaka', areas: 'Namba, Shinsaibashi & Shin-Osaka', fallbackHref: '#guides' },
-        { slug: 'kanazawa', name: 'Kanazawa', areas: 'Kanazawa Station, Kenrokuen & Higashi Chaya', fallbackHref: '#guides' }
+        { slug: 'osaka', name: 'Osaka', areas: 'Namba, Shinsaibashi & Tennoji', fallbackHref: '/en/osaka/' },
+        { slug: 'kanazawa', name: 'Kanazawa', areas: 'Kanazawa Station, Kenrokuen & Omicho Market', fallbackHref: '/en/kanazawa/' },
+        { slug: 'kumamoto', name: 'Kumamoto', areas: 'Kumamoto Station, Castle & Sakuramachi', fallbackHref: '/en/kumamoto/' },
+        { slug: 'oita', name: 'Oita (Beppu & Yufuin)', areas: 'Beppu Station, Yufuin & Onsen', fallbackHref: '/en/oita/' },
+        { slug: 'nagasaki', name: 'Nagasaki', areas: 'Nagasaki Station, Chinatown & Shianbashi', fallbackHref: '/en/nagasaki/' }
     ];
 
     return destinations.map(dest => {
@@ -428,7 +431,7 @@ const STATIC_EN_PAGES = [
         sitemapPriority: '0.9',
         sitemapChangefreq: 'weekly',
         title: 'TABI-PLAN | Curated Clean & High-Value Hotels Across Japan',
-        metaDescription: 'Discover handpicked, clean, and well-located hotels in Tokyo, Kyoto, Osaka, Fukuoka, and Kanazawa. Independent travel guides for international visitors to Japan.',
+        metaDescription: 'Discover handpicked, clean, and well-located hotels in Tokyo, Kyoto, Osaka, Kanazawa, Fukuoka, Kumamoto, Oita (Beppu & Yufuin), and Nagasaki. Independent travel guides for visitors to Japan.',
         jaEquivalentPath: '/',
         heroBgImage: "url('/bg_tokyo_new.jpg')",
         getMainContentHtml: () => {
@@ -458,7 +461,7 @@ const STATIC_EN_PAGES = [
             <section id="destinations" style="padding: 1rem 0 2rem;">
                 <div class="container" style="max-width: 1100px; padding: 0 15px;">
                     <h2 style="font-size: 1.4rem; color: #0f172a; margin-bottom: 1.25rem; text-align: left;">Popular Destinations in Japan</h2>
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem;">
                         ${destinationsGridHtml}
                     </div>
                 </div>

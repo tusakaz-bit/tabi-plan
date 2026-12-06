@@ -403,5 +403,248 @@
     "agoda_url": "https://www.kqzyfj.com/click-101945599-17364407?url=https%3A%2F%2Fwww.agoda.com%2Fen-gb%2Fmitsui-garden-hotel-kanazawa%2Fhotel%2Fkanazawa-jp.html",
     "tripcom_url": "https://www.trip.com/t/npilXUdBSX2",
     "rakuten_en_url": ""
+  },
+  "kumamoto-the-blossom-kumamoto": {
+    "id": "kumamoto-the-blossom-kumamoto",
+    "city": "kumamoto",
+    "name_en": "THE BLOSSOM KUMAMOTO",
+    "area": "JR Kumamoto Station (Direct Access)",
+    "station": "JR & Shinkansen Kumamoto Station (Shirakawa Exit)",
+    "walk_minutes": 1,
+    "targets": [
+      "First-Time Visitors",
+      "Couples",
+      "Family"
+    ],
+    "highlights": [
+      "Directly connected to JR Kumamoto Station & Amu Plaza shopping mall",
+      "35 min via Kyushu Shinkansen from Hakata Station (Fukuoka)",
+      "Spacious guest-only public bath (Daiyokujo) & sauna with garden views",
+      "Contemporary Kumamoto craft interiors & fitness room"
+    ],
+    "description_en": "Operated by JR Kyushu inside the Amu Plaza Kumamoto complex, THE BLOSSOM KUMAMOTO offers effortless 1-minute access straight from the Shinkansen gates. Guests love the spotless modern rooms, relaxing guest-only communal bath and sauna, and abundant dining options right downstairs.",
+    "price_from_jpy": 15500,
+    "price_from_usd": 103,
+    "rating": 4.7,
+    "review_count": 2150,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kumamoto-dormy-inn-kumamoto": {
+    "id": "kumamoto-dormy-inn-kumamoto",
+    "city": "kumamoto",
+    "name_en": "Dormy Inn Kumamoto Natural Hot Spring",
+    "area": "Karashimacho & Sakuramachi / Near Kumamoto Castle",
+    "station": "Sakuramachi Bus Terminal & Karashimacho Tram Stop",
+    "walk_minutes": 2,
+    "targets": [
+      "Onsen",
+      "Solo Travel",
+      "Sightseeing"
+    ],
+    "highlights": [
+      "2 min walk from Sakuramachi Bus Terminal (direct bus from Fukuoka Airport)",
+      "Top-floor 13F natural hot spring indoor/outdoor bath & sauna",
+      "Complimentary late-night Yonaki Soba ramen & post-bath ice pops",
+      "10 min walk to Kumamoto Castle & Shimotori Shopping Arcade"
+    ],
+    "description_en": "Just two minutes from Sakuramachi Bus Terminal and the Karashimacho streetcar stop, Dormy Inn Kumamoto pairs unbeatable downtown sightseeing convenience with a genuine top-floor natural hot spring bath. Relax in the open-air bath after visiting Kumamoto Castle, then enjoy free late-night ramen.",
+    "price_from_jpy": 12000,
+    "price_from_usd": 80,
+    "rating": 4.5,
+    "review_count": 2680,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kumamoto-mitsui-garden-hotel-kumamoto": {
+    "id": "kumamoto-mitsui-garden-hotel-kumamoto",
+    "city": "kumamoto",
+    "name_en": "Mitsui Garden Hotel Kumamoto",
+    "area": "Central Kumamoto / Karashimacho & Shimotori",
+    "station": "Karashimacho Tram Stop & Sakuramachi Bus Terminal",
+    "walk_minutes": 5,
+    "targets": [
+      "Smart Value",
+      "Solo Female",
+      "Business"
+    ],
+    "highlights": [
+      "5 min walk from Karashimacho Tram Stop & Sakuramachi Bus Terminal",
+      "24-hour front desk, keycard security & Kumamon-themed rooms available",
+      "Quiet downtown side street near Kumamoto Castle & local ramen shops",
+      "Great value nightly rates with dependable Mitsui Garden cleanliness"
+    ],
+    "description_en": "Set on a calm street within walking distance of Kumamoto Castle, Sakuramachi Bus Terminal, and the lively Shimotori arcade, Mitsui Garden Hotel Kumamoto delivers reliable cleanliness, friendly multilingual service, and strong value for solo travelers and couples exploring central Kyushu.",
+    "price_from_jpy": 9800,
+    "price_from_usd": 65,
+    "rating": 4.3,
+    "review_count": 1790,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "oita-kamenoi-hotel-beppu": {
+    "id": "oita-kamenoi-hotel-beppu",
+    "city": "oita",
+    "name_en": "Kamenoi Hotel Beppu",
+    "area": "Beppu Station Area",
+    "station": "JR Beppu Station (East Exit)",
+    "walk_minutes": 4,
+    "targets": [
+      "Family",
+      "Onsen",
+      "Transit"
+    ],
+    "highlights": [
+      "4 min walk from JR Beppu Station (direct Sonic Express from Hakata)",
+      "Spacious natural hot spring communal bath & open-air garden bath",
+      "Large family-friendly twin & triple rooms with Beppu Bay or mountain views",
+      "Steps from Beppu Station bus stops for Hells of Beppu (Jigoku Meguri)"
+    ],
+    "description_en": "One of Beppu's most beloved and convenient hot spring hotels, Kamenoi Hotel Beppu sits just a 4-minute walk from JR Beppu Station. Enjoy generous natural hot spring baths, spacious rooms suited for families or groups with luggage, and effortless access to local buses for the Hells of Beppu.",
+    "price_from_jpy": 13000,
+    "price_from_usd": 87,
+    "rating": 4.4,
+    "review_count": 2940,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "oita-nishitetsu-resort-inn-beppu": {
+    "id": "oita-nishitetsu-resort-inn-beppu",
+    "city": "oita",
+    "name_en": "Nishitetsu Resort Inn Beppu",
+    "area": "Beppu Kitahama / Highway Bus Terminal",
+    "station": "Beppu Kitahama Bus Stop (1 min) & JR Beppu Station",
+    "walk_minutes": 8,
+    "targets": [
+      "Smart Value",
+      "Solo Travel",
+      "Onsen"
+    ],
+    "highlights": [
+      "1 min walk from Beppu Kitahama Highway Bus Stop (direct from Fukuoka Airport)",
+      "Natural Beppu hot spring indoor & outdoor baths (100% source-fed)",
+      "Clean, practical rooms at standout budget-friendly onsen rates",
+      "Surrounded by local izakayas, YouMe Town mall & seaside promenade"
+    ],
+    "description_en": "Located right beside the Beppu Kitahama highway bus stop—where direct buses from Fukuoka Airport and Hakata arrive—Nishitetsu Resort Inn Beppu lets you experience genuine Beppu natural hot spring indoor and open-air baths at unbeatable value, just an 8-minute level walk from JR Beppu Station.",
+    "price_from_jpy": 9500,
+    "price_from_usd": 63,
+    "rating": 4.3,
+    "review_count": 2120,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "oita-yufuin-kotobuki-hananosho": {
+    "id": "oita-yufuin-kotobuki-hananosho",
+    "city": "oita",
+    "name_en": "Yufuin Kotobuki Hananosho",
+    "area": "Yufuin Station Area / Mount Yufu View",
+    "station": "JR Yufuin Station & Yufuin Bus Center",
+    "walk_minutes": 5,
+    "targets": [
+      "Couples",
+      "Onsen",
+      "Ryokan Stay"
+    ],
+    "highlights": [
+      "5 min flat walk from JR Yufuin Station & Fukuoka Airport bus terminal",
+      "Scenic natural hot spring open-air baths overlooking Mount Yufu",
+      "Traditional Japanese hospitality, tatami lounges & optional kaiseki dining",
+      "Easy stroll to Yunotsubo Shopping Street & Kinrin Lake"
+    ],
+    "description_en": "Just a 5-minute level walk from JR Yufuin Station and the highway bus center, Yufuin Kotobuki Hananosho gives you classic hot spring ryokan serenity without needing a taxi. Soak in open-air onsen baths framed by Mount Yufu and stroll straight out to Yufuin's boutique cafes and Kinrin Lake.",
+    "price_from_jpy": 24000,
+    "price_from_usd": 160,
+    "rating": 4.5,
+    "review_count": 1350,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "nagasaki-jr-kyushu-hotel-nagasaki": {
+    "id": "nagasaki-jr-kyushu-hotel-nagasaki",
+    "city": "nagasaki",
+    "name_en": "JR Kyushu Hotel Nagasaki",
+    "area": "JR Nagasaki Station (Direct Access)",
+    "station": "JR & Shinkansen Nagasaki Station",
+    "walk_minutes": 1,
+    "targets": [
+      "Transit",
+      "First-Time Visitors",
+      "Solo Female"
+    ],
+    "highlights": [
+      "Directly connected to JR Nagasaki Station & Amu Plaza Nagasaki",
+      "3 min walk to Nagasaki Ken-ei Highway Bus Terminal (direct from Fukuoka)",
+      "Tram stop right outside for Peace Park, Chinatown & Glover Garden",
+      "Spotless rooms with keycard security & separate soaking tub options"
+    ],
+    "description_en": "Connected directly to JR Nagasaki Station—terminal for the Nishi-Kyushu Shinkansen Kamome—JR Kyushu Hotel Nagasaki makes arriving with luggage effortless in any weather. Step outside to catch Nagasaki's nostalgic streetcars north to Peace Park or south to Chinatown and Glover Garden.",
+    "price_from_jpy": 11500,
+    "price_from_usd": 77,
+    "rating": 4.4,
+    "review_count": 2380,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "nagasaki-dormy-inn-nagasaki-shinchi": {
+    "id": "nagasaki-dormy-inn-nagasaki-shinchi",
+    "city": "nagasaki",
+    "name_en": "Dormy Inn Nagasaki Shinchi Chinatown",
+    "area": "Shinchi Chinatown / Central Sightseeing Hub",
+    "station": "Shinchi Chinatown Tram Stop",
+    "walk_minutes": 2,
+    "targets": [
+      "Sightseeing",
+      "Couples",
+      "Solo Travel"
+    ],
+    "highlights": [
+      "Directly facing Nagasaki Shinchi Chinatown & 2 min from the tram hub",
+      "Relaxing communal public bath (Tsurukou no Yu) & dry sauna",
+      "Complimentary late-night Yonaki Soba ramen & welcome amenities",
+      "Walkable to Dejima, Hamamachi Arcade & Glover Garden slopes"
+    ],
+    "description_en": "Set right across from the colorful gates of Nagasaki Shinchi Chinatown and two minutes from the main streetcar transfer stop, Dormy Inn Nagasaki Shinchi Chinatown is ideal for sightseeing on foot. Unwind in the soothing communal bath and sauna after exploring Dejima and Glover Garden.",
+    "price_from_jpy": 11000,
+    "price_from_usd": 73,
+    "rating": 4.5,
+    "review_count": 2510,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "nagasaki-hotel-forza-nagasaki": {
+    "id": "nagasaki-hotel-forza-nagasaki",
+    "city": "nagasaki",
+    "name_en": "Hotel Forza Nagasaki",
+    "area": "Hamamachi Arcade & Shianbashi",
+    "station": "Kankodori Tram Stop (Hamamachi Arcade)",
+    "walk_minutes": 1,
+    "targets": [
+      "Couples",
+      "Solo Female",
+      "Smart Value"
+    ],
+    "highlights": [
+      "1 min walk from Kankodori Tram Stop inside covered Hamamachi Arcade",
+      "Modern, spacious rooms with in-room massage cushions or chairs",
+      "Separate bath & toilet room layouts available for extra comfort",
+      "Steps from Shianbashi dining alleys, Chinatown & Megane Bridge"
+    ],
+    "description_en": "Tucked inside the covered Hamamachi shopping arcade just one minute from Kankodori Tram Stop, Hotel Forza Nagasaki blends stylish comfort with smart room amenities like in-room massagers and separate bathroom layouts—making it a top pick for couples and solo female travelers.",
+    "price_from_jpy": 10500,
+    "price_from_usd": 70,
+    "rating": 4.5,
+    "review_count": 1960,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
   }
 }

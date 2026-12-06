@@ -1452,4 +1452,22 @@
     <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://tabi-plan.org/en/kumamoto/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tabi-plan.org/en/oita/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tabi-plan.org/en/nagasaki/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
