@@ -31,22 +31,35 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         /* ヘッダー・言語切替UI */
+        .header .logo {
+            flex-shrink: 0;
+            white-space: nowrap;
+        }
         .en-nav {
             display: flex;
             align-items: center;
-            gap: 0.25rem;
+            gap: 1.05rem;
+            flex-wrap: nowrap;
+        }
+        .en-nav > a {
+            margin-left: 0;
+            font-size: 0.84rem;
+            letter-spacing: 0.04em;
+            white-space: nowrap;
         }
         .en-nav .lang-switcher {
             display: inline-flex;
             align-items: center;
             gap: 0.35rem;
-            margin-left: 1.5rem;
+            margin-left: 0.35rem;
             padding: 0.28rem 0.65rem;
             border: 1px solid rgba(15, 23, 42, 0.2);
             border-radius: 6px;
             font-size: 0.82rem;
             color: #0f172a;
             background: rgba(241, 245, 249, 0.9);
+            flex-shrink: 0;
+            white-space: nowrap;
         }
         .en-nav .lang-switcher a {
             margin: 0;
@@ -106,33 +119,52 @@
             margin-bottom: 0.5rem;
         }
 
-        /* モバイル対応（768px以下） */
-        @media (max-width: 768px) {
+        /* ナビゲーション折りたたみ対応（960px以下：8項目＋言語切替が折り返さないようドロワー化） */
+        @media (max-width: 960px) {
             .header {
+                padding: 1rem 0;
                 background: #ffffff !important;
                 backdrop-filter: none !important;
                 -webkit-backdrop-filter: none !important;
             }
+            .mobile-menu-btn {
+                display: block !important;
+            }
             .en-nav {
                 display: none !important;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
                 background: #ffffff !important;
                 backdrop-filter: none !important;
                 -webkit-backdrop-filter: none !important;
                 z-index: 999;
                 border-bottom: 1px solid rgba(15, 23, 42, 0.12);
                 box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+                max-height: calc(100vh - 64px);
+                max-height: calc(100dvh - 64px);
+                overflow-y: auto;
+                -webkit-overflow-scrolling: touch;
             }
             .en-nav.active {
                 display: flex !important;
                 flex-direction: column;
                 align-items: flex-start;
+                gap: 0;
             }
             .en-nav > a {
+                margin: 0 !important;
+                padding: 0.78rem 1.75rem !important;
+                width: 100%;
+                display: block;
+                font-size: 0.92rem;
                 color: #0f172a !important;
                 border-bottom: 1px solid #f1f5f9 !important;
+                box-sizing: border-box;
             }
             .en-nav .lang-switcher {
-                margin: 0.75rem 2rem 0.5rem;
+                margin: 0.65rem 1.75rem 0.85rem;
                 display: inline-flex;
             }
             .en-nav .lang-switcher a {
@@ -141,6 +173,10 @@
                 padding: 0.15rem 0.25rem !important;
                 border-bottom: none !important;
             }
+        }
+
+        /* モバイル対応（768px以下） */
+        @media (max-width: 768px) {
             .niche-hero {
                 padding: 6.5rem 5% 2.5rem !important;
             }
@@ -176,7 +212,11 @@
         </button>
         <nav class="nav en-nav" id="en-primary-nav" aria-label="Primary Navigation">
             <a href="/en/">Home</a>
+            <a href="/en/tokyo/">Tokyo</a>
+            <a href="/en/kyoto/">Kyoto</a>
+            <a href="/en/osaka/">Osaka</a>
             <a href="/en/fukuoka/">Fukuoka</a>
+            <a href="/en/kanazawa/">Kanazawa</a>
             <a href="/en/#guides">Guides</a>
             <a href="/en/about/">About</a>
             <span class="lang-switcher">
