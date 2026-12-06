@@ -224,7 +224,7 @@
         "url": "/en/fukuoka/"
       }
     ],
-    "gyg_widget_html": "",
+    "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"kumamoto\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"kumamoto\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/kumamoto-l143234/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-06"
   },
   "oita": {
@@ -262,7 +262,7 @@
         "url": "/en/fukuoka/"
       }
     ],
-    "gyg_widget_html": "",
+    "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"oita\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"oita\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/oita-l156586/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-06"
   },
   "nagasaki": {
@@ -300,7 +300,7 @@
         "url": "/en/fukuoka/"
       }
     ],
-    "gyg_widget_html": "",
+    "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"nagasaki\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"nagasaki\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/nagasaki-l32580/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-06"
   }
 }
