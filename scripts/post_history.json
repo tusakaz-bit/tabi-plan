@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 75192,
+    "hotelName": "ホリデイ・イン大阪難波　ｂｙ　ＩＨＧ",
+    "postedAt": "2026-12-09T06:37:35.884Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 179146,
+    "hotelName": "ベッセルインなんば（難波・道頓堀）",
+    "postedAt": "2026-12-09T06:37:35.883Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 179867,
+    "hotelName": "ＷＥＬＬＳＴＡＹ難波",
+    "postedAt": "2026-12-09T06:37:35.882Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "金沢マンテンホテル駅前（マンテンホテルグループ）",
+    "postedAt": "2026-12-09T06:37:29.384Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ザ・スクエアホテル金沢",
+    "postedAt": "2026-12-09T06:37:12.037Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "東横ＩＮＮ金沢駅東口",
+    "postedAt": "2026-12-09T06:36:54.963Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "三井ガーデンホテル福岡中洲",
+    "postedAt": "2026-12-09T06:36:37.765Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 53171,
     "hotelName": "天然温泉　加賀の湧泉　ドーミーイン金沢",
     "postedAt": "2026-12-09T06:32:57.406Z",
