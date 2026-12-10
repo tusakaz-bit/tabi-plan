@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 153,
+    "hotelName": "アークホテル大阪心斎橋　－ルートインホテルズ－",
+    "postedAt": "2026-12-10T10:21:05.649Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 183561,
+    "hotelName": "アパホテル〈なんば心斎橋東〉",
+    "postedAt": "2026-12-10T10:21:05.649Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 166514,
+    "hotelName": "ホテルヒラリーズ心斎橋",
+    "postedAt": "2026-12-10T10:21:05.648Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルマイステイズ福岡天神南",
+    "postedAt": "2026-12-10T10:21:00.455Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "和倉温泉　宿守屋寿苑",
+    "postedAt": "2026-12-10T10:20:43.320Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルミュッセ京都四条河原町名鉄",
+    "postedAt": "2026-12-10T10:20:18.308Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "アークホテルロイヤル福岡天神　－ルートインホテルズ－",
+    "postedAt": "2026-12-10T10:19:44.498Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 147961,
     "hotelName": "アーバンホテル京都二条プレミアム",
     "postedAt": "2026-12-10T10:15:58.689Z",
