@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 70768,
+    "hotelName": "ホテルサンルート浅草",
+    "postedAt": "2026-12-11T11:34:57.230Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182099,
+    "hotelName": "アーバンステイ押上",
+    "postedAt": "2026-12-11T11:34:57.229Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 7428,
+    "hotelName": "第一ホテル両国",
+    "postedAt": "2026-12-11T11:34:57.228Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "カントリーイン　ミルキーハウス",
+    "postedAt": "2026-12-11T11:34:52.783Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　八ヶ岳",
+    "postedAt": "2026-12-11T11:34:35.538Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ＺＵＭＩ　ＴＥＲＲＡＣＥ　うちなーみやリゾート宮古島＜宮古島＞",
+    "postedAt": "2026-12-11T11:34:18.265Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "四万温泉　豊島屋",
+    "postedAt": "2026-12-11T11:33:58.338Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 165175,
     "hotelName": "ホテルインターゲート東京京橋",
     "postedAt": "2026-12-11T11:30:13.682Z",
