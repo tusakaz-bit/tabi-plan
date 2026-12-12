@@ -1,5 +1,245 @@
 [
   {
+    "hotelNo": 70768,
+    "hotelName": "ホテルサンルート浅草",
+    "postedAt": "2026-12-11T11:34:57.230Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182099,
+    "hotelName": "アーバンステイ押上",
+    "postedAt": "2026-12-11T11:34:57.229Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 7428,
+    "hotelName": "第一ホテル両国",
+    "postedAt": "2026-12-11T11:34:57.228Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "カントリーイン　ミルキーハウス",
+    "postedAt": "2026-12-11T11:34:52.783Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　八ヶ岳",
+    "postedAt": "2026-12-11T11:34:35.538Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ＺＵＭＩ　ＴＥＲＲＡＣＥ　うちなーみやリゾート宮古島＜宮古島＞",
+    "postedAt": "2026-12-11T11:34:18.265Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "四万温泉　豊島屋",
+    "postedAt": "2026-12-11T11:33:58.338Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 165175,
+    "hotelName": "ホテルインターゲート東京京橋",
+    "postedAt": "2026-12-11T11:30:13.682Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 153,
+    "hotelName": "アークホテル大阪心斎橋　－ルートインホテルズ－",
+    "postedAt": "2026-12-10T10:21:05.649Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 183561,
+    "hotelName": "アパホテル〈なんば心斎橋東〉",
+    "postedAt": "2026-12-10T10:21:05.649Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 166514,
+    "hotelName": "ホテルヒラリーズ心斎橋",
+    "postedAt": "2026-12-10T10:21:05.648Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルマイステイズ福岡天神南",
+    "postedAt": "2026-12-10T10:21:00.455Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "和倉温泉　宿守屋寿苑",
+    "postedAt": "2026-12-10T10:20:43.320Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルミュッセ京都四条河原町名鉄",
+    "postedAt": "2026-12-10T10:20:18.308Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "アークホテルロイヤル福岡天神　－ルートインホテルズ－",
+    "postedAt": "2026-12-10T10:19:44.498Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 147961,
+    "hotelName": "アーバンホテル京都二条プレミアム",
+    "postedAt": "2026-12-10T10:15:58.689Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 75192,
+    "hotelName": "ホリデイ・イン大阪難波　ｂｙ　ＩＨＧ",
+    "postedAt": "2026-12-09T06:37:35.884Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 179146,
+    "hotelName": "ベッセルインなんば（難波・道頓堀）",
+    "postedAt": "2026-12-09T06:37:35.883Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 179867,
+    "hotelName": "ＷＥＬＬＳＴＡＹ難波",
+    "postedAt": "2026-12-09T06:37:35.882Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "金沢マンテンホテル駅前（マンテンホテルグループ）",
+    "postedAt": "2026-12-09T06:37:29.384Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ザ・スクエアホテル金沢",
+    "postedAt": "2026-12-09T06:37:12.037Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "東横ＩＮＮ金沢駅東口",
+    "postedAt": "2026-12-09T06:36:54.963Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "三井ガーデンホテル福岡中洲",
+    "postedAt": "2026-12-09T06:36:37.765Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 53171,
+    "hotelName": "天然温泉　加賀の湧泉　ドーミーイン金沢",
+    "postedAt": "2026-12-09T06:32:57.406Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 164884,
+    "hotelName": "フォーポイント　フレックス　ｂｙ　シェラトン　新大阪",
+    "postedAt": "2026-12-08T07:33:12.713Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 181952,
+    "hotelName": "スマイルホテル新大阪（全館・全室禁煙）",
+    "postedAt": "2026-12-08T07:33:12.712Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 1394,
+    "hotelName": "Ｕ・コミュニティホテル（ＢＢＨホテルグループ）",
+    "postedAt": "2026-12-08T07:33:12.711Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ｔｈｅ　ｂ　博多（ザビー　はかた）",
+    "postedAt": "2026-12-08T07:33:00.596Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "お宿いしちょう",
+    "postedAt": "2026-12-08T07:32:36.000Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "トラベロッジ京都四条河原町",
+    "postedAt": "2026-12-08T07:32:14.660Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "カヌチャベイホテル＆ヴィラズ",
+    "postedAt": "2026-12-08T07:31:49.220Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 176736,
+    "hotelName": "天然温泉　奥湯河原の湯　スーパーホテルＰｒｅｍｉｅｒ秋葉原",
+    "postedAt": "2026-12-08T07:27:58.491Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 160961,
+    "hotelName": "ＨＯＴＥＬ　ＣＡＳＶＩ　ＴＥＮＪＩＮ(ホテル　キャスヴィ　天神)",
+    "postedAt": "2026-12-07T03:11:03.027Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 167681,
+    "hotelName": "フォレストイン天神南",
+    "postedAt": "2026-12-07T03:11:03.027Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 181253,
+    "hotelName": "ホテルリブマックス福岡天神ＷＥＳＴ",
+    "postedAt": "2026-12-07T03:11:03.026Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "アパホテル〈京都駅東〉",
+    "postedAt": "2026-12-07T03:10:58.372Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "京王プレッソイン新宿（２０２６年９月リニューアル）",
+    "postedAt": "2026-12-07T03:10:41.260Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "両国庵",
+    "postedAt": "2026-12-07T03:10:24.185Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ベッセルイン心斎橋（本町・道頓堀）",
+    "postedAt": "2026-12-07T03:10:07.141Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 147638,
+    "hotelName": "ＡＢホテル金沢",
+    "postedAt": "2026-12-07T03:06:21.633Z",
+    "category": "pickup"
+  },
+  {
     "hotelNo": 5012,
     "hotelName": "天然温泉　八百治の湯　八百治博多ホテル",
     "postedAt": "2026-12-06T03:08:01.765Z",
