@@ -302,5 +302,131 @@
     ],
     "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"nagasaki\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"nagasaki\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/nagasaki-l32580/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-06"
+  },
+  "kagoshima": {
+    "slug": "kagoshima",
+    "name_en": "Kagoshima",
+    "ja_path": null,
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Kagoshima near Kagoshima-Chuo Station & Tenmonkan (2026) | TABI-PLAN",
+      "meta_description": "Discover clean, safe, and transit-friendly hotels in Kagoshima near JR Shinkansen Kagoshima-Chuo Station and Tenmonkan. Easy 77-min bullet train access from Fukuoka.",
+      "og_image": "https://tabi-plan.org/bg_fukuoka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Kagoshima near Kagoshima-Chuo Station & Tenmonkan",
+      "subtitle": "Station-connected stays and natural hot spring hotels overlooking Sakurajima Volcano—just 80 minutes from Fukuoka by Shinkansen.",
+      "bg_image": "/bg_fukuoka_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Getting to Kagoshima from Fukuoka (Hakata Station & Fukuoka Airport) Without a Car",
+        "body_html": "<p>Southern Kyushu's vibrant port city is remarkably easy to reach and explore without renting a car:</p><ul><li><strong>By Kyushu Shinkansen (Fastest):</strong> Direct <em>Mizuho</em> and <em>Sakura</em> bullet trains from <strong>JR Hakata Station reach JR Kagoshima-Chuo Station in just 1 hr 17 min – 1 hr 35 min</strong>.</li><li><strong>By Highway Bus (<em>Sakurajima-go</em>):</strong> Direct express buses run from <strong>Hakata Bus Terminal and Tenjin</strong> to Kagoshima-Chuo Station and Tenmonkan in about <strong>3 hrs 50 min – 4 hrs 10 min</strong> at budget-friendly fares.</li><li><strong>From Kagoshima Airport:</strong> Airport shuttle buses connect directly to Kagoshima-Chuo Station and Tenmonkan in about 40 minutes.</li></ul>"
+      },
+      {
+        "heading": "Choosing the Right Area: Kagoshima-Chuo Station vs. Tenmonkan",
+        "body_html": "<ul><li><strong>Kagoshima-Chuo Station Area:</strong> Ideal for Shinkansen arrivals, sightseeing trains like the <em>Ibusuki no Tamatebako</em>, Amu Plaza shopping, and direct airport/highway buses.</li><li><strong>Tenmonkan &amp; Takamibaba:</strong> Connected by a 7-minute streetcar ride from Kagoshima-Chuo Station; puts you in the heart of Kagoshima's covered dining arcades (<em>kurobuta</em> pork, shochu bars) and within walking distance of the Sakurajima Ferry Terminal.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Kagoshima",
+        "body_html": "<ul><li><strong>Can I visit Sakurajima Volcano without a car?</strong> Yes—take a streetcar or walk to Kagoshima Port, ride the 24-hour Sakurajima Ferry (15 minutes), and board the Island View loop bus directly from the ferry terminal.</li><li><strong>Does Kagoshima have natural hot spring (onsen) hotels in the city center?</strong> Yes—Kagoshima boasts abundant volcanic hot springs right downtown, including high-floor natural onsen baths near Tenmonkan.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Explore Fukuoka City Hotel Guide (80 min via Kyushu Shinkansen)",
+        "url": "/en/fukuoka/"
+      },
+      {
+        "title": "Explore Kumamoto City Hotel Guide (45 min via Shinkansen)",
+        "url": "/en/kumamoto/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-12"
+  },
+  "miyazaki": {
+    "slug": "miyazaki",
+    "name_en": "Miyazaki",
+    "ja_path": null,
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Miyazaki near Miyazaki Station & Tachibana-dori (2026) | TABI-PLAN",
+      "meta_description": "Curated clean, convenient hotels in Miyazaki near JR Miyazaki Station and Tachibana-dori. Easy highway bus, flight, and JR access from Fukuoka for Aoshima & Takachiho.",
+      "og_image": "https://tabi-plan.org/bg_fukuoka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Miyazaki near Miyazaki Station & Tachibana-dori",
+      "subtitle": "Transit-hub stays and hot spring hotels in Kyushu's sunny coastal prefecture—your base for Aoshima Shrine, Nichinan, and Takachiho.",
+      "bg_image": "/bg_fukuoka_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Getting to Miyazaki from Fukuoka (Hakata Station & Fukuoka Airport) Without a Car",
+        "body_html": "<p>Although Miyazaki sits on Kyushu's Pacific coast, public transit connects it smoothly from Fukuoka:</p><ul><li><strong>By Highway Bus (<em>Phoenix-go</em>):</strong> Direct express buses run frequently from <strong>Hakata Bus Terminal, Tenjin, and Fukuoka Airport</strong> straight to <strong>Miyazaki Station in about 3 hrs 45 min – 4 hrs 15 min</strong> with no transfers.</li><li><strong>By Domestic Flight + Train (Fastest):</strong> Short flights from <strong>Fukuoka Airport to Miyazaki Airport take just 45 minutes</strong>, followed by a 10-minute JR train ride directly into JR Miyazaki Station.</li><li><strong>From Oita / Beppu by JR Limited Express <em>Nichirin</em>:</strong> Scenic coastal trains connect Beppu and Oita to Miyazaki Station in roughly 3 hours.</li></ul>"
+      },
+      {
+        "heading": "Choosing the Right Area: Miyazaki Station vs. Tachibana-dori & Nishitachi",
+        "body_html": "<ul><li><strong>Miyazaki Station Area:</strong> Best for effortless arrivals, airport rail links, and boarding local JR trains to Aoshima Shrine (25 min) or highway buses to Takachiho Gorge and Nichinan Coast.</li><li><strong>Tachibana-dori &amp; Nishitachi:</strong> A 10–15 minute walk (or 5-minute bus ride) west of Miyazaki Station; the lively downtown hub for Miyazaki's famous charcoal-grilled <em>jidori</em> chicken, Miyazaki beef, and natural hot spring hotels.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Miyazaki",
+        "body_html": "<ul><li><strong>Can I visit Aoshima Island and Udo Shrine without renting a car?</strong> Yes—JR Nichinan Line trains run directly from Miyazaki Station to Aoshima Station (~25 min), and the Visit Miyazaki Bus Pass offers unlimited rides on coastal Miyazaki Kotsu buses to Aoshima and Udo Shrine.</li><li><strong>How do I reach Takachiho Gorge from Miyazaki or Fukuoka?</strong> Express buses operate to Takachiho Bus Center from both Fukuoka (Hakata/Tenjin, ~3.5 hrs) and Miyazaki/Nobeoka, making Miyazaki a great multi-stop Kyushu itinerary point.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Explore Fukuoka City Hotel Guide (Direct Highway Bus & Flight Hub)",
+        "url": "/en/fukuoka/"
+      },
+      {
+        "title": "Explore Kagoshima City Hotel Guide (2 hrs via JR Kirishima)",
+        "url": "/en/kagoshima/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-12"
+  },
+  "saga": {
+    "slug": "saga",
+    "name_en": "Saga (Saga City, Ureshino & Karatsu)",
+    "ja_path": null,
+    "status": "published",
+    "seo": {
+      "title": "Best Hotels in Saga, Ureshino Onsen & Karatsu (2026) | TABI-PLAN",
+      "meta_description": "Handpicked clean, high-value hotels near JR Saga Station, Ureshino Onsen, and Karatsu Station. Just 36–80 minutes from Fukuoka by train or direct airport bus.",
+      "og_image": "https://tabi-plan.org/bg_fukuoka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels in Saga near Saga Station, Ureshino Onsen & Karatsu",
+      "subtitle": "Relaxing hot spring ryokan, castle-town boutique stays, and station-front hotels—only 36 minutes from Fukuoka by express train.",
+      "bg_image": "/bg_fukuoka_new.jpg"
+    },
+    "intro_sections": [
+      {
+        "heading": "Getting to Saga, Ureshino & Karatsu from Fukuoka Without a Car",
+        "body_html": "<p>Bordering Fukuoka to the west, Saga Prefecture is one of Kyushu's easiest and least crowded destinations by train or bus:</p><ul><li><strong>To Saga Station by JR Limited Express:</strong> Frequent trains from <strong>JR Hakata Station reach JR Saga Station in just 36–40 minutes</strong> (or ~1 hr 10 min by direct highway bus from Fukuoka Airport).</li><li><strong>To Karatsu by Direct Subway/JR Train:</strong> Board the Fukuoka City Subway Kuko Line from <strong>Fukuoka Airport or Hakata Station</strong>—trains run straight onto the JR Chikuhi Line to <strong>JR Karatsu Station in ~1 hr 20 min with zero transfers</strong>.</li><li><strong>To Ureshino Onsen:</strong> Take the JR + Nishi-Kyushu Shinkansen <em>Kamome</em> from Hakata to Ureshino-Onsen Station (~1 hr 10 min) or ride the direct <em>Kyushu-go</em> highway bus from Fukuoka Airport/Hakata (~1 hr 30 min).</li></ul>"
+      },
+      {
+        "heading": "Choosing the Right Area: Saga Station vs. Ureshino Onsen vs. Karatsu",
+        "body_html": "<ul><li><strong>Saga Station Area:</strong> Great budget value and transit convenience for Yoshinogari Historical Park, Saga Castle, and the autumn Saga International Balloon Fiesta.</li><li><strong>Ureshino Onsen:</strong> Famous for one of Japan's \"Three Great Skin-Beautifying Hot Springs\" and aromatic Ureshino green tea, with walkable riverside ryokan stays.</li><li><strong>Karatsu:</strong> A scenic coastal castle town featuring Karatsu Castle, Nijinomatsubara pine grove, Yobuko squid dining, and easy direct rail links back to Fukuoka Airport.</li></ul>"
+      },
+      {
+        "heading": "Frequently Asked Questions (FAQ) About Staying in Saga",
+        "body_html": "<ul><li><strong>Is Saga worth an overnight stay instead of a day trip from Fukuoka?</strong> Yes—staying overnight lets you soak unhurriedly in Ureshino's silky sodium-bicarbonate hot springs or enjoy quiet coastal mornings in Karatsu at much lower nightly rates than major cities.</li><li><strong>Can I combine Saga with Nagasaki on the same rail route?</strong> Easily—the Nishi-Kyushu Shinkansen connects Takeo-Onsen and Ureshino-Onsen straight onward to Nagasaki in under 30 minutes.</li></ul>"
+      }
+    ],
+    "related_guides": [
+      {
+        "title": "Explore Fukuoka City Hotel Guide (36 min via JR Express)",
+        "url": "/en/fukuoka/"
+      },
+      {
+        "title": "Explore Nagasaki City Hotel Guide (Connected via Shinkansen)",
+        "url": "/en/nagasaki/"
+      }
+    ],
+    "gyg_widget_html": "",
+    "updated_at": "2026-12-12"
   }
 }

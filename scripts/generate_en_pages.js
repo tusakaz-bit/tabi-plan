@@ -402,20 +402,25 @@ function buildEnDestinationsGridHtml() {
         { slug: 'kanazawa', name: 'Kanazawa', areas: 'Kanazawa Station, Kenrokuen & Omicho Market', fallbackHref: '/en/kanazawa/' },
         { slug: 'kumamoto', name: 'Kumamoto', areas: 'Kumamoto Station, Castle & Sakuramachi', fallbackHref: '/en/kumamoto/' },
         { slug: 'oita', name: 'Oita (Beppu & Yufuin)', areas: 'Beppu Station, Yufuin & Onsen', fallbackHref: '/en/oita/' },
-        { slug: 'nagasaki', name: 'Nagasaki', areas: 'Nagasaki Station, Chinatown & Shianbashi', fallbackHref: '/en/nagasaki/' }
+        { slug: 'nagasaki', name: 'Nagasaki', areas: 'Nagasaki Station, Chinatown & Shianbashi', fallbackHref: '/en/nagasaki/' },
+        { slug: 'kagoshima', name: 'Kagoshima', areas: 'Kagoshima-Chuo, Tenmonkan & Sakurajima', fallbackHref: '/en/kagoshima/' },
+        { slug: 'miyazaki', name: 'Miyazaki', areas: 'Miyazaki Station, Tachibana-dori & Aoshima', fallbackHref: '/en/miyazaki/' },
+        { slug: 'saga', name: 'Saga', areas: 'Saga Station, Ureshino Onsen & Karatsu', fallbackHref: '/en/saga/' }
     ];
 
     return destinations.map(dest => {
         const isPublishedCity = Boolean(citiesData[dest.slug]);
         const href = isPublishedCity ? `/en/${dest.slug}/` : dest.fallbackHref;
         const badge = isPublishedCity
-            ? `<span style="display: inline-block; margin-top: 0.6rem; font-size: 0.8rem; font-weight: 700; color: #0284c7;">Explore City Guide <i class="fa-solid fa-arrow-right"></i></span>`
+            ? `<span style="display: inline-block; margin-top: 0.75rem; font-size: 0.8rem; font-weight: 700; color: #0284c7;">Explore City Guide <i class="fa-solid fa-arrow-right"></i></span>`
             : '';
 
         return `
-            <a href="${href}" class="glass-container" style="padding: 1.25rem; text-decoration: none; color: inherit; text-align: left; display: block;">
-                <h3 style="margin: 0 0 0.35rem; color: #0f172a;">${dest.name}</h3>
-                <p style="margin: 0; font-size: 0.88rem; color: #475569;">${dest.areas}</p>
+            <a href="${href}" class="glass-container" style="padding: 1.25rem; text-decoration: none; color: inherit; text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <h3 style="margin: 0 0 0.35rem; color: #0f172a;">${dest.name}</h3>
+                    <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.5;">${dest.areas}</p>
+                </div>
                 ${badge}
             </a>`;
     }).join('');
@@ -431,7 +436,7 @@ const STATIC_EN_PAGES = [
         sitemapPriority: '0.9',
         sitemapChangefreq: 'weekly',
         title: 'TABI-PLAN | Curated Clean & High-Value Hotels Across Japan',
-        metaDescription: 'Discover handpicked, clean, and well-located hotels in Tokyo, Kyoto, Osaka, Kanazawa, Fukuoka, Kumamoto, Oita (Beppu & Yufuin), and Nagasaki. Independent travel guides for visitors to Japan.',
+        metaDescription: 'Discover handpicked, clean, and well-located hotels across Tokyo, Kyoto, Osaka, Kanazawa, and all 7 prefectures of Kyushu (Fukuoka, Kumamoto, Oita, Nagasaki, Kagoshima, Miyazaki, and Saga).',
         jaEquivalentPath: '/',
         heroBgImage: "url('/bg_tokyo_new.jpg')",
         getMainContentHtml: () => {

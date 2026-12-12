@@ -1278,19 +1278,19 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/en/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/en/about/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/en/privacy/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -1467,6 +1467,24 @@
   <url>
     <loc>https://tabi-plan.org/en/nagasaki/</loc>
     <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tabi-plan.org/en/kagoshima/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tabi-plan.org/en/miyazaki/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tabi-plan.org/en/saga/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

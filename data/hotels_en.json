@@ -646,5 +646,248 @@
     "agoda_url": "https://www.kqzyfj.com/click-101945599-17364407?url=https%3A%2F%2Fwww.agoda.com%2Fen-gb%2Fhotel-forza-nagasaki%2Fhotel%2Fnagasaki-jp.html",
     "tripcom_url": "https://www.trip.com/t/dd2Tf8RWSX2",
     "rakuten_en_url": ""
+  },
+  "kagoshima-jr-kyushu-hotel-kagoshima": {
+    "id": "kagoshima-jr-kyushu-hotel-kagoshima",
+    "city": "kagoshima",
+    "name_en": "JR Kyushu Hotel Kagoshima",
+    "area": "JR Kagoshima-Chuo Station (Direct Access)",
+    "station": "JR & Shinkansen Kagoshima-Chuo Station",
+    "walk_minutes": 1,
+    "targets": [
+      "Transit",
+      "First-Time Visitors",
+      "Family"
+    ],
+    "highlights": [
+      "Directly connected to JR Kagoshima-Chuo Shinkansen Station & Amu Plaza",
+      "77–95 min via Kyushu Shinkansen from Hakata Station (Fukuoka)",
+      "Separate bathroom & toilet layouts available in North Wing rooms",
+      "Steps from sightseeing trains (Ibusuki no Tamatebako) & streetcar stop"
+    ],
+    "description_en": "Directly integrated with JR Kagoshima-Chuo Station and the Amu Plaza shopping complex, JR Kyushu Hotel Kagoshima lets you step off the Kyushu Shinkansen under cover in one minute. Its North Wing rooms offer comfortable separate bath and toilet layouts, ideal for families and rail pass travelers heading to Sakurajima or Ibusuki.",
+    "price_from_jpy": 11500,
+    "price_from_usd": 77,
+    "rating": 4.5,
+    "review_count": 2840,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kagoshima-solaria-nishitetsu-hotel-kagoshima": {
+    "id": "kagoshima-solaria-nishitetsu-hotel-kagoshima",
+    "city": "kagoshima",
+    "name_en": "Solaria Nishitetsu Hotel Kagoshima",
+    "area": "Kagoshima-Chuo Station East Exit / Bus Terminal",
+    "station": "JR Kagoshima-Chuo Station & Express Bus Terminal",
+    "walk_minutes": 2,
+    "targets": [
+      "Couples",
+      "Solo Female",
+      "Sightseeing"
+    ],
+    "highlights": [
+      "Directly above Kagoshima-Chuo Highway Bus Terminal & 2 min from JR Station",
+      "Sakurajima-facing upper-floor rooms & stylish, spotless interiors",
+      "Separate bathtub and rain-shower space in most guest rooms",
+      "Keycard elevator security & acclaimed Kagoshima local breakfast buffet"
+    ],
+    "description_en": "Rising directly above the Kagoshima-Chuo highway bus terminal—where direct buses from Fukuoka and Kagoshima Airport arrive—Solaria Nishitetsu Hotel Kagoshima combines unbeatable transit convenience with upscale comfort. Many upper-floor rooms frame views of Sakurajima Volcano and feature separate Japanese soaking tubs.",
+    "price_from_jpy": 13500,
+    "price_from_usd": 90,
+    "rating": 4.6,
+    "review_count": 2410,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "kagoshima-dormy-inn-kagoshima": {
+    "id": "kagoshima-dormy-inn-kagoshima",
+    "city": "kagoshima",
+    "name_en": "Dormy Inn Kagoshima Natural Hot Spring",
+    "area": "Tenmonkan / Takamibaba Tram Stop",
+    "station": "Takamibaba Tram Stop & Tenmonkan Airport Bus Stop",
+    "walk_minutes": 2,
+    "targets": [
+      "Onsen",
+      "Solo Travel",
+      "Foodies"
+    ],
+    "highlights": [
+      "2 min walk from Takamibaba Tram Stop & steps from Tenmonkan dining arcade",
+      "Top-floor 13F natural hot spring indoor/outdoor bath (Kirizakura no Yu) & sauna",
+      "Complimentary late-night Yonaki Soba ramen & post-bath ice pops",
+      "Easy walk to Sakurajima Ferry Terminal & Tenmonkan airport shuttle stop"
+    ],
+    "description_en": "Located just steps from Kagoshima's lively Tenmonkan dining district and two minutes from Takamibaba Tram Stop, Dormy Inn Kagoshima features a genuine natural hot spring bath complex on its top floor. Soak in the open-air bath after exploring Sakurajima, then enjoy free late-night ramen.",
+    "price_from_jpy": 11000,
+    "price_from_usd": 73,
+    "rating": 4.5,
+    "review_count": 2920,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "miyazaki-jr-kyushu-hotel-miyazaki": {
+    "id": "miyazaki-jr-kyushu-hotel-miyazaki",
+    "city": "miyazaki",
+    "name_en": "JR Kyushu Hotel Miyazaki",
+    "area": "JR Miyazaki Station West Exit (Direct Access)",
+    "station": "JR Miyazaki Station & Miyazaki Express Bus Center",
+    "walk_minutes": 1,
+    "targets": [
+      "Transit",
+      "First-Time Visitors",
+      "Couples"
+    ],
+    "highlights": [
+      "1 min walk from JR Miyazaki Station West Exit inside the KITEN building",
+      "Directly above Miyazaki Highway Bus Center (buses from Fukuoka & to Takachiho)",
+      "10 min direct JR train from Miyazaki Airport to Miyazaki Station",
+      "Spacious rooms with separate Japanese bathroom & toilet in all rooms"
+    ],
+    "description_en": "Situated inside the KITEN complex directly adjacent to JR Miyazaki Station's West Exit and above the main highway bus terminal, JR Kyushu Hotel Miyazaki is the single most convenient car-free base in Miyazaki. Every room features a spacious separate bath and washing area, making it ideal for relaxing after day trips to Aoshima or Takachiho.",
+    "price_from_jpy": 12000,
+    "price_from_usd": 80,
+    "rating": 4.5,
+    "review_count": 1980,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "miyazaki-dormy-inn-miyazaki": {
+    "id": "miyazaki-dormy-inn-miyazaki",
+    "city": "miyazaki",
+    "name_en": "Dormy Inn Miyazaki Natural Hot Spring",
+    "area": "Tachibana-dori & Nishitachi Dining District",
+    "station": "Tachibana-dori 3-chome Bus Stop (15 min walk from JR Miyazaki Sta.)",
+    "walk_minutes": 2,
+    "targets": [
+      "Onsen",
+      "Foodies",
+      "Solo Travel"
+    ],
+    "highlights": [
+      "Steps from Nishitachi dining alleys (Miyazaki jidori chicken & beef)",
+      "Natural hot spring communal bath (Hyuga no Yu) & high-heat dry sauna",
+      "Complimentary late-night Yonaki Soba ramen & morning lactic drinks",
+      "Direct airport & coastal buses stop 2 minutes away on Tachibana-dori"
+    ],
+    "description_en": "Set right beside Miyazaki's vibrant Nishitachi restaurant district and just two minutes from Tachibana-dori bus stops, Dormy Inn Miyazaki brings genuine natural hot spring soaking and sauna comfort to downtown Miyazaki. Enjoy local charcoal-grilled cuisine steps away and unwind with free late-night ramen back at the hotel.",
+    "price_from_jpy": 10500,
+    "price_from_usd": 70,
+    "rating": 4.4,
+    "review_count": 2150,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "miyazaki-richmond-hotel-miyazaki-ekimae": {
+    "id": "miyazaki-richmond-hotel-miyazaki-ekimae",
+    "city": "miyazaki",
+    "name_en": "Richmond Hotel Miyazaki Ekimae",
+    "area": "JR Miyazaki Station East Exit",
+    "station": "JR Miyazaki Station (East Exit)",
+    "walk_minutes": 2,
+    "targets": [
+      "Smart Value",
+      "Solo Female",
+      "Family"
+    ],
+    "highlights": [
+      "2 min level walk from JR Miyazaki Station East Exit",
+      "Generous desk & luggage space, spotless rooms & 24-hour front desk",
+      "Complimentary amenity bar, high-speed Wi-Fi & on-site coin laundry",
+      "Easy morning boarding for JR Nichinan Line trains to Aoshima Shrine"
+    ],
+    "description_en": "Just a 2-minute walk from JR Miyazaki Station's East Exit, Richmond Hotel Miyazaki Ekimae is prized for its bright, spotless rooms, roomy beds, and attentive 24-hour hospitality. With coin laundry on site and quick access to Aoshima trains and airport buses, it offers dependable value for solo travelers and families.",
+    "price_from_jpy": 9500,
+    "price_from_usd": 63,
+    "rating": 4.4,
+    "review_count": 1760,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "saga-hotel-route-inn-saga-ekimae": {
+    "id": "saga-hotel-route-inn-saga-ekimae",
+    "city": "saga",
+    "name_en": "Hotel Route-Inn Saga Ekimae",
+    "area": "JR Saga Station North Exit",
+    "station": "JR Saga Station & Saga Station Bus Center",
+    "walk_minutes": 1,
+    "targets": [
+      "Transit",
+      "Smart Value",
+      "Solo Travel"
+    ],
+    "highlights": [
+      "1 min walk from JR Saga Station North Exit (36 min from Hakata by JR Express)",
+      "Guest-only artificial radium hot spring communal bath (Tabibito no Yu)",
+      "Complimentary hot & cold Japanese-Western breakfast buffet included",
+      "Steps from Saga Bus Center for Fukuoka Airport buses & Yoshinogari access"
+    ],
+    "description_en": "Located literally one minute from JR Saga Station's North Exit and Saga Bus Center, Hotel Route-Inn Saga Ekimae is a practical, high-value base just 36 minutes from Hakata Station. Guests appreciate the relaxing communal bath, complimentary daily breakfast buffet, and effortless access to Yoshinogari Historical Park.",
+    "price_from_jpy": 8800,
+    "price_from_usd": 59,
+    "rating": 4.2,
+    "review_count": 1540,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "saga-wataya-bessou-ureshino": {
+    "id": "saga-wataya-bessou-ureshino",
+    "city": "saga",
+    "name_en": "Wataya Bessou",
+    "area": "Ureshino Onsen / Riverside Hot Spring Town",
+    "station": "Ureshino Onsen Bus Center (5 min) & Ureshino-Onsen Shinkansen Sta.",
+    "walk_minutes": 5,
+    "targets": [
+      "Onsen",
+      "Couples",
+      "Ryokan Stay"
+    ],
+    "highlights": [
+      "5 min walk from Ureshino Onsen Bus Center (direct highway bus from Fukuoka Airport)",
+      "Direct access to Japan's famous 'Skin-Beautifying' silky sodium-bicarbonate onsen",
+      "Expansive riverside open-air baths, cypress indoor baths & Japanese gardens",
+      "Stylish renovated lounges, tea bar & authentic Saga kaiseki dining options"
+    ],
+    "description_en": "Spread across tranquil grounds along the Ureshino River, Wataya Bessou is an iconic Ureshino Onsen ryokan-hotel reachable without a car via direct highway bus from Fukuoka Airport or a 5-minute bus ride from Ureshino-Onsen Shinkansen Station. Soak in silky, mineral-rich hot springs celebrated across Japan for leaving skin smooth.",
+    "price_from_jpy": 22000,
+    "price_from_usd": 147,
+    "rating": 4.4,
+    "review_count": 1480,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "saga-hotel-karae-karatsu": {
+    "id": "saga-hotel-karae-karatsu",
+    "city": "saga",
+    "name_en": "HOTEL KARAE",
+    "area": "Karatsu Station & Central Castle Town",
+    "station": "JR Karatsu Station (Direct Subway/JR Link from Fukuoka Airport)",
+    "walk_minutes": 3,
+    "targets": [
+      "Couples",
+      "Solo Female",
+      "Boutique Stay"
+    ],
+    "highlights": [
+      "3 min walk from JR Karatsu Station (no-transfer train from Fukuoka Airport/Hakata)",
+      "Modern, spotless boutique design celebrating local Karatsu-yaki pottery",
+      "Keycard security, quiet floors & stylish café-cinema complex on site",
+      "Walkable to Karatsu Castle, Nijinomatsubara pine grove & local seafood"
+    ],
+    "description_en": "Just three minutes on foot from JR Karatsu Station—connected directly to Fukuoka Airport and Hakata Station via the Fukuoka Subway & JR Chikuhi Line—HOTEL KARAE is a clean, contemporary boutique hotel inspired by Karatsu ware craftsmanship. It is an effortless, car-free coastal retreat for couples and solo travelers.",
+    "price_from_jpy": 11500,
+    "price_from_usd": 77,
+    "rating": 4.5,
+    "review_count": 920,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
   }
 }
