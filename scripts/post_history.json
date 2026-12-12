@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 149094,
+    "hotelName": "アパホテル〈新宿　歌舞伎町タワー〉",
+    "postedAt": "2026-12-12T11:52:10.275Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 147545,
+    "hotelName": "アパホテル〈東新宿　歌舞伎町〉",
+    "postedAt": "2026-12-12T11:52:10.274Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 160689,
+    "hotelName": "アパホテル〈東新宿　歌舞伎町東〉",
+    "postedAt": "2026-12-12T11:52:10.273Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ワイズホテル新大阪",
+    "postedAt": "2026-12-12T11:52:04.920Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ｌｙｆ天神福岡（ライフ天神福岡）",
+    "postedAt": "2026-12-12T11:51:47.804Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "アパホテル＆リゾート〈博多駅東〉",
+    "postedAt": "2026-12-12T11:51:30.436Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "東横ＩＮＮ堺駅前",
+    "postedAt": "2026-12-12T11:51:13.320Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 164993,
     "hotelName": "スマイルホテルプレミアム大阪本町",
     "postedAt": "2026-12-12T11:47:27.150Z",
