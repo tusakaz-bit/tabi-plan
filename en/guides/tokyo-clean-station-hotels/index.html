@@ -47,14 +47,112 @@
         .en-nav {
             display: flex;
             align-items: center;
-            gap: 1.05rem;
+            gap: 1.5rem;
             flex-wrap: nowrap;
         }
         .en-nav > a {
             margin-left: 0;
-            font-size: 0.84rem;
-            letter-spacing: 0.04em;
+            font-size: 0.86rem;
+            letter-spacing: 0.06em;
             white-space: nowrap;
+        }
+        /* DESTINATIONS プルダウンメニュー */
+        .en-dropdown {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+        }
+        .en-dropdown::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            height: 0.85rem;
+        }
+        .en-dropdown-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: none;
+            border: none;
+            padding: 0.25rem 0;
+            font-family: inherit;
+            font-size: 0.86rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-secondary);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: color 0.2s ease;
+        }
+        .en-dropdown-toggle i {
+            font-size: 0.7rem;
+            transition: transform 0.2s ease;
+        }
+        .en-dropdown:hover .en-dropdown-toggle,
+        .en-dropdown.open .en-dropdown-toggle {
+            color: #0284c7;
+        }
+        .en-dropdown.open .en-dropdown-toggle i {
+            transform: rotate(180deg);
+        }
+        .en-dropdown-menu {
+            display: none;
+            position: absolute;
+            top: calc(100% + 0.65rem);
+            left: 50%;
+            transform: translateX(-50%);
+            min-width: 400px;
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.12);
+            border-radius: 12px;
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.16);
+            padding: 1.15rem 1.25rem;
+            z-index: 1000;
+            grid-template-columns: minmax(145px, 1fr) minmax(200px, 1fr);
+            gap: 1.5rem;
+            text-align: left;
+        }
+        .en-dropdown-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.15rem;
+        }
+        .en-dropdown-heading {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #0284c7;
+            padding: 0 0.65rem 0.45rem;
+            margin-bottom: 0.3rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .en-dropdown-menu a {
+            display: block;
+            margin: 0 !important;
+            padding: 0.5rem 0.65rem !important;
+            border-radius: 7px;
+            font-size: 0.9rem !important;
+            font-weight: 600 !important;
+            text-transform: none !important;
+            letter-spacing: normal !important;
+            color: #0f172a !important;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+        .en-dropdown-menu a:hover {
+            background-color: #f0f9ff;
+            color: #0284c7 !important;
+        }
+        @media (min-width: 769px) {
+            .en-dropdown:hover .en-dropdown-menu,
+            .en-dropdown.open .en-dropdown-menu {
+                display: grid;
+            }
         }
         .en-nav .lang-switcher {
             display: inline-flex;
@@ -128,8 +226,8 @@
             margin-bottom: 0.5rem;
         }
 
-        /* ナビゲーション折りたたみ対応（960px以下：8項目＋言語切替が折り返さないようドロワー化） */
-        @media (max-width: 960px) {
+        /* モバイル対応（768px以下） */
+        @media (max-width: 768px) {
             .header {
                 padding: 1rem 0;
                 background: #ffffff !important;
@@ -164,12 +262,52 @@
             }
             .en-nav > a {
                 margin: 0 !important;
-                padding: 0.78rem 1.75rem !important;
+                padding: 0.85rem 1.75rem !important;
                 width: 100%;
                 display: block;
                 font-size: 0.92rem;
                 color: #0f172a !important;
                 border-bottom: 1px solid #f1f5f9 !important;
+                box-sizing: border-box;
+            }
+            .en-dropdown {
+                width: 100%;
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .en-dropdown::after {
+                display: none;
+            }
+            .en-dropdown-toggle {
+                width: 100%;
+                justify-content: space-between;
+                padding: 0.85rem 1.75rem;
+                font-size: 0.92rem;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+                box-sizing: border-box;
+            }
+            .en-dropdown-menu {
+                position: static;
+                transform: none;
+                min-width: 0;
+                width: 100%;
+                box-sizing: border-box;
+                border: none;
+                border-bottom: 1px solid #f1f5f9;
+                border-radius: 0;
+                box-shadow: none;
+                background: #f8fafc;
+                padding: 0.75rem 1.25rem;
+                grid-template-columns: 1fr;
+                gap: 0.85rem;
+            }
+            .en-dropdown.open .en-dropdown-menu {
+                display: grid;
+            }
+            .en-dropdown-menu a {
+                padding: 0.55rem 0.75rem !important;
+                width: 100% !important;
                 box-sizing: border-box;
             }
             .en-nav .lang-switcher {
@@ -182,10 +320,6 @@
                 padding: 0.15rem 0.25rem !important;
                 border-bottom: none !important;
             }
-        }
-
-        /* モバイル対応（768px以下） */
-        @media (max-width: 768px) {
             .niche-hero {
                 padding: 6.5rem 5% 2.5rem !important;
             }
@@ -221,11 +355,32 @@
         </button>
         <nav class="nav en-nav" id="en-primary-nav" aria-label="Primary Navigation">
             <a href="/en/">Home</a>
-            <a href="/en/tokyo/">Tokyo</a>
-            <a href="/en/kyoto/">Kyoto</a>
-            <a href="/en/osaka/">Osaka</a>
-            <a href="/en/fukuoka/">Fukuoka</a>
-            <a href="/en/kanazawa/">Kanazawa</a>
+            <div class="en-dropdown" id="en-destinations-dropdown">
+                <button type="button" class="en-dropdown-toggle" id="en-destinations-toggle" aria-expanded="false" aria-controls="en-destinations-menu">
+                    <span>Destinations</span>
+                    <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="en-dropdown-menu" id="en-destinations-menu" role="menu">
+                    <div class="en-dropdown-col">
+                        <div class="en-dropdown-heading">Major Cities</div>
+                        <a href="/en/tokyo/" role="menuitem">Tokyo</a>
+                        <a href="/en/kyoto/" role="menuitem">Kyoto</a>
+                        <a href="/en/osaka/" role="menuitem">Osaka</a>
+                        <a href="/en/fukuoka/" role="menuitem">Fukuoka</a>
+                        <a href="/en/kanazawa/" role="menuitem">Kanazawa</a>
+                    </div>
+                    <div class="en-dropdown-col">
+                        <div class="en-dropdown-heading">Kyushu</div>
+                        <a href="/en/fukuoka/" role="menuitem">Fukuoka</a>
+                        <a href="/en/kumamoto/" role="menuitem">Kumamoto</a>
+                        <a href="/en/oita/" role="menuitem">Oita (Beppu &amp; Yufuin)</a>
+                        <a href="/en/nagasaki/" role="menuitem">Nagasaki</a>
+                        <a href="/en/kagoshima/" role="menuitem">Kagoshima</a>
+                        <a href="/en/miyazaki/" role="menuitem">Miyazaki</a>
+                        <a href="/en/saga/" role="menuitem">Saga</a>
+                    </div>
+                </div>
+            </div>
             <a href="/en/#guides">Guides</a>
             <a href="/en/about/">About</a>
             <span class="lang-switcher">
@@ -370,15 +525,52 @@
         (function () {
             var menuBtn = document.getElementById('en-mobile-menu-btn');
             var nav = document.getElementById('en-primary-nav');
+            var dropdown = document.getElementById('en-destinations-dropdown');
+            var dropdownToggle = document.getElementById('en-destinations-toggle');
+
+            function setDropdownOpen(isOpen) {
+                if (!dropdown || !dropdownToggle) return;
+                dropdown.classList.toggle('open', isOpen);
+                dropdownToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            }
+
+            if (dropdown && dropdownToggle) {
+                dropdownToggle.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    var nextState = !dropdown.classList.contains('open');
+                    setDropdownOpen(nextState);
+                });
+            }
+
+            document.addEventListener('click', function (e) {
+                if (dropdown && !dropdown.contains(e.target)) {
+                    setDropdownOpen(false);
+                }
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    setDropdownOpen(false);
+                    if (nav && menuBtn) {
+                        nav.classList.remove('active');
+                        menuBtn.setAttribute('aria-expanded', 'false');
+                    }
+                }
+            });
+
             if (!menuBtn || !nav) return;
 
             menuBtn.addEventListener('click', function () {
                 var isOpen = nav.classList.toggle('active');
                 menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                if (!isOpen) {
+                    setDropdownOpen(false);
+                }
             });
 
             nav.querySelectorAll('a').forEach(function (link) {
                 link.addEventListener('click', function () {
+                    setDropdownOpen(false);
                     nav.classList.remove('active');
                     menuBtn.setAttribute('aria-expanded', 'false');
                 });
