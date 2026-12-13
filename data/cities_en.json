@@ -342,7 +342,7 @@
         "url": "/en/kumamoto/"
       }
     ],
-    "gyg_widget_html": "",
+    "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"kagoshima\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"kagoshima\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/kagoshima-l143231/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-12"
   },
   "miyazaki": {
@@ -384,7 +384,7 @@
         "url": "/en/kagoshima/"
       }
     ],
-    "gyg_widget_html": "",
+    "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"miyazaki\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"miyazaki\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/miyazaki-l147348/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-12"
   },
   "saga": {
@@ -426,7 +426,7 @@
         "url": "/en/nagasaki/"
       }
     ],
-    "gyg_widget_html": "",
+    "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"saga\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"saga\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/saga-l155176/\">GetYourGuide</a></span></div>",
     "updated_at": "2026-12-12"
   }
 }
