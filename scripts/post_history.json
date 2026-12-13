@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 32075,
+    "hotelName": "アパホテル〈京都駅堀川通〉",
+    "postedAt": "2026-12-13T09:34:59.441Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 181769,
+    "hotelName": "ホテル・アンドルームス京都七条",
+    "postedAt": "2026-12-13T09:34:59.441Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 560,
+    "hotelName": "京都プラザホテル本館・別館",
+    "postedAt": "2026-12-13T09:34:59.440Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "新宿区役所前カプセルホテル",
+    "postedAt": "2026-12-13T09:34:54.146Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテル銀座ダイエー",
+    "postedAt": "2026-12-13T09:34:36.020Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルオリエンタルエクスプレス大阪心斎橋",
+    "postedAt": "2026-12-13T09:34:18.918Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "フェアフィールド・バイ・マリオット大阪難波",
+    "postedAt": "2026-12-13T09:34:01.292Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 184685,
     "hotelName": "パレスホテル東京",
     "postedAt": "2026-12-13T09:30:16.769Z",
