@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 183388,
+    "hotelName": "タッセルイン京都　河原町二条",
+    "postedAt": "2026-12-14T10:05:27.590Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 167167,
+    "hotelName": "美盧　九条河原町邸",
+    "postedAt": "2026-12-14T10:05:27.590Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 172256,
+    "hotelName": "ワシントンＲ＆Ｂホテル京都四条河原町",
+    "postedAt": "2026-12-14T10:05:27.589Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルマイステイズ札幌すすきの",
+    "postedAt": "2026-12-14T10:04:50.681Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルグレイスリー札幌",
+    "postedAt": "2026-12-14T10:04:33.577Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "ホテルリソル京都　河原町三条",
+    "postedAt": "2026-12-14T10:04:16.217Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": null,
+    "hotelName": "天然温泉　花蛍の湯　ドーミーインＰＲＥＭＩＵＭ京都駅前（ドーミーイン・御宿野乃　ホテルズグループ）",
+    "postedAt": "2026-12-14T10:03:58.495Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 55347,
     "hotelName": "ホテルモントレ京都",
     "postedAt": "2026-12-14T10:00:09.009Z",
