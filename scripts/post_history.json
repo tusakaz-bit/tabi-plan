@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 1432,
+    "hotelName": "プレミアホテル－ＴＳＵＢＡＫＩ－札幌",
+    "postedAt": "2026-12-15T13:28:48.335Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 160923,
+    "hotelName": "ホテルネッツ札幌",
+    "postedAt": "2026-12-15T13:28:48.335Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 901,
+    "hotelName": "ホテルエミシア札幌",
+    "postedAt": "2026-12-15T13:28:48.334Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 188716,
+    "hotelName": "ｔｈｅ　ｂ　札幌（ザビー　さっぽろ）",
+    "postedAt": "2026-12-15T13:28:42.144Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182561,
+    "hotelName": "京急ＥＸホテル札幌",
+    "postedAt": "2026-12-15T13:28:13.579Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 183584,
+    "hotelName": "四条河原町温泉　空庭テラス京都",
+    "postedAt": "2026-12-15T13:27:56.476Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 138005,
+    "hotelName": "アルモントホテル京都",
+    "postedAt": "2026-12-15T13:27:36.895Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 140720,
     "hotelName": "チェックイン四条烏丸",
     "postedAt": "2026-12-15T13:23:52.159Z",
