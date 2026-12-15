@@ -377,7 +377,7 @@ async function generateArticle(hotelNo, category = '今週のピックアップ'
         "@type": "Article",
         "headline": `${info.hotelName} - 本日の注目宿`,
         "image": info.hotelImageUrl,
-        "datePublished": `${now.toISOString().split('T')[0]}T00:00:00+09:00`,
+        "datePublished": `${jstDate}T00:00:00+09:00`,
         "author": {
             "@type": "Person",
             "name": "まつお つかさ",

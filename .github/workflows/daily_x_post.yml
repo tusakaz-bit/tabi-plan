@@ -2,12 +2,22 @@ name: Daily X Post Draft Generator
 
 on:
   schedule:
-    # 毎日 日本時間 午前7:00 (UTC 22:00) に1回だけ実行し、Buffer用のドラフトをまとめて4件生成＆はてなブログへ1件投稿します。
-    - cron: '0 22 * * *'
-  workflow_dispatch: # 手動実行ボタンを有効化
+    # 毎正時（0分）のGitHub Actionsキュー大混雑・ドロップを回避するため、オフピークの UTC 21:23（日本時間 午前6:23）に実行
+    # 実行完了が午前6:35頃となり、Bufferの朝7:00キューにも余裕をもって間に合います。
+    - cron: '23 21 * * *'
+  workflow_dispatch: # GitHub Actions画面の「Run workflow」からいつでも手動実行可能
+    inputs:
+      x_draft_only:
+        description: 'X投稿原稿のみ生成する（ページ再生成・はてなブログ投稿をスキップ）'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
+
+env:
+  TZ: Asia/Tokyo
 
 jobs:
   generate-draft:
@@ -27,6 +37,7 @@ jobs:
           npm install
 
       - name: Generate Daily Pickup, City Pages and Commit
+        if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.x_draft_only == true || github.event.inputs.x_draft_only == 'true')) }}
         run: |
           cd scripts
           node generate_city_pages.js
@@ -35,28 +46,30 @@ jobs:
           node generate_en_pages.js
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ../pickup/*.html ../index.html ../sitemap.xml ../tokyo/index.html ../osaka/index.html ../kyoto/index.html ../sapporo/index.html ../okinawa/index.html ../fukuoka/index.html
-          git add ../fukuoka/hakata-daiyokujo/index.html ../fukuoka/tenjin-sudomari/index.html ../osaka/shinosaka-cospa/index.html ../osaka/namba-couple/index.html
-          git add ../tokyo/eki-kirei-yasui/index.html ../tokyo/shinjuku-joshitabi/index.html ../kyoto/eki-daiyokujo/index.html ../kyoto/kawaramachi-couple/index.html
-          git add ../sapporo/eki-breakfast/index.html ../sapporo/susukino-sudomari/index.html ../okinawa/naha-kokusaidori/index.html ../okinawa/naha-airport-sogei/index.html
-          git add ../en/
-          git add post_history.json
+          git add ../pickup/ ../index.html ../sitemap.xml ../tokyo/ ../osaka/ ../kyoto/ ../sapporo/ ../okinawa/ ../fukuoka/ ../kanazawa/ ../en/ post_history.json niche_config.json
           git commit -m "Auto-generate daily pickup, niche, and city pages" || echo "No changes to commit"
-          git push
+          git pull --rebase origin main || true
+          git push || echo "Push failed or nothing to push"
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          
+
       - name: Generate Draft and Post to Hatena
         run: |
           cd scripts
           node post_to_x.js
-          node post_to_hatena.js
+          if [ "$X_DRAFT_ONLY" != "true" ]; then
+            node post_to_hatena.js
+          else
+            echo "Skipping Hatena post because x_draft_only is enabled."
+          fi
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add post_history.json
           git commit -m "Update post history from X drafts and Hatena" || echo "No changes to commit"
+          git pull --rebase origin main || true
           git push || echo "Push failed or nothing to push"
         env:
+          X_DRAFT_ONLY: ${{ inputs.x_draft_only || github.event.inputs.x_draft_only || 'false' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           HATENA_ID: ${{ secrets.HATENA_ID }}
           HATENA_BLOG_ID: ${{ secrets.HATENA_BLOG_ID }}

@@ -664,11 +664,27 @@ function updateSitemapForEnPages(entries) {
 }
 
 /**
+ * 日本時間（Asia/Tokyo）の YYYY-MM-DD 文字列を取得する（UTC実行環境での1日ズレを防止）
+ */
+function getJstIsoDate(date = new Date()) {
+    const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Asia/Tokyo',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+    }).formatToParts(date);
+    const year = parts.find(p => p.type === 'year').value;
+    const month = parts.find(p => p.type === 'month').value;
+    const day = parts.find(p => p.type === 'day').value;
+    return `${year}-${month}-${day}`;
+}
+
+/**
  * 英語固定ページ（/en/, /en/about/, /en/privacy/）をビルドして安全に書き出す
  */
 function buildEnStaticPages() {
     console.log('\nBuilding English static pages (Top / About / Privacy)...');
-    const todayStr = new Date().toISOString().split('T')[0];
+    const todayStr = getJstIsoDate();
     const sitemapEntries = [];
 
     for (const page of STATIC_EN_PAGES) {
@@ -711,7 +727,7 @@ function buildEnCityPages() {
     console.log('\nBuilding English city guide pages (/en/[city]/)...');
     const citiesConfig = JSON.parse(fs.readFileSync(DATA_CITIES_EN_PATH, 'utf8'));
     const hotelsData = JSON.parse(fs.readFileSync(DATA_HOTELS_EN_PATH, 'utf8'));
-    const todayStr = new Date().toISOString().split('T')[0];
+    const todayStr = getJstIsoDate();
     const sitemapEntries = [];
 
     for (const [key, city] of Object.entries(citiesConfig)) {
@@ -833,7 +849,7 @@ function buildEnGuidePages() {
         ? JSON.parse(fs.readFileSync(DATA_HOTELS_EN_PATH, 'utf8'))
         : {};
     const hotelsData = { ...legacyHotelsData, ...cityHotelsData };
-    const todayStr = new Date().toISOString().split('T')[0];
+    const todayStr = getJstIsoDate();
     const sitemapEntries = [];
 
     for (const [key, guide] of Object.entries(guidesConfig)) {

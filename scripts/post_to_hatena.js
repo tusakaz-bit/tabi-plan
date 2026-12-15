@@ -18,6 +18,7 @@ const fs = require('fs');
 const path = require('path');
 const {
     getDateString,
+    getJstDateParts,
     fetchRakutenApi,
     generateHtmlBody,
     CITY_PREFECTURE_MAP,
@@ -220,9 +221,7 @@ async function run(options = {}) {
     const niches = JSON.parse(fs.readFileSync(configPath, 'utf8'));
     const nicheKeys = Object.keys(niches);
 
-    const now = new Date();
-    const jstDate = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
-    const epochDays = Math.floor(jstDate.getTime() / (24 * 60 * 60 * 1000));
+    const { epochDays } = getJstDateParts();
     const startIdx = typeof options.startIndex === 'number' ? options.startIndex : (epochDays % nicheKeys.length);
 
     let chosenNiche = null;

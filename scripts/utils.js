@@ -29,64 +29,83 @@ const CITY_PREFECTURE_MAP = {
 };
 
 async function fetchRakutenApi(url, params, minReviewScore = 3.5, sortType = 'cheap', count = 3, expectedPrefecture = null) {
-    try {
-        await sleep(1000); // 楽天APIのレート制限（429エラー）を回避するための待機
-        const response = await axios.get(url, { params, headers: { 'Referer': 'https://tabi-plan.org/', 'Origin': 'https://tabi-plan.org' } });
-        if (response.data && response.data.hotels && response.data.hotels.length > 0) {
-            let filteredHotels = response.data.hotels
-                .map(h => h.hotel[0].hotelBasicInfo)
-                .filter(h => h.hotelMinCharge && h.hotelMinCharge >= 3000); // 1000円未満（¥1バグ）を除外
+    const maxRetries = 3;
+    let responseData = null;
 
-            // 都道府県（address1）による厳格フィルタリング（別県混入の完全防止）
-            if (expectedPrefecture) {
-                filteredHotels = filteredHotels.filter(h => (h.address1 || '').trim() === expectedPrefecture);
-            }
-
-            // 民泊・ホステル等の除外
-            filteredHotels = filteredHotels.filter(h => {
-                const name = (h.hotelName || '').toLowerCase();
-                return !name.includes('民泊') && !name.includes('ホステル') && !name.includes('ゲストハウス') && !name.includes('キャビン') && !name.includes('bnb');
+    for (let attempt = 1; attempt <= maxRetries; attempt++) {
+        try {
+            await sleep(1000); // 楽天APIのレート制限（429エラー）を回避するための待機
+            const response = await axios.get(url, {
+                params,
+                timeout: 15000,
+                headers: { 'Referer': 'https://tabi-plan.org/', 'Origin': 'https://tabi-plan.org' }
             });
-
-            // レビュー点数と件数での足切り
-            if (minReviewScore > 0) {
-                filteredHotels = filteredHotels.filter(h => h.reviewAverage && h.reviewAverage >= minReviewScore && h.reviewCount && h.reviewCount >= 5);
+            responseData = response.data;
+            break;
+        } catch (error) {
+            // 該当宿0件（404）はリトライ不要
+            if (error.response && error.response.status === 404) {
+                return [];
             }
-
-            // ソート
-            if (sortType === 'review') {
-                // レビュー評価が高い順（同点なら件数順）
-                filteredHotels.sort((a, b) => {
-                    if (b.reviewAverage !== a.reviewAverage) return b.reviewAverage - a.reviewAverage;
-                    return (b.reviewCount || 0) - (a.reviewCount || 0);
-                });
-            } else {
-                // 最安値順 (cheap)
-                filteredHotels.sort((a, b) => a.hotelMinCharge - b.hotelMinCharge);
-            }
-            
-            if (filteredHotels.length > 0) {
-                // 上位 count 件を返す
-                return filteredHotels.slice(0, count).map(hotel => {
-                    const hotelNo = hotel.hotelNo;
-                    const affiliateUrl = `https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/tabiplan-web/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F${hotelNo}%2F${hotelNo}.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F${hotelNo}%2F${hotelNo}.html`;
-                    return {
-                        hotelNo: hotelNo,
-                        name: hotel.hotelName,
-                        address1: (hotel.address1 || '').trim(),
-                        address2: (hotel.address2 || '').trim(),
-                        price: hotel.hotelMinCharge,
-                        url: affiliateUrl,
-                        imageUrl: hotel.hotelImageUrl,
-                        special: hotel.hotelSpecial,
-                        reviewAverage: hotel.reviewAverage,
-                        reviewCount: hotel.reviewCount
-                    };
-                });
+            console.error(`Rakuten API Error (attempt ${attempt}/${maxRetries}): ${error.message}`);
+            if (attempt < maxRetries) {
+                await sleep(2500);
             }
         }
-    } catch (error) {
-        console.error('Rakuten API Error:', error.message);
+    }
+
+    if (responseData && responseData.hotels && responseData.hotels.length > 0) {
+        let filteredHotels = responseData.hotels
+            .map(h => h.hotel[0].hotelBasicInfo)
+            .filter(h => h.hotelMinCharge && h.hotelMinCharge >= 3000); // 1000円未満（¥1バグ）を除外
+
+        // 都道府県（address1）による厳格フィルタリング（別県混入の完全防止）
+        if (expectedPrefecture) {
+            filteredHotels = filteredHotels.filter(h => (h.address1 || '').trim() === expectedPrefecture);
+        }
+
+        // 民泊・ホステル等の除外
+        filteredHotels = filteredHotels.filter(h => {
+            const name = (h.hotelName || '').toLowerCase();
+            return !name.includes('民泊') && !name.includes('ホステル') && !name.includes('ゲストハウス') && !name.includes('キャビン') && !name.includes('bnb');
+        });
+
+        // レビュー点数と件数での足切り
+        if (minReviewScore > 0) {
+            filteredHotels = filteredHotels.filter(h => h.reviewAverage && h.reviewAverage >= minReviewScore && h.reviewCount && h.reviewCount >= 5);
+        }
+
+        // ソート
+        if (sortType === 'review') {
+            // レビュー評価が高い順（同点なら件数順）
+            filteredHotels.sort((a, b) => {
+                if (b.reviewAverage !== a.reviewAverage) return b.reviewAverage - a.reviewAverage;
+                return (b.reviewCount || 0) - (a.reviewCount || 0);
+            });
+        } else {
+            // 最安値順 (cheap)
+            filteredHotels.sort((a, b) => a.hotelMinCharge - b.hotelMinCharge);
+        }
+        
+        if (filteredHotels.length > 0) {
+            // 上位 count 件を返す
+            return filteredHotels.slice(0, count).map(hotel => {
+                const hotelNo = hotel.hotelNo;
+                const affiliateUrl = `https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/tabiplan-web/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F${hotelNo}%2F${hotelNo}.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F${hotelNo}%2F${hotelNo}.html`;
+                return {
+                    hotelNo: hotelNo,
+                    name: hotel.hotelName,
+                    address1: (hotel.address1 || '').trim(),
+                    address2: (hotel.address2 || '').trim(),
+                    price: hotel.hotelMinCharge,
+                    url: affiliateUrl,
+                    imageUrl: hotel.hotelImageUrl,
+                    special: hotel.hotelSpecial,
+                    reviewAverage: hotel.reviewAverage,
+                    reviewCount: hotel.reviewCount
+                };
+            });
+        }
     }
     return [];
 }
@@ -222,10 +241,40 @@ async function generateHtmlBody(city, intro, hotels) {
     return body;
 }
 
-function getDateString() {
-    const now = new Date();
-    const jstDate = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
-    return `${jstDate.getFullYear()}年${jstDate.getMonth() + 1}月${jstDate.getDate()}日`;
+/**
+ * 実行環境のOSタイムゾーン（UTC/JST等）に一切依存せず、
+ * 日本時間（Asia/Tokyo）の年・月・日・ISO日付・エポック日数を正確に取得する
+ */
+function getJstDateParts(date = new Date()) {
+    const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Asia/Tokyo',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+    }).formatToParts(date);
+
+    const year = parseInt(parts.find(p => p.type === 'year').value, 10);
+    const month = parseInt(parts.find(p => p.type === 'month').value, 10);
+    const day = parseInt(parts.find(p => p.type === 'day').value, 10);
+    const mm = String(month).padStart(2, '0');
+    const dd = String(day).padStart(2, '0');
+    const isoDate = `${year}-${mm}-${dd}`;
+    // 日本時間のカレンダー日付に基づく確定エポック日数（0:00〜23:59 JSTの間で一切ブレない）
+    const epochDays = Math.floor(Date.UTC(year, month - 1, day) / (24 * 60 * 60 * 1000));
+
+    return {
+        year,
+        month,
+        day,
+        isoDate,
+        jpDate: `${year}年${month}月${day}日`,
+        jpMonthDay: `${month}月${day}日`,
+        epochDays
+    };
+}
+
+function getDateString(date = new Date()) {
+    return getJstDateParts(date).jpDate;
 }
 
 module.exports = {
@@ -235,5 +284,6 @@ module.exports = {
     CITY_PREFECTURE_MAP,
     fetchRakutenApi,
     generateHtmlBody,
+    getJstDateParts,
     getDateString
 };

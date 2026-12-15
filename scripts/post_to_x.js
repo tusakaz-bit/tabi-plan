@@ -1,7 +1,14 @@
+process.env.TZ = 'Asia/Tokyo';
 try { require('dotenv').config(); } catch (e) { /* dotenvが無い環境では無視 */ }
 const fs = require('fs');
 const path = require('path');
-const { fetchRakutenApi, RAKUTEN_APP_ID, RAKUTEN_AFFILIATE_ID } = require('./utils');
+const {
+    fetchRakutenApi,
+    getJstDateParts,
+    CITY_PREFECTURE_MAP,
+    RAKUTEN_APP_ID,
+    RAKUTEN_AFFILIATE_ID
+} = require('./utils');
 const { GoogleGenAI } = require('@google/genai');
 const { HistoryManager } = require('./history_manager');
 
@@ -99,20 +106,28 @@ async function generateXTweets(niche, hotel) {
     return null;
 }
 
-async function run() {
-    console.log('Generating daily X post drafts (V2 Niche Focus)...');
+async function run(options = {}) {
+    const isDryRun = Boolean(
+        options.dryRun ||
+        process.argv.includes('--dry-run') ||
+        process.env.DRY_RUN === 'true'
+    );
+
+    console.log(`Generating daily X post drafts (V2 Niche Focus)...${isDryRun ? ' [DRY RUN MODE]' : ''}`);
 
     const configPath = path.join(__dirname, 'niche_config.json');
     const niches = JSON.parse(fs.readFileSync(configPath, 'utf8'));
     const nicheKeys = Object.keys(niches);
 
-    const now = new Date();
-    const jstDate = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
-    const msInDay = 24 * 60 * 60 * 1000;
-    const epochDays = Math.floor((jstDate.getTime() + 9 * 60 * 60 * 1000) / msInDay);
-    
-    const dateStr = `${jstDate.getMonth() + 1}月${jstDate.getDate()}日投稿分`;
-    let summaryMarkdown = `# 📝 X投稿用原稿：${dateStr} (Buffer用 - 4件一括生成)\n最新の高評価データに基づいた「特設ページ誘導型」のスレッド形式投稿原稿です。Bufferの4つのキュー（7:00, 8:15, 9:30, 11:00）に順次セットしてください。\n\n`;
+    // 実行環境のタイムゾーン（UTC等）に依存せず、常に日本時間（Asia/Tokyo）の日付とエポック日数を取得
+    const jst = getJstDateParts();
+    const epochDays = jst.epochDays;
+
+    const dateStr = `${jst.jpMonthDay}投稿分`;
+    console.log(`[JST Date] ${jst.jpDate} (${jst.isoDate}) -> ${dateStr} (epochDays: ${epochDays})`);
+    let summaryMarkdown = `# 📝 X投稿用原稿：${dateStr}（${jst.jpDate} JST / Buffer用 - 4件一括生成）\n最新の高評価データに基づいた「特設ページ誘導型」のスレッド形式投稿原稿です。Bufferの4つのキュー（7:00, 8:15, 9:30, 11:00）に順次セットしてください。\n\n`;
+
+    let generatedCount = 0;
 
     // 1回の実行で4パターンのドラフトを生成する
     for (let i = 0; i < 4; i++) {
@@ -129,33 +144,48 @@ async function run() {
             affiliateId: RAKUTEN_AFFILIATE_ID,
             format: 'json',
             keyword: niche.searchParams.keyword,
-            hits: 15
+            hits: 30
         };
 
+        // 通常ニッチでは対象都道府県を優先し、EV広域ニッチではallowedPrefecturesを考慮
+        const expectedPref = niche.isEv ? null : (CITY_PREFECTURE_MAP[niche.city] || null);
         const minReview = (niche.filters && niche.filters.minReview) ? niche.filters.minReview : 3.5;
-        let hotels = await fetchRakutenApi(url, params, minReview, 'standard', 10);
+        let hotels = await fetchRakutenApi(url, params, minReview, 'standard', 15, expectedPref);
         if (!hotels || hotels.length === 0) {
             const fallbackReview = (niche.fallbackFilters && niche.fallbackFilters.minReview) ? niche.fallbackFilters.minReview : 3.0;
-            hotels = await fetchRakutenApi(url, params, fallbackReview, 'standard', 10);
+            hotels = await fetchRakutenApi(url, params, fallbackReview, 'standard', 15, expectedPref);
         }
 
         // extraKeywordsによる検索フォールバック（EV充電ニッチなど）
         if ((!hotels || hotels.length === 0) && niche.searchParams && niche.searchParams.extraKeywords) {
             for (const extraKw of niche.searchParams.extraKeywords) {
                 const extraParams = { ...params, keyword: extraKw };
-                hotels = await fetchRakutenApi(url, extraParams, minReview, 'standard', 10);
+                hotels = await fetchRakutenApi(url, extraParams, minReview, 'standard', 15, expectedPref);
                 if (!hotels || hotels.length === 0) {
                     const fallbackReview = (niche.fallbackFilters && niche.fallbackFilters.minReview) ? niche.fallbackFilters.minReview : 3.0;
-                    hotels = await fetchRakutenApi(url, extraParams, fallbackReview, 'standard', 10);
+                    hotels = await fetchRakutenApi(url, extraParams, fallbackReview, 'standard', 15, expectedPref);
                 }
                 if (hotels && hotels.length > 0) break;
             }
         }
+
+        // EV広域ニッチでallowedPrefecturesが設定されている場合は対象圏内を優先（0件になる場合は元リストを維持）
+        if (hotels && hotels.length > 0 && niche.isEv && Array.isArray(niche.allowedPrefectures) && niche.allowedPrefectures.length > 0) {
+            const areaFiltered = hotels.filter(h =>
+                niche.allowedPrefectures.some(pref => ((h.address1 || '') + (h.address2 || '')).includes(pref))
+            );
+            if (areaFiltered.length > 0) {
+                hotels = areaFiltered;
+            }
+        }
         
-        // 最終フェイルセーフ：都市名での検索
+        // 最終フェイルセーフ：都市名での検索（候補0件スキップの防止）
         if (!hotels || hotels.length === 0) {
             const cityParams = { ...params, keyword: niche.cityName };
-            hotels = await fetchRakutenApi(url, cityParams, 3.5, 'standard', 10);
+            hotels = await fetchRakutenApi(url, cityParams, 3.5, 'standard', 15, expectedPref);
+            if (!hotels || hotels.length === 0) {
+                hotels = await fetchRakutenApi(url, cityParams, 3.0, 'standard', 15, null);
+            }
         }
         
         if (!hotels || hotels.length === 0) {
@@ -163,9 +193,17 @@ async function run() {
             continue;
         }
 
-        // 30日以内の重複を除外してホテルを選定
+        // 30日以内の重複を除外してホテルを選定（hotelNo直接参照＋URLデコードフォールバック）
         const hotelExtractor = h => {
-            const hotelNoMatch = (h.url || '').match(/HOTEL\/(\d+)\//);
+            if (h.hotelNo) {
+                return {
+                    hotelNo: parseInt(h.hotelNo, 10),
+                    hotelName: h.name
+                };
+            }
+            let decodedUrl = h.url || '';
+            try { decodedUrl = decodeURIComponent(decodedUrl); } catch (e) {}
+            const hotelNoMatch = decodedUrl.match(/HOTEL\/(\d+)\//);
             return {
                 hotelNo: hotelNoMatch ? parseInt(hotelNoMatch[1], 10) : null,
                 hotelName: h.name
@@ -176,10 +214,10 @@ async function run() {
         const hotel = selection.selectedHotel || hotels[0];
         const extracted = hotelExtractor(hotel);
 
-        console.log(`[Deduplication] Selected hotel: ${extracted.hotelName} (Reason: ${selection.reason})`);
+        console.log(`[Deduplication] Selected hotel: ${extracted.hotelName} (hotelNo: ${extracted.hotelNo}, Reason: ${selection.reason})`);
 
-        // API制限を回避するために15秒待機（初回以外）
-        if (i > 0) {
+        // API制限を回避するために15秒待機（初回以外、かつGEMINI_API_KEY設定時のみ）
+        if (i > 0 && process.env.GEMINI_API_KEY) {
             console.log('Waiting 15 seconds to avoid rate limits...');
             await new Promise(resolve => setTimeout(resolve, 15000));
         }
@@ -198,12 +236,18 @@ async function run() {
             tweet2 = `🏨 ${hotel.name}\n\n▼独自の品質基準（清潔感・セキュリティ・コスパ）で厳選した、ハズレなしの宿リストはこちら👇\n${BASE_URL}/${niche.city}/${niche.slug}/`;
         }
 
-        // 投稿原稿を履歴に記録
-        historyManager.recordPost({
-            hotelNo: extracted.hotelNo,
-            hotelName: extracted.hotelName,
-            category: 'x_post'
-        });
+        // 投稿原稿を履歴に記録（DRY RUN時はファイル保存をスキップ）
+        if (!isDryRun) {
+            historyManager.recordPost({
+                hotelNo: extracted.hotelNo,
+                hotelName: extracted.hotelName,
+                category: 'x_post'
+            });
+        } else {
+            console.log(`[DRY RUN] Skipping history recording for: ${extracted.hotelName} (hotelNo: ${extracted.hotelNo})`);
+        }
+
+        generatedCount++;
 
         summaryMarkdown += `---
 
@@ -227,11 +271,23 @@ ${tweet2}
 
     summaryMarkdown += `> [!TIP]\n> **Bufferでのコツ**: 「Create Post」で1つ目の文章を入力した後、右下の「Add thread item」を押すと連投が作成できます。\n`;
 
+    if (generatedCount === 0) {
+        throw new Error('4パターンすべてのニッチで候補ホテルが0件だったため、X投稿原稿を生成できませんでした。');
+    }
+
     if (process.env.GITHUB_STEP_SUMMARY) {
-        fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summaryMarkdown);
+        fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summaryMarkdown, 'utf8');
+        console.log(`✅ GitHub Step Summary に ${generatedCount} 件の原稿（${dateStr}）を出力しました。`);
     } else {
         console.log(summaryMarkdown);
     }
 }
 
-run();
+if (require.main === module) {
+    run().catch(err => {
+        console.error('Fatal Error in post_to_x.js:', err);
+        process.exit(1);
+    });
+}
+
+module.exports = { run };
