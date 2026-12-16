@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 172505,
+    "hotelName": "レンブラントスタイル札幌",
+    "postedAt": "2026-12-16T09:42:48.329Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 160742,
+    "hotelName": "ホテルアクシアイン札幌すすきの",
+    "postedAt": "2026-12-16T09:42:48.328Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 202128,
+    "hotelName": "ＫＯＫＯ　ＨＯＴＥＬ　札幌すすきの　２ｎｄ",
+    "postedAt": "2026-12-16T09:42:48.327Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182567,
+    "hotelName": "ＦＯＲＺＡ　ホテルフォルツァ京都四条河原町",
+    "postedAt": "2026-12-16T09:42:35.662Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 177528,
+    "hotelName": "ホテルアマネク京都河原町五条",
+    "postedAt": "2026-12-16T09:42:18.145Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 172986,
+    "hotelName": "ホテルコレクティブ",
+    "postedAt": "2026-12-16T09:42:01.106Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 158644,
+    "hotelName": "ＨＯＴＥＬ　ＴＨＥ　ＣＵＢＥ　那覇国際通り",
+    "postedAt": "2026-12-16T09:41:39.459Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 1290,
     "hotelName": "京都ガーデンパレス",
     "postedAt": "2026-12-16T09:37:51.118Z",
