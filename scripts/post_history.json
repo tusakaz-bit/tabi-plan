@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 183302,
+    "hotelName": "レンブラントスタイル那覇",
+    "postedAt": "2026-12-17T02:01:03.925Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182582,
+    "hotelName": "アルファベッドイン那覇国際通りＷＥＳＴ",
+    "postedAt": "2026-12-17T02:01:03.925Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 78126,
+    "hotelName": "ホテル　オーシャン（那覇国際通り）",
+    "postedAt": "2026-12-17T02:01:03.924Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 162955,
+    "hotelName": "Ｋａｎａｍｅ　Ｉｎｎ　Ｔａｔｅｍａｃｈｉ",
+    "postedAt": "2026-12-17T02:00:56.783Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 20218,
+    "hotelName": "ホテル　ひので屋",
+    "postedAt": "2026-12-17T02:00:38.678Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182181,
+    "hotelName": "ホテルオリエンタルエクスプレス福岡中洲川端",
+    "postedAt": "2026-12-17T02:00:21.458Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 172876,
+    "hotelName": "ＴＨＥ　ＢＬＯＳＳＯＭ　ＨＡＫＡＴＡ　Ｐｒｅｍｉｅｒ（ザ　ブラッサム博多プレミア）",
+    "postedAt": "2026-12-17T02:00:02.589Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 172146,
     "hotelName": "静鉄ホテルプレジオ京都烏丸御池",
     "postedAt": "2026-12-17T01:56:14.864Z",
