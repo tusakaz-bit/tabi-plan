@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4PERSW1V95"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-4PERSW1V95');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name='impact-site-verification' value='845176cf-fbbd-4271-9451-48a9a8bdeb6f'>
+    <link rel="canonical" href="https://tabi-plan.org/en/guides/">
+    <link rel="alternate" hreflang="ja" href="https://tabi-plan.org/">
+    <link rel="alternate" hreflang="en" href="https://tabi-plan.org/en/guides/">
+    <link rel="alternate" hreflang="x-default" href="https://tabi-plan.org/en/guides/">
+    <title>Curated Japan Hotel Guides (Solo Female & Station Stays) | TABI-PLAN</title>
+    <meta name="description" content="Browse all curated English hotel guides across Japan—including safe solo female travel stays in Tokyo, Kyoto, Osaka, and Fukuoka.">
+    <!-- OGP Settings -->
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Curated Japan Hotel Guides (Solo Female & Station Stays) | TABI-PLAN">
+    <meta property="og:description" content="Browse all curated English hotel guides across Japan—including safe solo female travel stays in Tokyo, Kyoto, Osaka, and Fukuoka.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://tabi-plan.org/en/guides/">
+    <meta property="og:image" content="https://tabi-plan.org/bg_tokyo_new.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/jpeg" href="/icon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=20261011-ev">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        section[id] {
+            scroll-margin-top: 84px;
+        }
+        /* ヘッダー・言語切替UI */
+        .header .logo {
+            flex-shrink: 0;
+            white-space: nowrap;
+        }
+        .en-nav {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: nowrap;
+        }
+        .en-nav > a {
+            margin-left: 0;
+            font-size: 0.86rem;
+            letter-spacing: 0.06em;
+            white-space: nowrap;
+        }
+        /* DESTINATIONS プルダウンメニュー */
+        .en-dropdown {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+        }
+        .en-dropdown::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            height: 0.85rem;
+        }
+        .en-dropdown-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: none;
+            border: none;
+            padding: 0.25rem 0;
+            font-family: inherit;
+            font-size: 0.86rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-secondary);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: color 0.2s ease;
+        }
+        .en-dropdown-toggle i {
+            font-size: 0.7rem;
+            transition: transform 0.2s ease;
+        }
+        .en-dropdown:hover .en-dropdown-toggle,
+        .en-dropdown.open .en-dropdown-toggle {
+            color: #0284c7;
+        }
+        .en-dropdown.open .en-dropdown-toggle i {
+            transform: rotate(180deg);
+        }
+        .en-dropdown-menu {
+            display: none;
+            position: absolute;
+            top: calc(100% + 0.65rem);
+            left: 50%;
+            transform: translateX(-50%);
+            min-width: 400px;
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.12);
+            border-radius: 12px;
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.16);
+            padding: 1.15rem 1.25rem;
+            z-index: 1000;
+            grid-template-columns: minmax(145px, 1fr) minmax(200px, 1fr);
+            gap: 1.5rem;
+            text-align: left;
+        }
+        .en-dropdown-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.15rem;
+        }
+        .en-dropdown-heading {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #0284c7;
+            padding: 0 0.65rem 0.45rem;
+            margin-bottom: 0.3rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .en-dropdown-menu a {
+            display: block;
+            margin: 0 !important;
+            padding: 0.5rem 0.65rem !important;
+            border-radius: 7px;
+            font-size: 0.9rem !important;
+            font-weight: 600 !important;
+            text-transform: none !important;
+            letter-spacing: normal !important;
+            color: #0f172a !important;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+        .en-dropdown-menu a:hover {
+            background-color: #f0f9ff;
+            color: #0284c7 !important;
+        }
+        @media (min-width: 769px) {
+            .en-dropdown:hover .en-dropdown-menu,
+            .en-dropdown.open .en-dropdown-menu {
+                display: grid;
+            }
+        }
+        .en-nav .lang-switcher {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            margin-left: 0.35rem;
+            padding: 0.28rem 0.65rem;
+            border: 1px solid rgba(15, 23, 42, 0.2);
+            border-radius: 6px;
+            font-size: 0.82rem;
+            color: #0f172a;
+            background: rgba(241, 245, 249, 0.9);
+            flex-shrink: 0;
+            white-space: nowrap;
+        }
+        .en-nav .lang-switcher a {
+            margin: 0;
+            padding: 0;
+            color: #334155;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .en-nav .lang-switcher a:hover {
+            color: #0284c7;
+        }
+        .en-nav .lang-switcher .lang-sep {
+            opacity: 0.45;
+        }
+        .en-nav .lang-switcher .lang-current {
+            font-weight: 800;
+            color: #0f172a;
+            text-decoration: underline;
+        }
+
+        /* ファーストビュー（背景暗めオーバーレイで白文字の視認性を確実に担保） */
+        .niche-hero {
+            padding: 8rem 5% 4rem;
+            text-align: center;
+            position: relative;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.78) 0%, rgba(15, 23, 42, 0.65) 100%);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+        }
+        .breadcrumbs {
+            max-width: 1200px;
+            margin: 0 auto 2rem;
+            text-align: left;
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.9);
+        }
+        .breadcrumbs a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .breadcrumbs a:hover {
+            text-decoration: underline;
+        }
+        .niche-title {
+            font-size: clamp(1.8rem, 4vw, 3rem);
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.25;
+            color: #FFFFFF;
+        }
+        #niche-guide ul {
+            padding-left: 1.25rem;
+            margin: 0.75rem 0 1rem;
+        }
+        #niche-guide li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* モバイル対応（768px以下） */
+        @media (max-width: 768px) {
+            .header {
+                padding: 1rem 0;
+                background: #ffffff !important;
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+            }
+            .mobile-menu-btn {
+                display: block !important;
+            }
+            .en-nav {
+                display: none !important;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #ffffff !important;
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+                z-index: 999;
+                border-bottom: 1px solid rgba(15, 23, 42, 0.12);
+                box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+                max-height: calc(100vh - 64px);
+                max-height: calc(100dvh - 64px);
+                overflow-y: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+            .en-nav.active {
+                display: flex !important;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0;
+            }
+            .en-nav > a {
+                margin: 0 !important;
+                padding: 0.85rem 1.75rem !important;
+                width: 100%;
+                display: block;
+                font-size: 0.92rem;
+                color: #0f172a !important;
+                border-bottom: 1px solid #f1f5f9 !important;
+                box-sizing: border-box;
+            }
+            .en-dropdown {
+                width: 100%;
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .en-dropdown::after {
+                display: none;
+            }
+            .en-dropdown-toggle {
+                width: 100%;
+                justify-content: space-between;
+                padding: 0.85rem 1.75rem;
+                font-size: 0.92rem;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+                box-sizing: border-box;
+            }
+            .en-dropdown-menu {
+                position: static;
+                transform: none;
+                min-width: 0;
+                width: 100%;
+                box-sizing: border-box;
+                border: none;
+                border-bottom: 1px solid #f1f5f9;
+                border-radius: 0;
+                box-shadow: none;
+                background: #f8fafc;
+                padding: 0.75rem 1.25rem;
+                grid-template-columns: 1fr;
+                gap: 0.85rem;
+            }
+            .en-dropdown.open .en-dropdown-menu {
+                display: grid;
+            }
+            .en-dropdown-menu a {
+                padding: 0.55rem 0.75rem !important;
+                width: 100% !important;
+                box-sizing: border-box;
+            }
+            .en-nav .lang-switcher {
+                margin: 0.65rem 1.75rem 0.85rem;
+                display: inline-flex;
+            }
+            .en-nav .lang-switcher a {
+                width: auto !important;
+                display: inline !important;
+                padding: 0.15rem 0.25rem !important;
+                border-bottom: none !important;
+            }
+            .niche-hero {
+                padding: 6.5rem 5% 2.5rem !important;
+            }
+            #niche-guide .container {
+                padding: 0 15px !important;
+            }
+            #niche-guide .glass-container {
+                padding: 1.5rem 15px !important;
+                border-radius: 16px !important;
+            }
+            #niche-guide p, #niche-guide li {
+                font-size: 15px !important;
+                line-height: 1.75 !important;
+                text-align: left !important;
+            }
+        }
+    </style>
+    <!-- GetYourGuide Analytics -->
+    <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="9TIPPBI"></script>
+</head>
+<body>
+    <div class="background-animation" style="background-image: url('/bg_tokyo_new.jpg'); background-size: cover; background-position: center;">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+    </div>
+
+    <header class="header">
+    <div class="container">
+        <a href="/en/" class="logo" style="text-decoration: none;">TABI <span>PLAN</span></a>
+        <button class="mobile-menu-btn" id="en-mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="en-primary-nav">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="nav en-nav" id="en-primary-nav" aria-label="Primary Navigation">
+            <a href="/en/">Home</a>
+            <div class="en-dropdown" id="en-destinations-dropdown">
+                <button type="button" class="en-dropdown-toggle" id="en-destinations-toggle" aria-expanded="false" aria-controls="en-destinations-menu">
+                    <span>Destinations</span>
+                    <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="en-dropdown-menu" id="en-destinations-menu" role="menu">
+                    <div class="en-dropdown-col">
+                        <div class="en-dropdown-heading">Major Cities</div>
+                        <a href="/en/tokyo/" role="menuitem">Tokyo</a>
+                        <a href="/en/kyoto/" role="menuitem">Kyoto</a>
+                        <a href="/en/osaka/" role="menuitem">Osaka</a>
+                        <a href="/en/fukuoka/" role="menuitem">Fukuoka</a>
+                        <a href="/en/kanazawa/" role="menuitem">Kanazawa</a>
+                    </div>
+                    <div class="en-dropdown-col">
+                        <div class="en-dropdown-heading">Kyushu</div>
+                        <a href="/en/fukuoka/" role="menuitem">Fukuoka</a>
+                        <a href="/en/kumamoto/" role="menuitem">Kumamoto</a>
+                        <a href="/en/oita/" role="menuitem">Oita (Beppu &amp; Yufuin)</a>
+                        <a href="/en/nagasaki/" role="menuitem">Nagasaki</a>
+                        <a href="/en/kagoshima/" role="menuitem">Kagoshima</a>
+                        <a href="/en/miyazaki/" role="menuitem">Miyazaki</a>
+                        <a href="/en/saga/" role="menuitem">Saga</a>
+                    </div>
+                </div>
+            </div>
+            <a href="/en/#guides">Guides</a>
+            <a href="/en/about/">About</a>
+            <span class="lang-switcher">
+                <i class="fa-solid fa-globe"></i>
+                <a href="/" hreflang="ja" title="Switch to Japanese">JP</a>
+                <span class="lang-sep">/</span>
+                <span class="lang-current" aria-current="page">EN</span>
+            </span>
+        </nav>
+    </div>
+</header>
+
+
+    <main>
+        
+            <section class="niche-hero" style="padding: 7rem 5% 2.5rem; text-align: center;">
+                <div class="container">
+                    <div class="breadcrumbs" style="max-width: 1100px; margin: 0 auto 1.5rem; text-align: left; font-size: 0.85rem;">
+                        <a href="/en/">Home</a> <i class="fa-solid fa-chevron-right" style="font-size: 0.6rem; margin: 0 0.5rem;"></i>
+                        <span>All Hotel Guides</span>
+                    </div>
+                    <h1 class="niche-title" style="margin-bottom: 0.75rem;">Curated Japan Hotel Guides</h1>
+                    <p style="color: rgba(255,255,255,0.9); max-width: 740px; margin: 0 auto;">
+                        Practical, safety-focused hotel selections across Tokyo, Kyoto, Osaka, and Fukuoka—written from a local Japanese perspective.
+                    </p>
+                </div>
+            </section>
+
+            <section id="guides" style="padding: 2rem 0 4rem;">
+                <div class="container" style="max-width: 1100px; padding: 0 15px;">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem;">
+                        
+            <a href="/en/guides/fukuoka-solo-female-travel-hotels/" class="glass-container" style="display: block; padding: 1.5rem; text-decoration: none; color: inherit; text-align: left; transition: transform 0.2s;">
+                <span style="display: inline-block; font-size: 0.75rem; font-weight: 700; color: #3b82f6; letter-spacing: 0.06em; margin-bottom: 0.5rem;">
+                    FUKUOKA GUIDE
+                </span>
+                <h3 style="font-size: 1.15rem; font-weight: 800; color: #0f172a; margin: 0 0 0.5rem; line-height: 1.4;">Best Hotels for Female Solo Travelers in Fukuoka</h3>
+                <p style="font-size: 0.9rem; color: #475569; line-height: 1.6; margin: 0 0 1rem;">Safe, Clean, and Affordable stays near Hakata & Tenjin stations</p>
+                <span style="font-size: 0.88rem; font-weight: 700; color: #0284c7;">
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+                </span>
+            </a>
+            <a href="/en/guides/tokyo-clean-station-hotels/" class="glass-container" style="display: block; padding: 1.5rem; text-decoration: none; color: inherit; text-align: left; transition: transform 0.2s;">
+                <span style="display: inline-block; font-size: 0.75rem; font-weight: 700; color: #3b82f6; letter-spacing: 0.06em; margin-bottom: 0.5rem;">
+                    TOKYO GUIDE
+                </span>
+                <h3 style="font-size: 1.15rem; font-weight: 800; color: #0f172a; margin: 0 0 0.5rem; line-height: 1.4;">Best Clean & Station-Adjacent Hotels in Tokyo</h3>
+                <p style="font-size: 0.9rem; color: #475569; line-height: 1.6; margin: 0 0 1rem;">Effortless transit access, modern security, and relaxing stays in the heart of Tokyo</p>
+                <span style="font-size: 0.88rem; font-weight: 700; color: #0284c7;">
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+                </span>
+            </a>
+            <a href="/en/guides/kyoto-central-value-hotels/" class="glass-container" style="display: block; padding: 1.5rem; text-decoration: none; color: inherit; text-align: left; transition: transform 0.2s;">
+                <span style="display: inline-block; font-size: 0.75rem; font-weight: 700; color: #3b82f6; letter-spacing: 0.06em; margin-bottom: 0.5rem;">
+                    KYOTO GUIDE
+                </span>
+                <h3 style="font-size: 1.15rem; font-weight: 800; color: #0f172a; margin: 0 0 0.5rem; line-height: 1.4;">Best Value & Central Hotels in Kyoto</h3>
+                <p style="font-size: 0.9rem; color: #475569; line-height: 1.6; margin: 0 0 1rem;">Stay near Shijo and major bus/subway routes for easy sightseeing across Kyoto</p>
+                <span style="font-size: 0.88rem; font-weight: 700; color: #0284c7;">
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+                </span>
+            </a>
+            <a href="/en/guides/kyoto-solo-female-travel-hotels/" class="glass-container" style="display: block; padding: 1.5rem; text-decoration: none; color: inherit; text-align: left; transition: transform 0.2s;">
+                <span style="display: inline-block; font-size: 0.75rem; font-weight: 700; color: #3b82f6; letter-spacing: 0.06em; margin-bottom: 0.5rem;">
+                    KYOTO GUIDE
+                </span>
+                <h3 style="font-size: 1.15rem; font-weight: 800; color: #0f172a; margin: 0 0 0.5rem; line-height: 1.4;">Best Hotels for Female Solo Travelers in Kyoto</h3>
+                <p style="font-size: 0.9rem; color: #475569; line-height: 1.6; margin: 0 0 1rem;">Safe, clean, and walkable stays near Kawaramachi, Sanjo & Shijo—curated for peace of mind</p>
+                <span style="font-size: 0.88rem; font-weight: 700; color: #0284c7;">
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+                </span>
+            </a>
+            <a href="/en/guides/tokyo-solo-female-travel-hotels/" class="glass-container" style="display: block; padding: 1.5rem; text-decoration: none; color: inherit; text-align: left; transition: transform 0.2s;">
+                <span style="display: inline-block; font-size: 0.75rem; font-weight: 700; color: #3b82f6; letter-spacing: 0.06em; margin-bottom: 0.5rem;">
+                    TOKYO GUIDE
+                </span>
+                <h3 style="font-size: 1.15rem; font-weight: 800; color: #0f172a; margin: 0 0 0.5rem; line-height: 1.4;">Best Hotels for Female Solo Travelers in Tokyo</h3>
+                <p style="font-size: 0.9rem; color: #475569; line-height: 1.6; margin: 0 0 1rem;">High-security, spotless, and airport-friendly stays in safe Tokyo neighborhoods</p>
+                <span style="font-size: 0.88rem; font-weight: 700; color: #0284c7;">
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+                </span>
+            </a>
+            <a href="/en/guides/osaka-solo-female-travel-hotels/" class="glass-container" style="display: block; padding: 1.5rem; text-decoration: none; color: inherit; text-align: left; transition: transform 0.2s;">
+                <span style="display: inline-block; font-size: 0.75rem; font-weight: 700; color: #3b82f6; letter-spacing: 0.06em; margin-bottom: 0.5rem;">
+                    OSAKA GUIDE
+                </span>
+                <h3 style="font-size: 1.15rem; font-weight: 800; color: #0f172a; margin: 0 0 0.5rem; line-height: 1.4;">Best Hotels for Female Solo Travelers in Osaka</h3>
+                <p style="font-size: 0.9rem; color: #475569; line-height: 1.6; margin: 0 0 1rem;">Calm, high-security stays near Shinsaibashi, Namba & Tennoji with easy airport links</p>
+                <span style="font-size: 0.88rem; font-weight: 700; color: #0284c7;">
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+                </span>
+            </a>
+                    </div>
+                </div>
+            </section>
+    </main>
+
+    <footer class="footer">
+    <div class="container footer-content" style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1.5rem;">
+        <div class="footer-left" style="max-width: 520px;">
+            <a href="/en/" style="text-decoration: none; color: inherit;">
+                <h2 style="margin-bottom: 0.5rem;">TABI <span>PLAN</span></h2>
+            </a>
+            <p>Curated stays &amp; practical travel guides across Japan.</p>
+            <p style="font-size: 0.8rem; opacity: 0.85; margin-top: 0.65rem; line-height: 1.6;">
+                Affiliate Disclosure: TABI-PLAN contains affiliate links. If you book through these links, we may earn a small commission at no extra cost to you.
+            </p>
+        </div>
+        <div class="footer-right" style="text-align: left;">
+            <nav aria-label="Footer Navigation" style="display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin-bottom: 1rem;">
+                <a href="/en/about/" style="color: #90B4CE; text-decoration: none; font-weight: 600;">About Us</a>
+                <a href="/en/privacy/" style="color: #90B4CE; text-decoration: none; font-weight: 600;">Privacy Policy &amp; Affiliate Disclosure</a>
+                <a href="/" hreflang="ja" style="color: rgba(255,255,255,0.85); text-decoration: none;">日本語サイト (JP)</a>
+            </nav>
+            <p style="font-size: 0.85rem; opacity: 0.7;">&copy; 2026 Tabi Plan. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+    <script>
+        (function () {
+            var menuBtn = document.getElementById('en-mobile-menu-btn');
+            var nav = document.getElementById('en-primary-nav');
+            var dropdown = document.getElementById('en-destinations-dropdown');
+            var dropdownToggle = document.getElementById('en-destinations-toggle');
+
+            function setDropdownOpen(isOpen) {
+                if (!dropdown || !dropdownToggle) return;
+                dropdown.classList.toggle('open', isOpen);
+                dropdownToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            }
+
+            if (dropdown && dropdownToggle) {
+                dropdownToggle.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    var nextState = !dropdown.classList.contains('open');
+                    setDropdownOpen(nextState);
+                });
+            }
+
+            document.addEventListener('click', function (e) {
+                if (dropdown && !dropdown.contains(e.target)) {
+                    setDropdownOpen(false);
+                }
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    setDropdownOpen(false);
+                    if (nav && menuBtn) {
+                        nav.classList.remove('active');
+                        menuBtn.setAttribute('aria-expanded', 'false');
+                    }
+                }
+            });
+
+            if (!menuBtn || !nav) return;
+
+            menuBtn.addEventListener('click', function () {
+                var isOpen = nav.classList.toggle('active');
+                menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                if (!isOpen) {
+                    setDropdownOpen(false);
+                }
+            });
+
+            nav.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    setDropdownOpen(false);
+                    nav.classList.remove('active');
+                    menuBtn.setAttribute('aria-expanded', 'false');
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

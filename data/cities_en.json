@@ -66,6 +66,10 @@
       {
         "title": "Best Clean & Station-Adjacent Hotels in Tokyo",
         "url": "/en/guides/tokyo-clean-station-hotels/"
+      },
+      {
+        "title": "Best Hotels for Female Solo Travelers in Tokyo",
+        "url": "/en/guides/tokyo-solo-female-travel-hotels/"
       }
     ],
     "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"tokyo\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"tokyo\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/tokyo-l193/\">GetYourGuide</a></span></div>",
@@ -104,6 +108,10 @@
       {
         "title": "Best Value & Central Hotels in Kyoto",
         "url": "/en/guides/kyoto-central-value-hotels/"
+      },
+      {
+        "title": "Best Hotels for Female Solo Travelers in Kyoto",
+        "url": "/en/guides/kyoto-solo-female-travel-hotels/"
       }
     ],
     "gyg_widget_html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"kyoto\" data-gyg-partner-id=\"9TIPPBI\" data-gyg-q=\"kyoto\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/kyoto-l96826/\">GetYourGuide</a></span></div>",
@@ -139,6 +147,10 @@
       }
     ],
     "related_guides": [
+      {
+        "title": "Best Hotels for Female Solo Travelers in Osaka",
+        "url": "/en/guides/osaka-solo-female-travel-hotels/"
+      },
       {
         "title": "Explore Kyoto City Hotel Guide (Easy Day Trip or Next Stop)",
         "url": "/en/kyoto/"

@@ -627,6 +627,40 @@ const STATIC_EN_PAGES = [
                 </article>
             </div>
         </section>`
+    },
+    {
+        outputDir: 'guides',
+        enPath: '/en/guides/',
+        sitemapPriority: '0.8',
+        sitemapChangefreq: 'weekly',
+        title: 'Curated Japan Hotel Guides (Solo Female & Station Stays) | TABI-PLAN',
+        metaDescription: 'Browse all curated English hotel guides across Japan—including safe solo female travel stays in Tokyo, Kyoto, Osaka, and Fukuoka.',
+        jaEquivalentPath: '/',
+        heroBgImage: "url('/bg_tokyo_new.jpg')",
+        getMainContentHtml: () => {
+            const guidesGridHtml = buildEnGuidesGridHtml();
+            return `
+            <section class="niche-hero" style="padding: 7rem 5% 2.5rem; text-align: center;">
+                <div class="container">
+                    <div class="breadcrumbs" style="max-width: 1100px; margin: 0 auto 1.5rem; text-align: left; font-size: 0.85rem;">
+                        <a href="/en/">Home</a> <i class="fa-solid fa-chevron-right" style="font-size: 0.6rem; margin: 0 0.5rem;"></i>
+                        <span>All Hotel Guides</span>
+                    </div>
+                    <h1 class="niche-title" style="margin-bottom: 0.75rem;">Curated Japan Hotel Guides</h1>
+                    <p style="color: rgba(255,255,255,0.9); max-width: 740px; margin: 0 auto;">
+                        Practical, safety-focused hotel selections across Tokyo, Kyoto, Osaka, and Fukuoka—written from a local Japanese perspective.
+                    </p>
+                </div>
+            </section>
+
+            <section id="guides" style="padding: 2rem 0 4rem;">
+                <div class="container" style="max-width: 1100px; padding: 0 15px;">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem;">
+                        ${guidesGridHtml}
+                    </div>
+                </div>
+            </section>`;
+        }
     }
 ];
 
@@ -734,8 +768,8 @@ function buildEnCityPages() {
         const slug = city.slug || key;
         const enPagePath = `/en/${slug}/`;
 
-        // 対象都市のホテルを抽出
-        const cityHotels = Object.values(hotelsData).filter(h => (h.city || '').toLowerCase() === slug.toLowerCase());
+        // 対象都市のホテルを抽出（guide_only ホテルは特集ガイド専用のため都市一覧からは除外）
+        const cityHotels = Object.values(hotelsData).filter(h => !h.guide_only && (h.city || '').toLowerCase() === slug.toLowerCase());
         const hotelsGridHtml = cityHotels.length > 0
             ? cityHotels.map(hotel => renderCityHotelCard(hotel)).join('')
             : `<p style="color: #475569;">Curated hotel picks for ${city.name_en} are coming soon.</p>`;
@@ -936,11 +970,45 @@ function buildEnGuidePages() {
             ? targetHotels.map(hotel => (hotel.name_en ? renderCityHotelCard(hotel) : renderHotelCard(hotel))).join('')
             : `<p style="color: #475569;">Curated hotel recommendations for this area are being updated.</p>`;
 
+        const citySlugLower = (guide.city || '').toLowerCase();
+        const soloGuides = Object.values(guidesConfig).filter(g => (g.slug || '').includes('solo-female-travel-hotels') && g.slug !== slug);
+        const soloGuideCardsHtml = soloGuides.map(g => `
+            <a href="/en/guides/${g.slug}/" style="display: block; padding: 1rem 1.15rem; border-radius: 10px; background: #f8fafc; border: 1px solid rgba(148, 163, 184, 0.3); text-decoration: none; color: inherit;">
+                <div style="font-size: 0.72rem; font-weight: 800; color: #db2777; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem;">${g.city} Solo Female Guide</div>
+                <div style="font-weight: 700; color: #0f172a; font-size: 0.94rem; line-height: 1.4;">${g.hero?.h1 || g.slug} <i class="fa-solid fa-arrow-right" style="font-size: 0.75rem; color: #0284c7;"></i></div>
+            </a>`).join('');
+
+        const relatedNavigationHtml = `
+            <section id="guide-cross-links" style="padding: 0 0 4rem;">
+                <div class="container" style="max-width: 1100px; padding: 0 15px;">
+                    <div class="glass-container" style="padding: 1.75rem; text-align: left;">
+                        ${citySlugLower ? `
+                        <div style="margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid rgba(148, 163, 184, 0.25);">
+                            <h2 style="font-size: 1.2rem; font-weight: 800; color: #0f172a; margin: 0 0 0.5rem;">Explore All ${guide.city} Hotels &amp; Area Guide</h2>
+                            <p style="font-size: 0.92rem; color: #475569; margin: 0 0 0.9rem;">Compare more ${guide.city} neighborhoods, airport transit tips, and curated tours on our main ${guide.city} city page.</p>
+                            <a href="/en/${citySlugLower}/" style="display: inline-flex; align-items: center; gap: 0.5rem; background: #0284c7; color: #ffffff; padding: 0.65rem 1.25rem; border-radius: 8px; font-weight: 700; font-size: 0.9rem; text-decoration: none;">
+                                <span>Explore ${guide.city} City Guide</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>` : ''}
+                        ${soloGuideCardsHtml ? `
+                        <div>
+                            <h3 style="font-size: 1.1rem; font-weight: 800; color: #0f172a; margin: 0 0 0.45rem;">${slug !== 'fukuoka-solo-female-travel-hotels' ? 'Also Planning a Trip to Fukuoka or Other Cities?' : 'Explore Female Solo Traveler Guides in Other Cities'}</h3>
+                            <p style="font-size: 0.9rem; color: #475569; margin: 0 0 1rem;">Browse our safety-first hotel guides for solo female travelers across Japan.</p>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.9rem;">
+                                ${soloGuideCardsHtml}
+                            </div>
+                        </div>` : ''}
+                    </div>
+                </div>
+            </section>`;
+
         const mainContentHtml = `
             <section class="niche-hero" style="padding: 7rem 5% 2.5rem; text-align: center;">
                 <div class="container">
                     <div class="breadcrumbs" style="max-width: 1000px; margin: 0 auto 1.5rem; text-align: left; font-size: 0.85rem;">
                         <a href="/en/">Home</a> <i class="fa-solid fa-chevron-right" style="font-size: 0.6rem; margin: 0 0.5rem;"></i>
+                        <a href="/en/guides/">Guides</a> <i class="fa-solid fa-chevron-right" style="font-size: 0.6rem; margin: 0 0.5rem;"></i>
                         <span>${guide.hero?.h1 || slug}</span>
                     </div>
                     <h1 class="niche-title" style="margin-bottom: 0.75rem;">${guide.hero?.h1 || slug}</h1>
@@ -953,7 +1021,7 @@ function buildEnGuidePages() {
 
             ${guideColumnWrapper}
 
-            <section id="hotels" class="hotels-section" style="padding: 2rem 0 4rem;">
+            <section id="hotels" class="hotels-section" style="padding: 2rem 0 2.5rem;">
                 <div class="container" style="max-width: 1100px; padding: 0 15px;">
                     <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
                         <h2 class="section-title" style="margin-bottom: 0; text-align: left;">Recommended Hotels</h2>
@@ -963,7 +1031,9 @@ function buildEnGuidePages() {
                         ${hotelsGridHtml}
                     </div>
                 </div>
-            </section>`;
+            </section>
+
+            ${relatedNavigationHtml}`;
 
         const finalHtml = renderEnPage({
             enPath: enPagePath,

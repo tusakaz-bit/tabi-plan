@@ -73,5 +73,87 @@
       "kyoto-ab-hotel-shijo-horikawa"
     ],
     "updatedAt": "2026-11-23"
+  },
+  "kyoto-solo-female-travel-hotels": {
+    "slug": "kyoto-solo-female-travel-hotels",
+    "city": "Kyoto",
+    "jaEquivalentPath": "/kyoto/",
+    "seo": {
+      "title": "Best Safe & Affordable Hotels in Kyoto for Female Solo Travelers | Tabi Plan",
+      "metaDescription": "Curated by a Fukuoka-based Japanese travel planner: discover safe, clean, and well-located hotels in Kyoto with ladies-only floors, keycard security, and public baths.",
+      "ogImage": "https://tabi-plan.org/bg_kyoto_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels for Female Solo Travelers in Kyoto",
+      "subtitle": "Safe, clean, and walkable stays near Kawaramachi, Sanjo & Shijo—curated for peace of mind",
+      "bgImage": "/bg_kyoto_new.jpg"
+    },
+    "guideSections": [
+      {
+        "heading": "3 Local Tips for Choosing a Safe Solo Female Hotel in Kyoto",
+        "bodyHtml": "<p>As a Japanese travel planner based in Fukuoka, I frequently advise solo female travelers on navigating Kyoto smoothly without heavy-luggage stress or late-night worries:</p><ul><li><strong>Choose Bright, Covered Arcades &amp; Subway Exits:</strong> Many side alleys in historic Kyoto become very quiet after 8:00 PM. Staying inside covered shopping streets (like Teramachi) or within 5 minutes of Karasuma/Keihan stations ensures well-lit walks and elevator access for suitcases.</li><li><strong>Prioritize Keycard Security &amp; Ladies-Only Floors:</strong> Look for hotels where guest room floors require an elevator keycard tap and offer dedicated women-only floors or separate bath and toilet layouts.</li><li><strong>Public Bath (Onsen) Etiquette Tip:</strong> Several top-value Kyoto hotels feature relaxing communal baths (<em>daiyokujo</em>). Women's baths use a dedicated daily PIN code or keycard entry, and you should bathe completely nude after tying up long hair and rinsing thoroughly before entering the soaking tub.</li></ul>"
+      }
+    ],
+    "hotelIds": [
+      "kyoto-hotel-gracery-kyoto-sanjo",
+      "kyoto-cross-hotel-kyoto",
+      "kyoto-ab-hotel-shijo-horikawa"
+    ],
+    "updatedAt": "2026-12-20"
+  },
+  "tokyo-solo-female-travel-hotels": {
+    "slug": "tokyo-solo-female-travel-hotels",
+    "city": "Tokyo",
+    "jaEquivalentPath": "/tokyo/",
+    "seo": {
+      "title": "Best Safe & Affordable Hotels in Tokyo for Female Solo Travelers | Tabi Plan",
+      "metaDescription": "Discover clean, high-security hotels in Tokyo (Ginza, Asakusa, Akihabara & Shinjuku) curated for female solo travelers—featuring PIN-code locks, ladies' amenities, and easy station exits.",
+      "ogImage": "https://tabi-plan.org/bg_tokyo_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels for Female Solo Travelers in Tokyo",
+      "subtitle": "High-security, spotless, and airport-friendly stays in safe Tokyo neighborhoods",
+      "bgImage": "/bg_tokyo_new.jpg"
+    },
+    "guideSections": [
+      {
+        "heading": "How to Stay Safe & Stress-Free as a Solo Female Traveler in Tokyo",
+        "bodyHtml": "<p>Tokyo is remarkably safe day and night, yet picking the right station exit and neighborhood makes a huge difference when traveling alone with luggage:</p><ul><li><strong>Pick Calm, Well-Lit Hubs Over Party Alleys:</strong> Ginza, Asakusa, and the Showa-dori side of Akihabara offer peaceful evenings and clean convenience stores. If you stay in lively Shinjuku, choose a high-security hotel with keycard-locked elevators and 24-hour concierge staff.</li><li><strong>Check Station Exit Elevators:</strong> Mega-hubs like Shinjuku and Tokyo Station have dozens of exits. Our handpicked hotels sit 4–5 minutes from straightforward exits with escalators or elevators from airport trains.</li><li><strong>Keyless Locks &amp; Onsen Relaxation:</strong> Modern Japanese chains like Super Hotel and Onyado Nono provide keyless PIN-code room locks, dedicated women's bath entry codes, and complimentary skincare amenities—meaning zero worries about losing a room key.</li></ul>"
+      }
+    ],
+    "hotelIds": [
+      "tokyo-sotetsu-fresa-inn-ginza-nanachome",
+      "tokyo-super-hotel-premier-akihabara",
+      "tokyo-onyado-nono-asakusa",
+      "tokyo-hotel-gracery-shinjuku"
+    ],
+    "updatedAt": "2026-12-20"
+  },
+  "osaka-solo-female-travel-hotels": {
+    "slug": "osaka-solo-female-travel-hotels",
+    "city": "Osaka",
+    "jaEquivalentPath": "/osaka/",
+    "seo": {
+      "title": "Best Safe & Affordable Hotels in Osaka for Female Solo Travelers | Tabi Plan",
+      "metaDescription": "Handpicked safe, clean, and transit-connected hotels in Osaka near Shinsaibashi, JR Namba, and Tennoji—ideal for female solo travelers arriving from Kansai Airport.",
+      "ogImage": "https://tabi-plan.org/bg_osaka_new.jpg"
+    },
+    "hero": {
+      "h1": "Best Hotels for Female Solo Travelers in Osaka",
+      "subtitle": "Calm, high-security stays near Shinsaibashi, Namba & Tennoji with easy airport links",
+      "bgImage": "/bg_osaka_new.jpg"
+    },
+    "guideSections": [
+      {
+        "heading": "3 Practical Tips for Solo Female Travelers Choosing a Hotel in Osaka",
+        "bodyHtml": "<p>Osaka's street food and nightlife are unforgettable, but choosing the right side of town ensures restful, worry-free nights:</p><ul><li><strong>Stay Just Outside the Loudest Dotonbori Alleys:</strong> Shinsaibashi, JR Namba (OCAT), and Tennoji put you 5–10 minutes from Osaka's top food spots while offering cleaner, calmer streets and direct underground access.</li><li><strong>Use Direct Airport Links &amp; Underground Passages:</strong> Arriving solo at night from Kansai Airport (KIX) is effortless when your hotel connects directly to Tennoji Station or JR Namba's OCAT terminal—no navigating street crossings with heavy bags.</li><li><strong>Look for Elevator Keycards &amp; High-Floor Security:</strong> Our selected Osaka stays feature strict elevator card access, 24-hour front desks, and bright nearby supermarkets or convenience stores.</li></ul>"
+      }
+    ],
+    "hotelIds": [
+      "osaka-vessel-inn-shinsaibashi",
+      "osaka-hotel-monterey-grasmere-osaka",
+      "osaka-miyako-city-osaka-tennoji"
+    ],
+    "updatedAt": "2026-12-20"
   }
 }

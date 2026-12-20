@@ -889,5 +889,89 @@
     "agoda_url": "https://www.kqzyfj.com/click-101945599-17364407?url=https%3A%2F%2Fwww.agoda.com%2Fen-gb%2Fhotel-karae-h9521859%2Fhotel%2Fkaratsu-jp.html",
     "tripcom_url": "https://www.trip.com/t/K7jpSDsDYX2",
     "rakuten_en_url": ""
+  },
+  "kyoto-hotel-gracery-kyoto-sanjo": {
+    "id": "kyoto-hotel-gracery-kyoto-sanjo",
+    "city": "kyoto",
+    "guide_only": true,
+    "name_en": "Hotel Gracery Kyoto Sanjo",
+    "area": "Teramachi Kyogoku Arcade / Downtown Kyoto",
+    "station": "Kyoto Shiyakusho-mae & Kawaramachi Station",
+    "walk_minutes": 5,
+    "targets": [
+      "Solo Female",
+      "First-Time Visitors",
+      "Safety"
+    ],
+    "highlights": [
+      "Located inside covered, well-lit Teramachi Shopping Arcade",
+      "Dedicated Ladies-Only Floor with keycard elevator security",
+      "Separate Japanese soaking tub & washing area in all rooms",
+      "5 min walk to Nishiki Market, Pontocho & direct airport bus stop"
+    ],
+    "description_en": "Tucked directly inside Kyoto's bright, covered Teramachi Kyogoku shopping arcade, Hotel Gracery Kyoto Sanjo lets solo female travelers walk safely from the station even on rainy evenings. Guests love the dedicated ladies-only floor, keycard-restricted elevators, and spacious separate Japanese bathrooms.",
+    "price_from_jpy": 15000,
+    "price_from_usd": 100,
+    "rating": 4.6,
+    "review_count": 2890,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "tokyo-sotetsu-fresa-inn-ginza-nanachome": {
+    "id": "tokyo-sotetsu-fresa-inn-ginza-nanachome",
+    "city": "tokyo",
+    "guide_only": true,
+    "name_en": "Sotetsu Fresa Inn Ginza-Nanachome",
+    "area": "Ginza / Quiet & Safe Central Tokyo",
+    "station": "Ginza & Higashi-Ginza Subway Station",
+    "walk_minutes": 5,
+    "targets": [
+      "Solo Female",
+      "Smart Value",
+      "Safety"
+    ],
+    "highlights": [
+      "Located in upscale, calm Ginza—one of Tokyo's safest night areas",
+      "Keycard-locked hotel entrance & elevator floor security",
+      "Generous complimentary skincare & bath-salt amenity bar",
+      "Direct subway access from Haneda & Narita Airports via Higashi-Ginza"
+    ],
+    "description_en": "Situated in Ginza's clean, upscale, and notably quiet 7-chome neighborhood, Sotetsu Fresa Inn Ginza-Nanachome offers solo female visitors exceptional peace of mind. With keycard-gated elevators, 24-hour staff, a rich skincare amenity bar, and direct airport train links nearby, it balances security and value effortlessly.",
+    "price_from_jpy": 14500,
+    "price_from_usd": 97,
+    "rating": 4.5,
+    "review_count": 2340,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
+  },
+  "osaka-hotel-monterey-grasmere-osaka": {
+    "id": "osaka-hotel-monterey-grasmere-osaka",
+    "city": "osaka",
+    "guide_only": true,
+    "name_en": "Hotel Monterey Grasmere Osaka",
+    "area": "JR Namba Station / OCAT Direct Link",
+    "station": "JR Namba Station & Namba Subway",
+    "walk_minutes": 1,
+    "targets": [
+      "Solo Female",
+      "Transit",
+      "Safety"
+    ],
+    "highlights": [
+      "Directly connected underground to JR Namba Station & OCAT airport bus hub",
+      "High-floor guest rooms (24F–31F) with strict keycard elevator security",
+      "24-hour supermarket & Daiso directly inside the connected building",
+      "Short, well-lit walk to Dotonbori while staying above the crowds"
+    ],
+    "description_en": "Occupying floors 24 to 31 above JR Namba Station and the OCAT airport limousine terminal, Hotel Monterey Grasmere Osaka gives solo female travelers safe underground access from Kansai Airport and Namba subways. Strict keycard elevator security and quiet high-floor skyline views make it a stress-free Osaka base.",
+    "price_from_jpy": 16500,
+    "price_from_usd": 110,
+    "rating": 4.6,
+    "review_count": 3120,
+    "agoda_url": "https://www.agoda.com/",
+    "tripcom_url": "https://www.trip.com/",
+    "rakuten_en_url": ""
   }
 }
