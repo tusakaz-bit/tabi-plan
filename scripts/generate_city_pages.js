@@ -364,6 +364,19 @@ async function run() {
         console.log('Generating AI Guide Content from Gemini...');
         const aiContent = await generateCityAIContent(city);
 
+        // SEOタイトルとメタディスクリプションの決定 (オーバーライド優先)
+        const pageKey = `/${city.en}/`;
+        let pageTitle = `${city.name}の宿泊・観光ガイド：おすすめホテル & 0円スポット | ${city.name} Premium Stays`;
+        let metaDescription = aiContent?.metaDescription || `${city.name}の格安プラン・おすすめホテルと観光地情報を毎日自動更新！`;
+
+        if (seoOverrides[pageKey]) {
+            console.log(`🎯 [SEO適用] 都市 ${city.name} に対してお宝SEOメタデータを適用します:`);
+            console.log(`   - タイトル: ${seoOverrides[pageKey].title}`);
+            console.log(`   - 説明: ${seoOverrides[pageKey].metaDescription}`);
+            pageTitle = seoOverrides[pageKey].title;
+            metaDescription = seoOverrides[pageKey].metaDescription;
+        }
+
         // 4. JSON-LD（観光地＆ホテルリスト構造化データ）の構築
         const allFeaturedHotels = [...hotelsDealsFiltered.slice(0, 5), ...hotelsLuxuryFiltered.slice(0, 5)];
         const itemListElement = allFeaturedHotels.map((h, index) => {
@@ -393,7 +406,7 @@ async function run() {
                 {
                     "@type": "TouristDestination",
                     "name": `${city.name} / ${city.en.toUpperCase()}`,
-                    "description": aiContent?.metaDescription || "",
+                    "description": metaDescription,
                     "touristType": ["Sightseeing", "Gourmet", "Hotels"],
                     "url": `https://tabi-plan.org/${city.en}/`
                 },
@@ -417,24 +430,22 @@ async function run() {
 
         let finalHtml = templateHtml;
 
-        // SEOタイトルとメタディスクリプションの決定 (オーバーライド優先)
-        const pageKey = `/${city.en}/`;
-        let pageTitle = `${city.name}の宿泊・観光ガイド：おすすめホテル & 0円スポット | ${city.name} Premium Stays`;
-        let metaDescription = aiContent?.metaDescription || `${city.name}の格安プラン・おすすめホテルと観光地情報を毎日自動更新！`;
-
-        if (seoOverrides[pageKey]) {
-            console.log(`🎯 [SEO適用] 都市 ${city.name} に対してお宝SEOメタデータを適用します:`);
-            console.log(`   - タイトル: ${seoOverrides[pageKey].title}`);
-            console.log(`   - 説明: ${seoOverrides[pageKey].metaDescription}`);
-            pageTitle = seoOverrides[pageKey].title;
-            metaDescription = seoOverrides[pageKey].metaDescription;
+        // 英語版都市ページが存在する場合は相互 hreflang と専用言語切替リンクを出力
+        const citiesEnPath = path.join(__dirname, '../data/cities_en.json');
+        let citiesEn = {};
+        if (fs.existsSync(citiesEnPath)) {
+            try { citiesEn = JSON.parse(fs.readFileSync(citiesEnPath, 'utf8')); } catch (e) {}
         }
+        const hasEnCity = Boolean(citiesEn[city.en]);
 
-        // ニッチページへのリンク生成
+        // ニッチページへのリンク生成（英語版ガイドとの相互導線も併設）
         let nicheLinksHtml = '';
         const cityNiches = Object.values(nicheConfig).filter(n => n.city === city.en);
-        if (cityNiches.length > 0) {
+        if (cityNiches.length > 0 || hasEnCity) {
             const links = cityNiches.map(n => `<a href="${n.slug}/" class="booking-button" style="display:inline-block; margin: 0.5rem; background: #FFFFFF; color: #555577; border: 1px solid rgba(144, 180, 206, 0.4); box-shadow: 0 4px 15px rgba(144, 180, 206, 0.1);">${n.keyword} <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i></a>`).join('');
+            const enGuideBtn = hasEnCity
+                ? `<a href="../en/${city.en}/" hreflang="en" class="booking-button" style="display:inline-block; margin: 0.5rem; background: #eff6ff; color: #1d4ed8; border: 1px solid #93c5fd; box-shadow: 0 4px 15px rgba(37, 99, 235, 0.1);"><i class="fa-solid fa-globe"></i> English Guide for ${city.en.toUpperCase()} <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i></a>`
+                : '';
             nicheLinksHtml = `
         <section id="niche-links" class="hotels-section" style="background-color: var(--bg-color); border-top: 1px solid rgba(144, 180, 206, 0.2);">
             <div class="container">
@@ -443,19 +454,11 @@ async function run() {
                     <p class="section-subtitle">${city.name}の条件別おすすめホテル特集</p>
                 </div>
                 <div style="text-align: center;">
-                    ${links}
+                    ${links}${enGuideBtn}
                 </div>
             </div>
         </section>`;
         }
-
-        // 英語版都市ページが存在する場合は相互 hreflang と専用言語切替リンクを出力
-        const citiesEnPath = path.join(__dirname, '../data/cities_en.json');
-        let citiesEn = {};
-        if (fs.existsSync(citiesEnPath)) {
-            try { citiesEn = JSON.parse(fs.readFileSync(citiesEnPath, 'utf8')); } catch (e) {}
-        }
-        const hasEnCity = Boolean(citiesEn[city.en]);
         const hreflangTags = hasEnCity
             ? `<link rel="alternate" hreflang="ja" href="https://tabi-plan.org/${city.en}/">\n    <link rel="alternate" hreflang="en" href="https://tabi-plan.org/en/${city.en}/">\n    <link rel="alternate" hreflang="x-default" href="https://tabi-plan.org/en/${city.en}/">`
             : '';
@@ -507,6 +510,20 @@ async function run() {
         const outputPath = path.join(outputDir, 'index.html');
         fs.writeFileSync(outputPath, finalHtml);
         console.log(`SUCCESS: Generated city page for ${city.name} at: ${city.en}/index.html`);
+
+        // サイトマップの都市ページ lastmod を更新
+        const sitemapPath = path.join(__dirname, '../sitemap.xml');
+        if (fs.existsSync(sitemapPath)) {
+            let sitemapXml = fs.readFileSync(sitemapPath, 'utf8');
+            const todayStr = jstDate.split(' ')[0].replace(/\//g, '-');
+            const cityUrl = `https://tabi-plan.org/${city.en}/`;
+            const escapedUrl = cityUrl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const locRegex = new RegExp(`(<loc>${escapedUrl}<\\/loc>\\s*<lastmod>)[^<]+(<\\/lastmod>)`);
+            if (locRegex.test(sitemapXml)) {
+                sitemapXml = sitemapXml.replace(locRegex, `$1${todayStr}$2`);
+                fs.writeFileSync(sitemapPath, sitemapXml, 'utf8');
+            }
+        }
     }
 
     console.log('\n========================================\nALL CITY PAGES GENERATED SUCCESSFULLY!\n========================================');

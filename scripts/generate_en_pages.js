@@ -759,6 +759,59 @@ function buildEnCityPages() {
                </div>`
             : '';
 
+        // 福岡ページ専用の九州周遊＆女性一人旅ガイド回遊セクション
+        const fukuokaHubHtml = slug.toLowerCase() === 'fukuoka' ? `
+            <section id="fukuoka-hub-links" style="padding: 1rem 0 2.5rem;">
+                <div class="container" style="max-width: 1100px; padding: 0 15px;">
+                    <div class="glass-container" style="padding: 1.75rem; border-left: 5px solid #ec4899; background: linear-gradient(135deg, rgba(253, 242, 248, 0.92), rgba(255, 255, 255, 0.96)); margin-bottom: 2rem; text-align: left;">
+                        <span style="display: inline-block; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #db2777; background: #fce7f3; padding: 0.25rem 0.65rem; border-radius: 999px; margin-bottom: 0.65rem;">
+                            <i class="fa-solid fa-shield-heart"></i> Popular Curated Guide
+                        </span>
+                        <h2 style="font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 0.5rem;">Female Solo Travelers Guide: Safe &amp; Clean Hotels in Fukuoka</h2>
+                        <p style="font-size: 0.95rem; color: #334155; line-height: 1.65; margin: 0 0 1.15rem;">
+                            Looking for keycard elevator security, ladies-only floors, and stays within a 1-minute subway walk from Fukuoka Airport? Explore our dedicated solo female traveler guide.
+                        </p>
+                        <a href="/en/guides/fukuoka-solo-female-travel-hotels/" style="display: inline-flex; align-items: center; gap: 0.5rem; background: #db2777; color: #ffffff; padding: 0.72rem 1.35rem; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; box-shadow: 0 4px 12px rgba(219, 39, 119, 0.25);">
+                            <span>Read Female Solo Travelers Guide</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="glass-container" style="padding: 1.75rem; text-align: left;">
+                        <h2 class="section-title" style="margin: 0 0 0.45rem; text-align: left; font-size: 1.35rem;">Explore More of Kyushu from Fukuoka</h2>
+                        <p style="font-size: 0.94rem; color: #475569; margin: 0 0 1.25rem; line-height: 1.6;">
+                            Use Fukuoka as your gateway to all 7 prefectures of Kyushu—easily accessible via Shinkansen, JR limited express trains, or direct airport highway buses without renting a car.
+                        </p>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem;">
+                            <a href="/en/kumamoto/" style="display: block; padding: 1.1rem; border-radius: 10px; background: #f8fafc; border: 1px solid rgba(148, 163, 184, 0.3); text-decoration: none; color: inherit;">
+                                <div style="font-weight: 800; color: #0f172a; margin-bottom: 0.25rem;">Kumamoto <i class="fa-solid fa-arrow-right" style="font-size: 0.78rem; color: #0284c7;"></i></div>
+                                <div style="font-size: 0.84rem; color: #475569;">35 min via Kyushu Shinkansen</div>
+                            </a>
+                            <a href="/en/oita/" style="display: block; padding: 1.1rem; border-radius: 10px; background: #f8fafc; border: 1px solid rgba(148, 163, 184, 0.3); text-decoration: none; color: inherit;">
+                                <div style="font-weight: 800; color: #0f172a; margin-bottom: 0.25rem;">Oita (Beppu &amp; Yufuin) <i class="fa-solid fa-arrow-right" style="font-size: 0.78rem; color: #0284c7;"></i></div>
+                                <div style="font-size: 0.84rem; color: #475569;">~2 hrs via JR Sonic / Yufuin-go Bus</div>
+                            </a>
+                            <a href="/en/nagasaki/" style="display: block; padding: 1.1rem; border-radius: 10px; background: #f8fafc; border: 1px solid rgba(148, 163, 184, 0.3); text-decoration: none; color: inherit;">
+                                <div style="font-weight: 800; color: #0f172a; margin-bottom: 0.25rem;">Nagasaki <i class="fa-solid fa-arrow-right" style="font-size: 0.78rem; color: #0284c7;"></i></div>
+                                <div style="font-size: 0.84rem; color: #475569;">1.5 hrs via Shinkansen / Express Bus</div>
+                            </a>
+                            <a href="/en/kagoshima/" style="display: block; padding: 1.1rem; border-radius: 10px; background: #f8fafc; border: 1px solid rgba(148, 163, 184, 0.3); text-decoration: none; color: inherit;">
+                                <div style="font-weight: 800; color: #0f172a; margin-bottom: 0.25rem;">Kagoshima <i class="fa-solid fa-arrow-right" style="font-size: 0.78rem; color: #0284c7;"></i></div>
+                                <div style="font-size: 0.84rem; color: #475569;">~80 min via Kyushu Shinkansen</div>
+                            </a>
+                            <a href="/en/miyazaki/" style="display: block; padding: 1.1rem; border-radius: 10px; background: #f8fafc; border: 1px solid rgba(148, 163, 184, 0.3); text-decoration: none; color: inherit;">
+                                <div style="font-weight: 800; color: #0f172a; margin-bottom: 0.25rem;">Miyazaki <i class="fa-solid fa-arrow-right" style="font-size: 0.78rem; color: #0284c7;"></i></div>
+                                <div style="font-size: 0.84rem; color: #475569;">45 min Flight / Direct Phoenix Bus</div>
+                            </a>
+                            <a href="/en/saga/" style="display: block; padding: 1.1rem; border-radius: 10px; background: #f8fafc; border: 1px solid rgba(148, 163, 184, 0.3); text-decoration: none; color: inherit;">
+                                <div style="font-weight: 800; color: #0f172a; margin-bottom: 0.25rem;">Saga (Ureshino &amp; Karatsu) <i class="fa-solid fa-arrow-right" style="font-size: 0.78rem; color: #0284c7;"></i></div>
+                                <div style="font-size: 0.84rem; color: #475569;">36 min via JR Express / Direct Subway</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>` : '';
+
         const mainContentHtml = `
             <section class="niche-hero" style="padding: 7rem 5% 2.5rem; text-align: center;">
                 <div class="container">
@@ -795,6 +848,8 @@ function buildEnCityPages() {
                     </div>
                 </div>
             </section>
+
+            ${fukuokaHubHtml}
 
             ${city.gyg_widget_html && city.gyg_widget_html.trim() !== '' ? `
             <section id="tours" style="padding: 1rem 0 4rem;">

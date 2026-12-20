@@ -8,13 +8,13 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/fukuoka/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/osaka/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -30,25 +30,25 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/tokyo/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/kyoto/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/sapporo/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/okinawa/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -325,7 +325,7 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/fukuoka/tenjin-sudomari/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -355,13 +355,13 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/kyoto/eki-daiyokujo/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/kyoto/kawaramachi-couple/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -379,13 +379,13 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/okinawa/naha-kokusaidori/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/okinawa/naha-airport-sogei/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -616,13 +616,13 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/kyoto/kawaramachi-cheap/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/kyoto/kawaramachi-stylish/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -640,7 +640,7 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/fukuoka/tenjin-cheap/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -799,13 +799,13 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/fukuoka/tenjin-business/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/kyoto/kawaramachi-business/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1073,7 +1073,7 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/kyoto/ev-charge/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1278,19 +1278,19 @@
   </url>
   <url>
     <loc>https://tabi-plan.org/en/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/en/about/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://tabi-plan.org/en/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
