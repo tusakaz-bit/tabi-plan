@@ -1,5 +1,293 @@
 [
   {
+    "hotelNo": 178286,
+    "hotelName": "ＢｎＡ　Ａｌｔｅｒ　Ｍｕｓｅｕｍ",
+    "postedAt": "2026-12-20T00:19:05.786Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182145,
+    "hotelName": "Ｗａｎｄｅｒ　Ｋｙｏｔｏ　Ｎａｎａｊｏ",
+    "postedAt": "2026-12-20T00:19:05.786Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 151262,
+    "hotelName": "アーバイン京都　清水五条",
+    "postedAt": "2026-12-20T00:19:05.785Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 181392,
+    "hotelName": "クインテッサホテル福岡天神　Ｃｏｍｉｃ＆Ｂｏｏｋｓ",
+    "postedAt": "2026-12-20T00:19:00.712Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 108259,
+    "hotelName": "ホテルアクティブ！博多",
+    "postedAt": "2026-12-20T00:18:43.573Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 43849,
+    "hotelName": "亀の井ホテル　富田林　オールインクルーシブホテル",
+    "postedAt": "2026-12-20T00:18:26.267Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 38928,
+    "hotelName": "家族混浴できる大露天風呂の宿　層雲峡観光ホテル",
+    "postedAt": "2026-12-20T00:18:08.872Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 183275,
+    "hotelName": "アパホテル〈博多祇園駅前〉",
+    "postedAt": "2026-12-20T00:14:22.917Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 181137,
+    "hotelName": "ｈｏｔｅｌ　ＧＯＣＯ　ｓｔａｙ　京都四条河原町",
+    "postedAt": "2026-12-19T01:03:50.892Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 75325,
+    "hotelName": "天然温泉　御所の湯　スーパーホテル京都・四条河原町",
+    "postedAt": "2026-12-19T01:03:50.891Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182790,
+    "hotelName": "Ｃｏｎｎｅｃｔ　ｉｎｎ　七条河原町",
+    "postedAt": "2026-12-19T01:03:50.890Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 184400,
+    "hotelName": "民宿さかや＜千葉県＞",
+    "postedAt": "2026-12-19T01:03:46.050Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 2770,
+    "hotelName": "アートホテル石垣島＜石垣島＞",
+    "postedAt": "2026-12-19T01:03:29.077Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 11054,
+    "hotelName": "ホテル　はちまん",
+    "postedAt": "2026-12-19T01:03:11.902Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 16720,
+    "hotelName": "平戸海上ホテル",
+    "postedAt": "2026-12-19T01:02:54.914Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 142640,
+    "hotelName": "天然温泉リラックスパーク　テルメ金沢",
+    "postedAt": "2026-12-19T00:59:09.356Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 41401,
+    "hotelName": "ＧＲＧホテル那覇東町",
+    "postedAt": "2026-12-18T01:17:09.411Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 147905,
+    "hotelName": "海人の宿（うみんちゅのやど）",
+    "postedAt": "2026-12-18T01:17:09.411Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 179591,
+    "hotelName": "かりゆしコンドミニアムリゾート那覇　グランステイ旭橋駅前",
+    "postedAt": "2026-12-18T01:17:09.410Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 67904,
+    "hotelName": "あわら温泉　みのや泰平閣",
+    "postedAt": "2026-12-18T01:17:03.745Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 177736,
+    "hotelName": "ＭＩＭＡＲＵ京都河原町五条",
+    "postedAt": "2026-12-18T01:16:46.626Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 160839,
+    "hotelName": "Ｔｈｅ　ＢＲＥＡＫＦＡＳＴ　ＨＯＴＥＬ福岡天神",
+    "postedAt": "2026-12-18T01:16:29.621Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 180588,
+    "hotelName": "天然温泉　鼓門の湯　スーパーホテルＰｒｅｍｉｅｒ金沢駅東口",
+    "postedAt": "2026-12-18T01:14:38.181Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 849,
+    "hotelName": "グランドメルキュール札幌大通公園",
+    "postedAt": "2026-12-18T01:07:46.924Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 183302,
+    "hotelName": "レンブラントスタイル那覇",
+    "postedAt": "2026-12-17T02:01:03.925Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182582,
+    "hotelName": "アルファベッドイン那覇国際通りＷＥＳＴ",
+    "postedAt": "2026-12-17T02:01:03.925Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 78126,
+    "hotelName": "ホテル　オーシャン（那覇国際通り）",
+    "postedAt": "2026-12-17T02:01:03.924Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 162955,
+    "hotelName": "Ｋａｎａｍｅ　Ｉｎｎ　Ｔａｔｅｍａｃｈｉ",
+    "postedAt": "2026-12-17T02:00:56.783Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 20218,
+    "hotelName": "ホテル　ひので屋",
+    "postedAt": "2026-12-17T02:00:38.678Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182181,
+    "hotelName": "ホテルオリエンタルエクスプレス福岡中洲川端",
+    "postedAt": "2026-12-17T02:00:21.458Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 172876,
+    "hotelName": "ＴＨＥ　ＢＬＯＳＳＯＭ　ＨＡＫＡＴＡ　Ｐｒｅｍｉｅｒ（ザ　ブラッサム博多プレミア）",
+    "postedAt": "2026-12-17T02:00:02.589Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 172146,
+    "hotelName": "静鉄ホテルプレジオ京都烏丸御池",
+    "postedAt": "2026-12-17T01:56:14.864Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 172505,
+    "hotelName": "レンブラントスタイル札幌",
+    "postedAt": "2026-12-16T09:42:48.329Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 160742,
+    "hotelName": "ホテルアクシアイン札幌すすきの",
+    "postedAt": "2026-12-16T09:42:48.328Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 202128,
+    "hotelName": "ＫＯＫＯ　ＨＯＴＥＬ　札幌すすきの　２ｎｄ",
+    "postedAt": "2026-12-16T09:42:48.327Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182567,
+    "hotelName": "ＦＯＲＺＡ　ホテルフォルツァ京都四条河原町",
+    "postedAt": "2026-12-16T09:42:35.662Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 177528,
+    "hotelName": "ホテルアマネク京都河原町五条",
+    "postedAt": "2026-12-16T09:42:18.145Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 172986,
+    "hotelName": "ホテルコレクティブ",
+    "postedAt": "2026-12-16T09:42:01.106Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 158644,
+    "hotelName": "ＨＯＴＥＬ　ＴＨＥ　ＣＵＢＥ　那覇国際通り",
+    "postedAt": "2026-12-16T09:41:39.459Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 1290,
+    "hotelName": "京都ガーデンパレス",
+    "postedAt": "2026-12-16T09:37:51.118Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 1432,
+    "hotelName": "プレミアホテル－ＴＳＵＢＡＫＩ－札幌",
+    "postedAt": "2026-12-15T13:28:48.335Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 160923,
+    "hotelName": "ホテルネッツ札幌",
+    "postedAt": "2026-12-15T13:28:48.335Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 901,
+    "hotelName": "ホテルエミシア札幌",
+    "postedAt": "2026-12-15T13:28:48.334Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 188716,
+    "hotelName": "ｔｈｅ　ｂ　札幌（ザビー　さっぽろ）",
+    "postedAt": "2026-12-15T13:28:42.144Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182561,
+    "hotelName": "京急ＥＸホテル札幌",
+    "postedAt": "2026-12-15T13:28:13.579Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 183584,
+    "hotelName": "四条河原町温泉　空庭テラス京都",
+    "postedAt": "2026-12-15T13:27:56.476Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 138005,
+    "hotelName": "アルモントホテル京都",
+    "postedAt": "2026-12-15T13:27:36.895Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 140720,
+    "hotelName": "チェックイン四条烏丸",
+    "postedAt": "2026-12-15T13:23:52.159Z",
+    "category": "pickup"
+  },
+  {
     "hotelNo": 183388,
     "hotelName": "タッセルイン京都　河原町二条",
     "postedAt": "2026-12-14T10:05:27.590Z",
