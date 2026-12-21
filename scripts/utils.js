@@ -64,10 +64,10 @@ async function fetchRakutenApi(url, params, minReviewScore = 3.5, sortType = 'ch
             filteredHotels = filteredHotels.filter(h => (h.address1 || '').trim() === expectedPrefecture);
         }
 
-        // 民泊・ホステル等の除外
+        // 民泊・ホステル・民宿等の除外
         filteredHotels = filteredHotels.filter(h => {
             const name = (h.hotelName || '').toLowerCase();
-            return !name.includes('民泊') && !name.includes('ホステル') && !name.includes('ゲストハウス') && !name.includes('キャビン') && !name.includes('bnb');
+            return !name.includes('民泊') && !name.includes('民宿') && !name.includes('ホステル') && !name.includes('ゲストハウス') && !name.includes('キャビン') && !name.includes('bnb');
         });
 
         // レビュー点数と件数での足切り
