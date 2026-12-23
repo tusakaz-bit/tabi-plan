@@ -209,6 +209,11 @@ async function run() {
     console.log('Starting Niche Pages generation...');
     const templateHtml = fs.readFileSync(TEMPLATE_PATH, 'utf8');
     const configData = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf8'));
+    const citiesEnPath = path.join(__dirname, '../data/cities_en.json');
+    let citiesEn = {};
+    if (fs.existsSync(citiesEnPath)) {
+        try { citiesEn = JSON.parse(fs.readFileSync(citiesEnPath, 'utf8')); } catch (e) {}
+    }
     let configUpdated = false;
 
     const targetFilter = process.argv[2];
@@ -368,6 +373,12 @@ async function run() {
             </div>
         </section>` : '';
 
+        const hasEnCity = Boolean(citiesEn[niche.city]);
+        const enSwitchHref = hasEnCity ? `../../en/${niche.city}/` : '../../en/';
+        const enSwitchMobile = `<a href="${enSwitchHref}" hreflang="en" class="lang-switch-btn lang-switch-mobile" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>`;
+        const enSwitchDrawer = `<a href="${enSwitchHref}" hreflang="en" class="lang-switch-drawer" title="English Guide"><i class="fa-solid fa-globe"></i> English Site (EN)</a>`;
+        const enSwitchLink = `<a href="${enSwitchHref}" hreflang="en" class="lang-switch-btn lang-switch-pc" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>`;
+
         let finalHtml = templateHtml;
         const replacements = {
             '{{PAGE_TITLE}}': pageTitle,
@@ -376,6 +387,9 @@ async function run() {
             '{{OG_IMAGE}}': `https://tabi-plan.org/${CITY_BG_FILENAME[niche.city]}`,
             '{{BREADCRUMB_CITY_NAME}}': breadcrumbCity,
             '{{BREADCRUMB_NICHE_NAME}}': breadcrumbNiche,
+            '{{EN_SWITCH_MOBILE}}': enSwitchMobile,
+            '{{EN_SWITCH_DRAWER}}': enSwitchDrawer,
+            '{{EN_SWITCH_LINK}}': enSwitchLink,
             '{{HERO_TITLE}}': niche.title,
             '{{NICHE_GUIDE_HTML}}': guideHtmlWrapper,
             '{{FALLBACK_MESSAGE}}': fallbackMessage,

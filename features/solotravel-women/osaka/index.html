@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../../style.css?v=20260915-2">
+    <link rel="stylesheet" href="../../../style.css?v=20261223-lang">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         .feature-hero {
@@ -134,9 +134,17 @@
     <header class="header">
         <div class="container">
             <h1 class="logo" style="cursor: pointer;" onclick="window.location.href='/'">TABI <span>PLAN</span></h1>
+            <div class="header-actions">
+                <a href="../../../en/osaka/" hreflang="en" class="lang-switch-btn lang-switch-mobile" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
             <nav class="nav">
+                <a href="../../../en/osaka/" hreflang="en" class="lang-switch-drawer" title="English Guide"><i class="fa-solid fa-globe"></i> English Site (EN)</a>
                 <a href="../../../">Home</a>
                 <a href="../../">女子一人旅 - セキュリティと癒やしを両立する宿</a>
+                <a href="../../../en/osaka/" hreflang="en" class="lang-switch-btn lang-switch-pc" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
             </nav>
         </div>
     </header>
@@ -169,30 +177,6 @@
             <div class="container">
                 
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/181403/181403.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ホテルインターゲート大阪　梅田</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.5
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">JR大阪駅より徒歩5分！手足伸ばせる大浴場・フィットネスジム完備・充実の無料ラウンジサービスをご用意</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市北区梅田2丁目5番2号</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">9,064円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F181403%2F181403.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
         <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/108722/108722.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
@@ -200,14 +184,14 @@
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
                 <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">アルモニーアンブラッセ大阪</h3>
                 <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.5
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.6
                 </span>
             </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">安藤忠雄設計　スモールラグジュアリーホテル</p>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">安藤忠雄建築研究所設計　スモールラグジュアリーホテル</p>
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
                 <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市北区茶屋町7-20</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">10,385円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">8,740円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
@@ -217,193 +201,217 @@
         </div>
     </div>
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/166085/166085.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/151530/151530.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
         <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">バンデホテル大阪</h3>
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ホステルみつわ屋大阪（Ｈｏｓｔｅｌ　Ｍｉｔｓｕｗａｙａ　Ｏｓａｋａ）</h3>
                 <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
                     <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.5
                 </span>
             </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">最寄駅徒歩1分! レトロな雰囲気の商店街の中にありナニワ文化が身近に楽しめるホテル。</p>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">道頓堀まで徒歩圏内、のんびりした街で気ままな旅。</p>
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市西成区玉出中2-1-24</span>
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市中央区瓦屋町2-5-15</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">3,600円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">3,800円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F166085%2F166085.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F151530%2F151530.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
                 空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
         </div>
     </div>
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/164935/164935.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/179579/179579.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
         <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">アートホテル大阪ベイタワー</h3>
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">日和ホテル大阪新世界</h3>
                 <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
                     <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.5
                 </span>
             </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">全室地上100M以上！大阪の煌めく夜景が目の前に！ユニバーサル・スタジオ・ジャパンアソシエイトホテル</p>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">なんばから2駅4分！関空から一本！駅まで徒歩3分のディープな街新世界にある楽しいホテルです☆</p>
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市港区弁天1-2-1</span>
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市浪速区恵美須東2-10-9</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">4,662円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">4,840円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F164935%2F164935.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F179579%2F179579.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
                 空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
         </div>
     </div>
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/158823/158823.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/76887/76887.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
         <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">アスティルホテル新大阪　プレシャス</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.5
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">阪急三国駅から徒歩1分、新大阪・梅田・伊丹へアクセス◎露天風呂付大浴場完備　無料駐車場有</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市淀川区西三国3-3-7</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">4,000円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F158823%2F158823.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/151344/151344.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">天然温泉　四季彩の湯　スーパーホテルＰｒｅｍｉｅｒ大阪本町駅前</h3>
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ホテルモントレ　グラスミア大阪</h3>
                 <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
                     <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.4
                 </span>
             </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">四ツ橋鮮・御堂筋線本町駅24号出口すぐ★男女別天然温泉★レディースフロアに温泉あり♪</p>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">JR「難波」駅直結の高層ホテル。バスタオルは今治タオルを導入！</p>
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市西区西本町1-5-10　</span>
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市浪速区湊町1-2-3</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">4,600円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">9,720円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F151344%2F151344.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F76887%2F76887.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
                 空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
         </div>
     </div>
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/178973/178973.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/166424/166424.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
         <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ホテル　エルシエント大阪梅田</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.4
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">「ティータイム」から「バータイム」まで多彩な【無料ラウンジサービス】／サウナ付き大浴場完備</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市北区曽根崎1-2-7</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">5,865円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F178973%2F178973.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/144957/144957.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">三井ガーデンホテル大阪プレミア（２０２７年２月２６日より三井ガーデンホテル大阪中之島プレミア）</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.4
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">【大阪駅からシャトルバスあり】プレミアフロア専用ラウンジで生ビール等を無料でご提供（一部時間帯）</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市北区中之島3-4-15</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">9,664円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F144957%2F144957.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/108413/108413.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">東横ＩＮＮ大阪本町１（旧：東横ＩＮＮ大阪船場１）</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.4
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">地下鉄堺筋線　堺筋本町駅から徒歩4～5分で朝食・小学生以下添い寝無料のホテル！道頓堀まで車で5分</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市中央区北久宝寺町２－３－６</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">4,935円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108413%2F108413.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/188051/188051.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">新大阪ステーションホテル</h3>
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ホテルモントレ　ル・フレール大阪</h3>
                 <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
                     <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.3
                 </span>
             </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">新大阪駅東口徒歩4分 2023年OPEN。違ったコンセプトの3棟からなる緑豊かな隠れ家ホテル。</p>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">大浴場★JR大阪「中央南出口」徒歩約10分！梅田・北新地すぐ★朝食高評価★阪神梅田5分！野球観戦に！</p>
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市東淀川区東中島1-16-6</span>
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市北区曽根崎新地1丁目12番8号</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">7,500円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">7,225円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F188051%2F188051.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F166424%2F166424.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/166013/166013.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+            <div class="rakuten-credit">Rakuten Travel</div>
+        </div>
+        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ＤＥＬ　ｓｔｙｌｅ　大阪東天満　ｂｙ　Ｄａｉｗａ　Ｒｏｙｎｅｔ　Ｈｏｔｅｌ</h3>
+                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.3
+                </span>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">エアウィーブ完備！大浴場・女性専用EV＆フロア！ラウンジでドリンク無料＆アメニティバイキング設置！</p>
+            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市北区東天満2-6-3</span>
+                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">4,300円〜</span></span>
+                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
+                  </div>
+            </div>
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F166013%2F166013.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/182107/182107.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+            <div class="rakuten-credit">Rakuten Travel</div>
+        </div>
+        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ダイナスティホテル大阪</h3>
+                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.3
+                </span>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">大阪メトロ「谷町九丁目」駅徒歩1分、大阪を一望できる上町台地に「ダイナスティホテル大阪」がオープン！</p>
+            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市天王寺区生玉町2-2</span>
+                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">4,989円〜</span></span>
+                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
+                  </div>
+            </div>
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F182107%2F182107.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/137826/137826.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+            <div class="rakuten-credit">Rakuten Travel</div>
+        </div>
+        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">レム新大阪</h3>
+                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.2
+                </span>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">新幹線・JR・大阪メトロ「新大阪駅」直結の好立地！上質な眠りをサポートするアイテム多数★</p>
+            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市淀川区宮原1丁目1番1号</span>
+                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">5,115円〜</span></span>
+                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
+                  </div>
+            </div>
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F137826%2F137826.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/4906/4906.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+            <div class="rakuten-credit">Rakuten Travel</div>
+        </div>
+        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ホテルモントレ大阪</h3>
+                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.2
+                </span>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">◆全室禁煙ルーム◆加湿機能空気清浄機完備◆全館Wi-Fiフリー◆４ＫスマートＴＶ全室導入</p>
+            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市北区梅田3-3-45</span>
+                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">4,800円〜</span></span>
+                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
+                  </div>
+            </div>
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F4906%2F4906.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/164719/164719.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+            <div class="rakuten-credit">Rakuten Travel</div>
+        </div>
+        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ＫＯＫＯ　ＨＯＴＥＬ　大阪梅田</h3>
+                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.2
+                </span>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">大阪駅より徒歩約10分。女性でも安心して泊まれるセキュリティーやアイテムをご用意しております♪</p>
+            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 大阪府大阪市北区神山町8-4</span>
+                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">3,528円〜</span></span>
+                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
+                  </div>
+            </div>
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F164719%2F164719.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
                 空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
         </div>
@@ -428,5 +436,6 @@
             </div>
         </div>
     </footer>
+    <script src="../../../script.js"></script>
 </body>
 </html>

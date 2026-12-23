@@ -172,6 +172,7 @@ async function run() {
             .replace(/{{FEATURE_PATH}}/g, `features/${data.slug}`)
             .replace(/{{OG_IMAGE}}/g, `https://tabi-plan.org/hero-bg.jpg`)
             .replace(/{{ASSET_DEPTH}}/g, assetDepth)
+            .replace(/{{EN_SWITCH_HREF}}/g, (data.city && (() => { try { const ce = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/cities_en.json'), 'utf8')); return Boolean(ce[data.city]); } catch (e) { return false; } })()) ? `${assetDepth}en/${data.city}/` : `${assetDepth}en/`)
             .replace(/{{HERO_BG_IMAGE}}/g, bgImage)
             .replace(/{{NAV_LINKS}}/g, navLinks)
             .replace(/{{BREADCRUMBS_HTML}}/g, breadcrumbs)

@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../../style.css?v=20260915-2">
+    <link rel="stylesheet" href="../../../style.css?v=20261223-lang">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         .feature-hero {
@@ -134,9 +134,17 @@
     <header class="header">
         <div class="container">
             <h1 class="logo" style="cursor: pointer;" onclick="window.location.href='/'">TABI <span>PLAN</span></h1>
+            <div class="header-actions">
+                <a href="../../../en/kanazawa/" hreflang="en" class="lang-switch-btn lang-switch-mobile" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
             <nav class="nav">
+                <a href="../../../en/kanazawa/" hreflang="en" class="lang-switch-drawer" title="English Guide"><i class="fa-solid fa-globe"></i> English Site (EN)</a>
                 <a href="../../../">Home</a>
                 <a href="../../">記念日旅行 - コスパ重視で失敗しない宿</a>
+                <a href="../../../en/kanazawa/" hreflang="en" class="lang-switch-btn lang-switch-pc" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
             </nav>
         </div>
     </header>
@@ -169,30 +177,6 @@
             <div class="container">
                 
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/177005/177005.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">花明かり</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 5.0
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">ひがし茶屋街へと続く浅野川沿いに佇む、加賀五彩の伝統色を取り入れた和モダンなデザイナーズホテル</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市瓢箪町8-13</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">10,800円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F177005%2F177005.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
         <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/179435/179435.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
@@ -207,35 +191,11 @@
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
                 <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市安江町15-58</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">9,500円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">8,160円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
             <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F179435%2F179435.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/184275/184275.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ＴＨＥ　ＨＯＴＥＬ　ＳＡＮＲＡＫＵ　ＫＡＮＡＺＡＷＡ（ザ　ホテル山楽　金沢）</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.7
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">2022年12月21日開業！クラブラウンジや四季を彩る中庭を誇るラグジュアリーホテル</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市尾張町1丁目1番1号</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">15,700円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F184275%2F184275.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
                 空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
         </div>
@@ -255,7 +215,7 @@
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
                 <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市兼六元町1-1</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">9,400円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">7,725円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
@@ -265,25 +225,97 @@
         </div>
     </div>
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/68251/68251.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/147512/147512.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
         <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">山中温泉　かがり吉祥亭</h3>
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">金沢　彩の庭ホテル</h3>
                 <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.6
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.7
                 </span>
             </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">≪全室リバービュー・夕食時飲み放題≫渓流沿いの露天風呂と旬の加賀料理を堪能。こおろぎ橋・ゆげ街道すぐ</p>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">全室無料朝食付♪無料駐車場や金沢駅までの無料定時送迎が便利</p>
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県加賀市山中温泉こおろぎ町ニ1-1</span>
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市長田2-4-8</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">16,000円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">6,916円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F68251%2F68251.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F147512%2F147512.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/184275/184275.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+            <div class="rakuten-credit">Rakuten Travel</div>
+        </div>
+        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ＴＨＥ　ＨＯＴＥＬ　ＳＡＮＲＡＫＵ　ＫＡＮＡＺＡＷＡ（ザ　ホテル山楽　金沢）</h3>
+                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.7
+                </span>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">2022年12月21日開業！クラブラウンジや四季を彩る中庭を誇るラグジュアリーホテル</p>
+            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市尾張町1丁目1番1号</span>
+                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">6,900円〜</span></span>
+                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
+                  </div>
+            </div>
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F184275%2F184275.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/2050/2050.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+            <div class="rakuten-credit">Rakuten Travel</div>
+        </div>
+        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ホテル日航金沢</h3>
+                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.7
+                </span>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">ＪＲ金沢駅兼六園口（東口）より徒歩３分程の高層ホテル。客室は全て１７階以上／全室Wi-Fi接続無料</p>
+            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市本町2-15-1</span>
+                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">7,905円〜</span></span>
+                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
+                  </div>
+            </div>
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F2050%2F2050.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/179694/179694.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+            <div class="rakuten-credit">Rakuten Travel</div>
+        </div>
+        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ハイアット　セントリック　金沢</h3>
+                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.7
+                </span>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">金沢駅から徒歩2分＆全室32平米以上。伝統工芸とアートに包まれる、プレミアムステイを。</p>
+            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市広岡1-5-2</span>
+                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">10,458円〜</span></span>
+                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
+                  </div>
+            </div>
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F179694%2F179694.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
                 空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
         </div>
@@ -303,7 +335,7 @@
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
                 <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市丸の内6-3</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">13,500円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">5,250円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
@@ -313,97 +345,49 @@
         </div>
     </div>
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/40312/40312.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/30835/30835.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
         <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">山中温泉　白鷺湯たわらや</h3>
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">金沢湯涌温泉　湯の出旅館</h3>
                 <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
                     <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.5
                 </span>
             </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">【2023年4月・露天風呂付特別室OPEN】創業800年/老舗/渓流露天風呂/蟹/のどぐろ/能登牛</p>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">金沢市街から車で15分〜20分。金沢の奥座敷。温泉と料理と趣贅沢にお愉しみいただける宿。</p>
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県加賀市山中温泉東町２丁目ヘ-1</span>
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市湯涌荒屋町77-2</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">11,000円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">17,325円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F40312%2F40312.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F30835%2F30835.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
                 空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
         </div>
     </div>
     <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/11043/11043.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
+        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/1426/1426.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
             <div class="rakuten-credit">Rakuten Travel</div>
         </div>
         <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">山代温泉　吉田屋　山王閣</h3>
+                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">金沢東急ホテル</h3>
                 <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
                     <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.5
                 </span>
             </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">2021年・2022年、温泉露天風呂付客室13室オープン！かになどお料理プランや貸切風呂も人気です！</p>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">武家文化の風雅さと和モダンの上質な空間で金沢のおもてなしを。。ビジネス・観光にも最適な市内中心に立地</p>
             <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県加賀市山代温泉13-1</span>
+                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市香林坊2-1-1</span>
                 <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">9,900円〜</span></span>
+                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">5,300円〜</span></span>
                       <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
                   </div>
             </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F11043%2F11043.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/1371/1371.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ホテル金沢</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.5
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">朝食満足度90点以上、全客室改装でアクセス至便のシティホテル</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市堀川新町1-1</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">7,290円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1371%2F1371.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
-                空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-        </div>
-    </div>
-    <div class="hotel-card" style="margin-bottom: 2rem; background: #FFF; border-radius: 12px; overflow: hidden; display: flex; flex-direction: row; flex-wrap: wrap; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid rgba(144, 180, 206, 0.3); max-width: 100%; box-sizing: border-box;">
-        <div class="hotel-image" style="flex: 1 1 250px; min-width: 0; background-image: url('https://img.travel.rakuten.co.jp/share/HOTEL/164688/164688.jpg'); background-size: cover; background-position: center; min-height: 250px; position: relative;">
-            <div class="rakuten-credit">Rakuten Travel</div>
-        </div>
-        <div class="hotel-info" style="flex: 2 1 250px; min-width: 0; padding: 1.5rem; max-width: 100%; box-sizing: border-box;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
-                <h3 class="hotel-title" style="font-size: 1.5rem; color: #1a1a2e; margin: 0; max-width: 100%; word-break: break-word; overflow-wrap: anywhere;">ＫＵＭＵ　金沢　ｂｙ　ＴＨＥ　ＳＨＡＲＥ　ＨＯＴＥＬＳ</h3>
-                <span style="background: #eef2f5; color: #555577; padding: 0.3rem 0.8rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
-                    <i class="fa-solid fa-star" style="color: #fbbf24;"></i> 4.4
-                </span>
-            </div>
-            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">金沢の伝統を汲む場所｜金沢の街に色濃く残る禅や茶の湯などの伝統文化を未来につなぐライフスタイルホテル</p>
-            <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
-                <span style="font-size: 0.85rem; color: #555577;"><i class="fa-solid fa-map-location-dot"></i> 石川県金沢市上提町2-40</span>
-                <div style="display: flex; flex-direction: column; gap: 4px; white-space: nowrap;">
-                      <span style="font-size: 0.85rem; color: #e11d48; font-weight: bold;"><i class="fa-solid fa-yen-sign"></i> 参考価格: <span style="font-size: 1.05rem;">7,194円〜</span></span>
-                      <span style="font-size: 0.7rem; color: #888; font-weight: normal; white-space: normal; line-height: 1.2;">（※日程やプランにより変動します）</span>
-                  </div>
-            </div>
-            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F164688%2F164688.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
+            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1426%2F1426.html" target="_blank" rel="noopener noreferrer" class="booking-button" style="display: block; text-align: center; background: #90B4CE; color: #FFF; padding: 1rem; border-radius: 8px; text-decoration: none; font-weight: bold; transition: background 0.3s; max-width: 100%; box-sizing: border-box; white-space: normal; word-break: break-all;">
                 空室状況と最安値をチェック <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
         </div>
@@ -428,5 +412,6 @@
             </div>
         </div>
     </footer>
+    <script src="../../../script.js"></script>
 </body>
 </html>

@@ -247,16 +247,27 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 0.75rem;
 }
 
 .logo {
     font-weight: 800;
     font-size: 1.5rem;
     letter-spacing: 1px;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .logo span {
     color: var(--accent-color);
+}
+
+.header-actions {
+    display: none;
+    align-items: center;
+    gap: 0.6rem;
+    margin-left: auto;
+    flex-shrink: 0;
 }
 
 .mobile-menu-btn {
@@ -266,21 +277,57 @@ a {
     color: var(--text-primary);
     font-size: 1.5rem;
     cursor: pointer;
-    margin-left: auto;
+    padding: 0.25rem;
+    line-height: 1;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
 }
 
 .nav a {
-    margin-left: 2rem;
+    margin-left: 1.5rem;
     font-size: 0.9rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
     color: var(--text-secondary);
     transition: color 0.3s ease;
+    white-space: nowrap;
 }
 
 .nav a:hover {
     color: var(--text-primary);
+}
+
+/* 言語切替ボタン（PC・スマホ共通） */
+.lang-switch-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.3rem 0.65rem;
+    border: 1px solid rgba(144, 180, 206, 0.75);
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    white-space: nowrap;
+    line-height: 1.2;
+    transition: all 0.2s ease;
+}
+
+.lang-switch-btn:hover {
+    background: #eff6ff;
+    border-color: #6a99b8;
+    color: #1d4ed8;
+}
+
+.lang-switch-drawer {
+    display: none;
 }
 
 /* Hero Section */
@@ -977,11 +1024,82 @@ a {
     margin-top: 0.5rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
     .header {
-        padding: 1rem 0;
+        padding: 0.85rem 0;
     }
 
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    .header-actions {
+        display: flex;
+    }
+
+    .mobile-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 36px;
+        min-height: 36px;
+    }
+
+    .lang-switch-mobile {
+        min-height: 34px;
+        padding: 0.35rem 0.65rem;
+        font-size: 0.8rem;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.5rem 0 1rem;
+        border-bottom: 1px solid rgba(144, 180, 206, 0.3);
+        box-shadow: 0 10px 30px rgba(144, 180, 206, 0.2);
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .nav a {
+        margin: 0;
+        padding: 0.95rem 1.5rem;
+        width: 100%;
+        display: block;
+        border-bottom: 1px solid rgba(144, 180, 206, 0.15);
+        white-space: normal;
+    }
+
+    .nav a:last-child {
+        border-bottom: none;
+    }
+
+    .nav a.lang-switch-pc {
+        display: none;
+    }
+
+    .nav a.lang-switch-drawer {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+        background: #eff6ff;
+        color: #1d4ed8;
+        font-weight: 700;
+        border-bottom: 1px solid rgba(144, 180, 206, 0.35);
+    }
+}
+
+@media (max-width: 768px) {
     .hero {
         padding-top: 130px;
         min-height: auto;
@@ -995,41 +1113,6 @@ a {
 
     .title {
         font-size: 2.8rem;
-    }
-    
-    .mobile-menu-btn {
-        display: block;
-    }
-
-    .nav {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: rgba(255, 255, 255, 0.97);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
-        flex-direction: column;
-        padding: 1rem 0;
-        border-bottom: 1px solid rgba(144, 180, 206, 0.3);
-        box-shadow: 0 10px 30px rgba(144, 180, 206, 0.2);
-    }
-
-    .nav.active {
-        display: flex;
-    }
-
-    .nav a {
-        margin: 0;
-        padding: 1rem 2rem;
-        width: 100%;
-        display: block;
-        border-bottom: 1px solid rgba(255,255,255,0.05);
-    }
-
-    .nav a:last-child {
-        border-bottom: none;
     }
 
     .hotels-grid {

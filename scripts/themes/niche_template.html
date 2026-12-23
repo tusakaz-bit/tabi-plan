@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../style.css?v=20261011-ev">
+    <link rel="stylesheet" href="../../style.css?v=20261223-lang">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         .niche-hero {
@@ -157,9 +157,17 @@
     
         <div class="container">
             <h1 class="logo" style="cursor: pointer;" onclick="window.location.href='/'">TABI <span>PLAN</span></h1>
-                    <nav class="nav">
+            <div class="header-actions">
+                {{EN_SWITCH_MOBILE}}
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+            <nav class="nav">
+                {{EN_SWITCH_DRAWER}}
                 <a href="../../">Home</a>
                 <a href="../">{{BREADCRUMB_CITY_NAME}}</a>
+                {{EN_SWITCH_LINK}}
             </nav>
         </div>
     </header>
@@ -247,6 +255,7 @@
             </div>
         </div>
     </footer>
+    <script src="../../script.js"></script>
 </body>
 </html>
 

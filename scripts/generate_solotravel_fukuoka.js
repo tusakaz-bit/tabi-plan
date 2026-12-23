@@ -293,7 +293,7 @@ async function generateSolotravelFukuoka() {
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../../style.css?v=20261012-solo">
+    <link rel="stylesheet" href="../../../style.css?v=20261223-lang">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- JSON-LD 構造化データ -->
@@ -574,9 +574,17 @@ async function generateSolotravelFukuoka() {
     <header class="header">
         <div class="container">
             <h1 class="logo" style="cursor: pointer;" onclick="window.location.href='/'">TABI <span>PLAN</span></h1>
+            <div class="header-actions">
+                <a href="../../../en/guides/fukuoka-solo-female-travel-hotels/" hreflang="en" class="lang-switch-btn lang-switch-mobile" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
             <nav class="nav">
+                <a href="../../../en/guides/fukuoka-solo-female-travel-hotels/" hreflang="en" class="lang-switch-drawer" title="English Guide"><i class="fa-solid fa-globe"></i> English Site (EN)</a>
                 <a href="../../../">Home</a>
                 <a href="../../">女子一人旅特集</a>
+                <a href="../../../en/guides/fukuoka-solo-female-travel-hotels/" hreflang="en" class="lang-switch-btn lang-switch-pc" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
             </nav>
         </div>
     </header>
@@ -709,6 +717,7 @@ async function generateSolotravelFukuoka() {
             </div>
         </div>
     </footer>
+    <script src="../../../script.js"></script>
 </body>
 </html>`;
 

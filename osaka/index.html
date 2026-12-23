@@ -65,6 +65,22 @@
           "position": 2,
           "item": {
             "@type": "Hotel",
+            "name": "ホテルヒラリーズ心斎橋",
+            "image": "https://img.travel.rakuten.co.jp/share/HOTEL/166514/166514.jpg",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "大阪府",
+              "streetAddress": "大阪市中央区東心斎橋1-17-11",
+              "addressCountry": "JP"
+            },
+            "url": "https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F166514%2F166514.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F166514%2F166514.html"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Hotel",
             "name": "天然温泉　夕霧の湯　ドーミーインＰＲＥＭＩＵＭなんば（ドーミーイン・御宿野乃　ホテルズグループ）",
             "image": "https://img.travel.rakuten.co.jp/share/HOTEL/143240/143240.jpg",
             "address": {
@@ -78,7 +94,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "item": {
             "@type": "Hotel",
             "name": "ホテルアルファーワン北心斎橋",
@@ -94,7 +110,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "item": {
             "@type": "Hotel",
             "name": "アンダの森　大阪天王寺タワー",
@@ -106,22 +122,6 @@
               "addressCountry": "JP"
             },
             "url": "https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F146107%2F146107.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F146107%2F146107.html"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "item": {
-            "@type": "Hotel",
-            "name": "ホテル日航大阪",
-            "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167/167.jpg",
-            "address": {
-              "@type": "PostalAddress",
-              "addressRegion": "大阪府",
-              "streetAddress": "大阪市中央区西心斎橋1-3-3",
-              "addressCountry": "JP"
-            },
-            "url": "https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F167%2F167.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F167%2F167.html"
           }
         },
         {
@@ -213,7 +213,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../style.css?v=20260826-2">
+    <link rel="stylesheet" href="../style.css?v=20261223-lang">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -230,16 +230,20 @@
     
         <div class="container">
             <h1 class="logo" style="cursor: pointer;" onclick="window.location.href='/'">TABI <span>PLAN</span></h1>
-            <button class="mobile-menu-btn" aria-label="Menu">
-                <i class="fa-solid fa-bars"></i>
-            </button>
+            <div class="header-actions">
+                <a href="../en/osaka/" hreflang="en" class="lang-switch-btn lang-switch-mobile" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
             <nav class="nav">
+                <a href="../en/osaka/" hreflang="en" class="lang-switch-drawer" title="English Guide"><i class="fa-solid fa-globe"></i> English Site (EN)</a>
                 <a href="../">Home</a>
                 <a href="#about">Concept</a>
                 <a href="#hotels">Top Deals</a>
                 <a href="#budget-guide">Budget Guide</a>
                 <a href="#destinations">Access</a>
-                <a href="../en/osaka/" hreflang="en" style="padding: 0.2rem 0.55rem; border: 1px solid rgba(255,255,255,0.4); border-radius: 4px; font-size: 0.8rem;" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
+                <a href="../en/osaka/" hreflang="en" class="lang-switch-btn lang-switch-pc" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>
             </nav>
         </div>
     </header>
@@ -253,7 +257,7 @@
                     <h2 class="title" style="font-family: 'Noto Sans JP', sans-serif;">次の旅を、<br>大阪の中心から。</h2>
                     <div class="pr-notation">PR：本ページはプロモーションが含まれています</div>
                     
-                    <p class="description"></p>
+                    <p class="description">日本の魅力的な都市、大阪。最安プランから高級ホテルまで、本日の注目情報を網羅。</p>
                     <p style="font-size: 0.85rem; color: rgba(255,255,255,0.8); margin-bottom: 0.8rem; letter-spacing: 1px;">▶ 希望のプランを選んでスキップ</p>
                     <div class="hero-category-tags">
                         <button class="hero-cat-tag" data-tab="deals"><i class="fa-solid fa-yen-sign"></i> 高コスパ</button>
@@ -281,7 +285,7 @@
                     <button class="tab-button" data-tab="station">駅チカ</button>
                 </div>
 
-                <p class="update-time" style="font-size: 0.85rem; color: #90B4CE; text-align: right; margin-bottom: 1rem;">最終更新: 2026/12/21 09:35</p>
+                <p class="update-time" style="font-size: 0.85rem; color: #90B4CE; text-align: right; margin-bottom: 1rem;">最終更新: 2026/12/23 19:56</p>
                 
                 <!-- 高コスパ厳選 -->
                 <div id="hotels-container-deals" class="hotels-grid tab-content-grid active" style="display: grid;">
@@ -313,6 +317,30 @@
                 <div class="hotel-card">
                     <div class="rank-badge">2</div>
                     <div class="hotel-image-wrapper">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/166514/166514.jpg" alt="ホテルヒラリーズ心斎橋" class="hotel-image" loading="lazy">
+                        <div class="rakuten-credit">Rakuten Travel</div>
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title">ホテルヒラリーズ心斎橋</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市中央区東心斎橋1-17-11</span></div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
+                            <span class="transit-badge"><i class="fas fa-walking"></i> 御堂筋線「心斎橋駅」... 徒歩3分</span>
+                            
+                        </div>
+                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,266</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
+                          </div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.17</div><div class="review-count">(1710件の口コミ)</div></div>
+                        <div class="booking-button-container">
+                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F166514%2F166514.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F166514%2F166514.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ホテルヒラリーズ心斎橋" data-category="osaka">空室状況と料金をチェック</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="rank-badge">3</div>
+                    <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/143240/143240.jpg" alt="天然温泉　夕霧の湯　ドーミーインＰＲＥＭＩＵＭなんば（ドーミーイン・御宿野乃　ホテルズグループ）" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
                     </div>
@@ -335,7 +363,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">3</div>
+                    <div class="rank-badge">4</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/177853/177853.jpg" alt="ホテルアルファーワン北心斎橋" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -359,7 +387,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">4</div>
+                    <div class="rank-badge">5</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/146107/146107.jpg" alt="アンダの森　大阪天王寺タワー" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -372,7 +400,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥7,400</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥6,900</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i></div><div class="review-score">4.62</div><div class="review-count">(2567件の口コミ)</div></div>
@@ -383,7 +411,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">5</div>
+                    <div class="rank-badge">6</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/167/167.jpg" alt="ホテル日航大阪" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -396,7 +424,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥5,950</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥6,375</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.49</div><div class="review-count">(5865件の口コミ)</div></div>
@@ -407,7 +435,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">6</div>
+                    <div class="rank-badge">7</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/183359/183359.jpg" alt="スーパーホテルＰｒｅｍｉｅｒなんば心斎橋天然温泉「なにわ美肌の湯」" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -431,7 +459,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">7</div>
+                    <div class="rank-badge">8</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/136011/136011.jpg" alt="ホテルトラスティ大阪阿倍野" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -444,7 +472,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥5,100</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥5,000</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.36</div><div class="review-count">(4014件の口コミ)</div></div>
@@ -455,7 +483,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">8</div>
+                    <div class="rank-badge">9</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/172871/172871.jpg" alt="ホテルソビアルなんば大国町" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -479,7 +507,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">9</div>
+                    <div class="rank-badge">10</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/106197/106197.jpg" alt="ダイワロイネットホテル大阪上本町" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -499,30 +527,6 @@
                         <div class="booking-button-container">
                             <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
                             <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F106197%2F106197.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F106197%2F106197.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ダイワロイネットホテル大阪上本町" data-category="osaka">空室状況と料金をチェック</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hotel-card">
-                    <div class="rank-badge">10</div>
-                    <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/18727/18727.jpg" alt="ＳＰＡＷＯＲＬＤ　ＨＯＴＥＬ＆ＲＥＳＯＲＴ" class="hotel-image" loading="lazy">
-                        <div class="rakuten-credit">Rakuten Travel</div>
-                    </div>
-                    <div class="hotel-content">
-                        <h4 class="hotel-title">ＳＰＡＷＯＲＬＤ　ＨＯＴＥＬ＆ＲＥＳＯＲＴ</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市浪速区恵美須東3-4-24</span></div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-walking"></i> 「新今宮駅」東出口 徒歩2分</span>
-                            
-                        </div>
-                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥7,150</span><span style="font-size: 0.85rem">〜/泊</span></div>
-                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
-                          </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.35</div><div class="review-count">(1692件の口コミ)</div></div>
-                        <div class="booking-button-container">
-                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18727%2F18727.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18727%2F18727.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ＳＰＡＷＯＲＬＤ　ＨＯＴＥＬ＆ＲＥＳＯＲＴ" data-category="osaka">空室状況と料金をチェック</a>
                         </div>
                     </div>
                 </div>
@@ -582,24 +586,24 @@
                 <div class="hotel-card">
                     <div class="rank-badge">3</div>
                     <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/571/571.jpg" alt="大阪ガーデンパレス" class="hotel-image" loading="lazy">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/151344/151344.jpg" alt="天然温泉　四季彩の湯　スーパーホテルＰｒｅｍｉｅｒ大阪本町駅前" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
                     </div>
                     <div class="hotel-content">
-                        <h4 class="hotel-title">大阪ガーデンパレス</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市淀川区西宮原1-3-35</span></div>
+                        <h4 class="hotel-title">天然温泉　四季彩の湯　スーパーホテルＰｒｅｍｉｅｒ大阪本町駅前</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市西区西本町1-5-10　</span></div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-walking"></i> 大阪メトロ「新大阪駅 徒歩10分</span>
+                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,625</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,370</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.14</div><div class="review-count">(4279件の口コミ)</div></div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.43</div><div class="review-count">(1945件の口コミ)</div></div>
                         <div class="booking-button-container">
                             <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F571%2F571.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F571%2F571.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="大阪ガーデンパレス" data-category="osaka">空室状況と料金をチェック</a>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F151344%2F151344.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F151344%2F151344.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="天然温泉　四季彩の湯　スーパーホテルＰｒｅｍｉｅｒ大阪本町駅前" data-category="osaka">空室状況と料金をチェック</a>
                         </div>
                     </div>
                 </div>
@@ -630,101 +634,29 @@
                 <div class="hotel-card">
                     <div class="rank-badge">5</div>
                     <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/151344/151344.jpg" alt="天然温泉　四季彩の湯　スーパーホテルＰｒｅｍｉｅｒ大阪本町駅前" class="hotel-image" loading="lazy">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/571/571.jpg" alt="大阪ガーデンパレス" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
                     </div>
                     <div class="hotel-content">
-                        <h4 class="hotel-title">天然温泉　四季彩の湯　スーパーホテルＰｒｅｍｉｅｒ大阪本町駅前</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市西区西本町1-5-10　</span></div>
+                        <h4 class="hotel-title">大阪ガーデンパレス</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市淀川区西宮原1-3-35</span></div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
+                            <span class="transit-badge"><i class="fas fa-walking"></i> 大阪メトロ「新大阪駅 徒歩10分</span>
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,370</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,125</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.43</div><div class="review-count">(1945件の口コミ)</div></div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.14</div><div class="review-count">(4279件の口コミ)</div></div>
                         <div class="booking-button-container">
                             <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F151344%2F151344.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F151344%2F151344.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="天然温泉　四季彩の湯　スーパーホテルＰｒｅｍｉｅｒ大阪本町駅前" data-category="osaka">空室状況と料金をチェック</a>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F571%2F571.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F571%2F571.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="大阪ガーデンパレス" data-category="osaka">空室状況と料金をチェック</a>
                         </div>
                     </div>
                 </div>
                 <div class="hotel-card">
                     <div class="rank-badge">6</div>
-                    <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/18168/18168.jpg" alt="ワシントンR＆Bホテル梅田東" class="hotel-image" loading="lazy">
-                        <div class="rakuten-credit">Rakuten Travel</div>
-                    </div>
-                    <div class="hotel-content">
-                        <h4 class="hotel-title">ワシントンR＆Bホテル梅田東</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市北区曽根崎1-6-15</span></div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
-                            
-                        </div>
-                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥5,400</span><span style="font-size: 0.85rem">〜/泊</span></div>
-                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
-                          </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.13</div><div class="review-count">(3799件の口コミ)</div></div>
-                        <div class="booking-button-container">
-                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18168%2F18168.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18168%2F18168.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ワシントンR＆Bホテル梅田東" data-category="osaka">空室状況と料金をチェック</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hotel-card">
-                    <div class="rank-badge">7</div>
-                    <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/172054/172054.jpg" alt="ＹＡＭＡＴＯ　－　ＤＯＹＡＮＥＮ　ＨＯＴＥＬＳ" class="hotel-image" loading="lazy">
-                        <div class="rakuten-credit">Rakuten Travel</div>
-                    </div>
-                    <div class="hotel-content">
-                        <h4 class="hotel-title">ＹＡＭＡＴＯ　－　ＤＯＹＡＮＥＮ　ＨＯＴＥＬＳ</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市西成区萩之茶屋2-2-3</span></div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-walking"></i> 線/南海線 新今宮駅 徒歩4分</span>
-                            
-                        </div>
-                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,190</span><span style="font-size: 0.85rem">〜/泊</span></div>
-                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
-                          </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">3.67</div><div class="review-count">(63件の口コミ)</div></div>
-                        <div class="booking-button-container">
-                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F172054%2F172054.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F172054%2F172054.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ＹＡＭＡＴＯ　－　ＤＯＹＡＮＥＮ　ＨＯＴＥＬＳ" data-category="osaka">空室状況と料金をチェック</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hotel-card">
-                    <div class="rank-badge">8</div>
-                    <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/108949/108949.jpg" alt="フレイザーレジデンス南海大阪" class="hotel-image" loading="lazy">
-                        <div class="rakuten-credit">Rakuten Travel</div>
-                    </div>
-                    <div class="hotel-content">
-                        <h4 class="hotel-title">フレイザーレジデンス南海大阪</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市浪速区難波中1-17-11</span></div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-walking"></i> 各線なんば駅　5番出... 徒歩3分</span>
-                            
-                        </div>
-                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥13,500</span><span style="font-size: 0.85rem">〜/泊</span></div>
-                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
-                          </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i></div><div class="review-score">4.67</div><div class="review-count">(266件の口コミ)</div></div>
-                        <div class="booking-button-container">
-                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108949%2F108949.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108949%2F108949.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="フレイザーレジデンス南海大阪" data-category="osaka">空室状況と料金をチェック</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hotel-card">
-                    <div class="rank-badge">9</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/1210/1210.jpg" alt="ホテルビナリオ梅田" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -748,26 +680,98 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">10</div>
+                    <div class="rank-badge">7</div>
                     <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/4906/4906.jpg" alt="ホテルモントレ大阪" class="hotel-image" loading="lazy">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/18168/18168.jpg" alt="ワシントンR＆Bホテル梅田東" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
                     </div>
                     <div class="hotel-content">
-                        <h4 class="hotel-title">ホテルモントレ大阪</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市北区梅田3-3-45</span></div>
+                        <h4 class="hotel-title">ワシントンR＆Bホテル梅田東</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市北区曽根崎1-6-15</span></div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-walking"></i> 大阪駅西口 徒歩3分</span>
+                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,800</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥5,400</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.23</div><div class="review-count">(5162件の口コミ)</div></div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.13</div><div class="review-count">(3799件の口コミ)</div></div>
                         <div class="booking-button-container">
                             <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F4906%2F4906.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F4906%2F4906.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ホテルモントレ大阪" data-category="osaka">空室状況と料金をチェック</a>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18168%2F18168.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18168%2F18168.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ワシントンR＆Bホテル梅田東" data-category="osaka">空室状況と料金をチェック</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="rank-badge">8</div>
+                    <div class="hotel-image-wrapper">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/172054/172054.jpg" alt="ＹＡＭＡＴＯ　－　ＤＯＹＡＮＥＮ　ＨＯＴＥＬＳ" class="hotel-image" loading="lazy">
+                        <div class="rakuten-credit">Rakuten Travel</div>
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title">ＹＡＭＡＴＯ　－　ＤＯＹＡＮＥＮ　ＨＯＴＥＬＳ</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市西成区萩之茶屋2-2-3</span></div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
+                            <span class="transit-badge"><i class="fas fa-walking"></i> 線/南海線 新今宮駅 徒歩4分</span>
+                            
+                        </div>
+                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,190</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
+                          </div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">3.67</div><div class="review-count">(63件の口コミ)</div></div>
+                        <div class="booking-button-container">
+                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F172054%2F172054.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F172054%2F172054.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ＹＡＭＡＴＯ　－　ＤＯＹＡＮＥＮ　ＨＯＴＥＬＳ" data-category="osaka">空室状況と料金をチェック</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="rank-badge">9</div>
+                    <div class="hotel-image-wrapper">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/16333/16333.jpg" alt="ニューオーサカホテル心斎橋" class="hotel-image" loading="lazy">
+                        <div class="rakuten-credit">Rakuten Travel</div>
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title">ニューオーサカホテル心斎橋</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市中央区西心斎橋1-10-36</span></div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
+                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
+                            
+                        </div>
+                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,267</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
+                          </div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.16</div><div class="review-count">(3004件の口コミ)</div></div>
+                        <div class="booking-button-container">
+                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16333%2F16333.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16333%2F16333.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ニューオーサカホテル心斎橋" data-category="osaka">空室状況と料金をチェック</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="rank-badge">10</div>
+                    <div class="hotel-image-wrapper">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/108949/108949.jpg" alt="フレイザーレジデンス南海大阪" class="hotel-image" loading="lazy">
+                        <div class="rakuten-credit">Rakuten Travel</div>
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title">フレイザーレジデンス南海大阪</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市浪速区難波中1-17-11</span></div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
+                            <span class="transit-badge"><i class="fas fa-walking"></i> 各線なんば駅　5番出... 徒歩3分</span>
+                            
+                        </div>
+                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥13,500</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
+                          </div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i></div><div class="review-score">4.67</div><div class="review-count">(266件の口コミ)</div></div>
+                        <div class="booking-button-container">
+                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108949%2F108949.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108949%2F108949.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="フレイザーレジデンス南海大阪" data-category="osaka">空室状況と料金をチェック</a>
                         </div>
                     </div>
                 </div>
@@ -778,6 +782,30 @@
                     
                 <div class="hotel-card">
                     <div class="rank-badge">1</div>
+                    <div class="hotel-image-wrapper">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/183578/183578.jpg" alt="チサンスタンダード大阪新今宮" class="hotel-image" loading="lazy">
+                        <div class="rakuten-credit">Rakuten Travel</div>
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title">チサンスタンダード大阪新今宮</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市西成区花園北1-2-23</span></div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
+                            <span class="transit-badge"><i class="fas fa-walking"></i> 「新今宮駅 徒歩1分</span>
+                            
+                        </div>
+                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,150</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
+                          </div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.10</div><div class="review-count">(400件の口コミ)</div></div>
+                        <div class="booking-button-container">
+                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F183578%2F183578.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F183578%2F183578.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="チサンスタンダード大阪新今宮" data-category="osaka">空室状況と料金をチェック</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="rank-badge">2</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/571/571.jpg" alt="大阪ガーデンパレス" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -790,7 +818,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,625</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,125</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.14</div><div class="review-count">(4279件の口コミ)</div></div>
@@ -801,7 +829,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">2</div>
+                    <div class="rank-badge">3</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/182107/182107.jpg" alt="ダイナスティホテル大阪" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -814,7 +842,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,870</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,989</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.30</div><div class="review-count">(196件の口コミ)</div></div>
@@ -825,7 +853,31 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">3</div>
+                    <div class="rank-badge">4</div>
+                    <div class="hotel-image-wrapper">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/167456/167456.jpg" alt="ホテル・アンドルームス新大阪" class="hotel-image" loading="lazy">
+                        <div class="rakuten-credit">Rakuten Travel</div>
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title">ホテル・アンドルームス新大阪</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市淀川区西宮原1-4-28</span></div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
+                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
+                            
+                        </div>
+                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,200</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
+                          </div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.37</div><div class="review-count">(819件の口コミ)</div></div>
+                        <div class="booking-button-container">
+                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F167456%2F167456.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F167456%2F167456.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ホテル・アンドルームス新大阪" data-category="osaka">空室状況と料金をチェック</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="rank-badge">5</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/1215/1215.jpg" alt="ヒルトン大阪" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -838,7 +890,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥13,428</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥13,759</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.00</div><div class="review-count">(2143件の口コミ)</div></div>
@@ -849,7 +901,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">4</div>
+                    <div class="rank-badge">6</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/4906/4906.jpg" alt="ホテルモントレ大阪" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -869,54 +921,6 @@
                         <div class="booking-button-container">
                             <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
                             <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F4906%2F4906.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F4906%2F4906.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ホテルモントレ大阪" data-category="osaka">空室状況と料金をチェック</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hotel-card">
-                    <div class="rank-badge">5</div>
-                    <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/167456/167456.jpg" alt="ホテル・アンドルームス新大阪" class="hotel-image" loading="lazy">
-                        <div class="rakuten-credit">Rakuten Travel</div>
-                    </div>
-                    <div class="hotel-content">
-                        <h4 class="hotel-title">ホテル・アンドルームス新大阪</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市淀川区西宮原1-4-28</span></div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
-                            
-                        </div>
-                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,630</span><span style="font-size: 0.85rem">〜/泊</span></div>
-                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
-                          </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.37</div><div class="review-count">(819件の口コミ)</div></div>
-                        <div class="booking-button-container">
-                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F167456%2F167456.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F167456%2F167456.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ホテル・アンドルームス新大阪" data-category="osaka">空室状況と料金をチェック</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hotel-card">
-                    <div class="rank-badge">6</div>
-                    <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/108722/108722.jpg" alt="アルモニーアンブラッセ大阪" class="hotel-image" loading="lazy">
-                        <div class="rakuten-credit">Rakuten Travel</div>
-                    </div>
-                    <div class="hotel-content">
-                        <h4 class="hotel-title">アルモニーアンブラッセ大阪</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市北区茶屋町7-20</span></div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
-                            
-                        </div>
-                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥8,740</span><span style="font-size: 0.85rem">〜/泊</span></div>
-                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
-                          </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i></div><div class="review-score">4.58</div><div class="review-count">(792件の口コミ)</div></div>
-                        <div class="booking-button-container">
-                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108722%2F108722.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108722%2F108722.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="アルモニーアンブラッセ大阪" data-category="osaka">空室状況と料金をチェック</a>
                         </div>
                     </div>
                 </div>
@@ -947,24 +951,24 @@
                 <div class="hotel-card">
                     <div class="rank-badge">8</div>
                     <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/107687/107687.jpg" alt="ホテル　エルセラーン大阪" class="hotel-image" loading="lazy">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/108722/108722.jpg" alt="アルモニーアンブラッセ大阪" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
                     </div>
                     <div class="hotel-content">
-                        <h4 class="hotel-title">ホテル　エルセラーン大阪</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市北区堂島1-5-25</span></div>
+                        <h4 class="hotel-title">アルモニーアンブラッセ大阪</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市北区茶屋町7-20</span></div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-walking"></i> 大阪駅 徒歩10分</span>
+                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥4,500</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥8,740</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.27</div><div class="review-count">(2549件の口コミ)</div></div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i></div><div class="review-score">4.58</div><div class="review-count">(792件の口コミ)</div></div>
                         <div class="booking-button-container">
                             <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F107687%2F107687.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F107687%2F107687.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ホテル　エルセラーン大阪" data-category="osaka">空室状況と料金をチェック</a>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108722%2F108722.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F108722%2F108722.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="アルモニーアンブラッセ大阪" data-category="osaka">空室状況と料金をチェック</a>
                         </div>
                     </div>
                 </div>
@@ -982,7 +986,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥17,712</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥19,230</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.43</div><div class="review-count">(141件の口コミ)</div></div>
@@ -1179,7 +1183,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥17,712</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥19,230</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.43</div><div class="review-count">(141件の口コミ)</div></div>
@@ -1191,6 +1195,30 @@
                 </div>
                 <div class="hotel-card">
                     <div class="rank-badge">8</div>
+                    <div class="hotel-image-wrapper">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/181732/181732.jpg" alt="ＳＴＡＹ＆ＧＯ心斎橋北" class="hotel-image" loading="lazy">
+                        <div class="rakuten-credit">Rakuten Travel</div>
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title">ＳＴＡＹ＆ＧＯ心斎橋北</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市中央区南船場3-1-8</span></div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
+                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
+                            
+                        </div>
+                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥17,250</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
+                          </div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">3.75</div><div class="review-count">(6件の口コミ)</div></div>
+                        <div class="booking-button-container">
+                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F181732%2F181732.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F181732%2F181732.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ＳＴＡＹ＆ＧＯ心斎橋北" data-category="osaka">空室状況と料金をチェック</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-card">
+                    <div class="rank-badge">9</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/1181/1181.jpg" alt="スイスホテル南海大阪" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -1214,7 +1242,7 @@
                     </div>
                 </div>
                 <div class="hotel-card">
-                    <div class="rank-badge">9</div>
+                    <div class="rank-badge">10</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/158346/158346.jpg" alt="天然温泉　花風の湯　御宿　野乃なんば（ドーミーイン・御宿野乃　ホテルズグループ）" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
@@ -1237,30 +1265,6 @@
                         </div>
                     </div>
                 </div>
-                <div class="hotel-card">
-                    <div class="rank-badge">10</div>
-                    <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/178414/178414.jpg" alt="ホテルロイヤルクラシック大阪" class="hotel-image" loading="lazy">
-                        <div class="rakuten-credit">Rakuten Travel</div>
-                    </div>
-                    <div class="hotel-content">
-                        <h4 class="hotel-title">ホテルロイヤルクラシック大阪</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市中央区難波4-3-3</span></div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
-                            
-                        </div>
-                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥14,400</span><span style="font-size: 0.85rem">〜/泊</span></div>
-                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
-                          </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i></div><div class="review-score">4.58</div><div class="review-count">(613件の口コミ)</div></div>
-                        <div class="booking-button-container">
-                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F178414%2F178414.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F178414%2F178414.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ホテルロイヤルクラシック大阪" data-category="osaka">空室状況と料金をチェック</a>
-                        </div>
-                    </div>
-                </div>
                 </div>
 
                 <!-- 駅チカ -->
@@ -1280,7 +1284,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,250</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,450</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star-half-stroke" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">3.82</div><div class="review-count">(212件の口コミ)</div></div>
@@ -1298,7 +1302,7 @@
                     </div>
                     <div class="hotel-content">
                         <h4 class="hotel-title">ホテル京阪　ユニバーサル・タワー</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市此花区島屋6-2-45</span></div>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市此花区島屋6丁目2-45</span></div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
                             <span class="transit-badge"><i class="fas fa-walking"></i> ユニバーサルシティ駅 徒歩5分</span>
                             
@@ -1322,7 +1326,7 @@
                     </div>
                     <div class="hotel-content">
                         <h4 class="hotel-title">ホテル京阪　天満橋</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市中央区谷町1-2-10</span></div>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市中央区谷町1丁目2-10</span></div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
                             <span class="transit-badge"><i class="fas fa-walking"></i> 「東梅田」駅より2駅... 徒歩1分</span>
                             
@@ -1376,7 +1380,7 @@
                             
                         </div>
                         <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥5,616</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥5,791</span><span style="font-size: 0.85rem">〜/泊</span></div>
                               <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
                           </div>
                         <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.42</div><div class="review-count">(658件の口コミ)</div></div>
@@ -1413,30 +1417,6 @@
                 <div class="hotel-card">
                     <div class="rank-badge">7</div>
                     <div class="hotel-image-wrapper">
-                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/16328/16328.jpg" alt="ＨＯＴＥＬ　Ｐｉｖｏｔ（ホテル　ピボット）" class="hotel-image" loading="lazy">
-                        <div class="rakuten-credit">Rakuten Travel</div>
-                    </div>
-                    <div class="hotel-content">
-                        <h4 class="hotel-title">ＨＯＴＥＬ　Ｐｉｖｏｔ（ホテル　ピボット）</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市西成区太子1-1-12</span></div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-                            <span class="transit-badge"><i class="fas fa-walking"></i> 大阪メトロ各線動物園... 徒歩1分</span>
-                            
-                        </div>
-                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
-                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,600</span><span style="font-size: 0.85rem">〜/泊</span></div>
-                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
-                          </div>
-                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.07</div><div class="review-count">(1578件の口コミ)</div></div>
-                        <div class="booking-button-container">
-                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
-                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16328%2F16328.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16328%2F16328.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ＨＯＴＥＬ　Ｐｉｖｏｔ（ホテル　ピボット）" data-category="osaka">空室状況と料金をチェック</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hotel-card">
-                    <div class="rank-badge">8</div>
-                    <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/607/607.jpg" alt="ホテルコンソルト新大阪" class="hotel-image" loading="lazy">
                         <div class="rakuten-credit">Rakuten Travel</div>
                     </div>
@@ -1459,6 +1439,30 @@
                     </div>
                 </div>
                 <div class="hotel-card">
+                    <div class="rank-badge">8</div>
+                    <div class="hotel-image-wrapper">
+                        <img src="https://img.travel.rakuten.co.jp/share/HOTEL/16328/16328.jpg" alt="ＨＯＴＥＬ　Ｐｉｖｏｔ（ホテル　ピボット）" class="hotel-image" loading="lazy">
+                        <div class="rakuten-credit">Rakuten Travel</div>
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title">ＨＯＴＥＬ　Ｐｉｖｏｔ（ホテル　ピボット）</h4>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市西成区太子1-1-12</span></div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
+                            <span class="transit-badge"><i class="fas fa-walking"></i> 大阪メトロ各線動物園... 徒歩1分</span>
+                            
+                        </div>
+                        <div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px;">
+                              <div class="hotel-price" style="margin-top: 0; white-space: nowrap;"><span style="font-size: 0.85rem">参考価格:</span> <span class="price-amount" style="font-size: 1.05rem;">¥3,000</span><span style="font-size: 0.85rem">〜/泊</span></div>
+                              <div style="font-size: 0.7rem; color: #888; line-height: 1.2;">（※日程やプランにより変動します）</div>
+                          </div>
+                        <div class="review-widget"><div class="review-stars"><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-solid fa-star" style="color: #fbbf24;"></i><i class="fa-regular fa-star" style="color: #94a3b8;"></i></div><div class="review-score">4.07</div><div class="review-count">(1578件の口コミ)</div></div>
+                        <div class="booking-button-container">
+                            <div class="booking-microcopy">＼ 楽天ポイントが貯まる・使える ／</div>
+                            <a href="https://hb.afl.rakuten.co.jp/hgc/047ad0f1.183c70cf.047ad0f2.1e4c3769/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16328%2F16328.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16328%2F16328.html" target="_blank" rel="sponsored noopener noreferrer" class="booking-button" data-hotel-name="ＨＯＴＥＬ　Ｐｉｖｏｔ（ホテル　ピボット）" data-category="osaka">空室状況と料金をチェック</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-card">
                     <div class="rank-badge">9</div>
                     <div class="hotel-image-wrapper">
                         <img src="https://img.travel.rakuten.co.jp/share/HOTEL/160970/160970.jpg" alt="ホテル京阪　淀屋橋" class="hotel-image" loading="lazy">
@@ -1466,7 +1470,7 @@
                     </div>
                     <div class="hotel-content">
                         <h4 class="hotel-title">ホテル京阪　淀屋橋</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市中央区北浜2-4-6</span></div>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市中央区北浜2丁目4番6号</span></div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
                             <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
                             
@@ -1490,7 +1494,7 @@
                     </div>
                     <div class="hotel-content">
                         <h4 class="hotel-title">ホテル京阪　京橋グランデ</h4>
-                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市都島区東野田町2-1-38</span></div>
+                        <div class="hotel-address"><i class="fa-solid fa-location-dot"></i> <span>大阪府大阪市都島区東野田町2丁目1-38</span></div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
                             <span class="transit-badge"><i class="fas fa-location-dot"></i> 好アクセス（詳細はページ内へ）</span>
                             
@@ -1533,6 +1537,14 @@
     </section>
 
         
+        <!-- AI生成 長文オリジナル観光コラムセクション -->
+        <section id="city-guide-article" class="hotels-section" style="padding-top: 0; background: transparent;">
+            <div class="container">
+                <div class="glass-container city-guide-column" style="padding: 3rem; line-height: 1.8;">
+                    <h3>大阪の魅力溢れる旅</h3><p>大阪は、観光・グルメ・文化などあらゆる魅力が詰まった都市です。本ガイドではおすすめの厳選宿と、コストを抑えて楽しむための観光情報を紹介します。</p>
+                </div>
+            </div>
+        </section>
 
         
 

@@ -463,12 +463,16 @@ async function run() {
             ? `<link rel="alternate" hreflang="ja" href="https://tabi-plan.org/${city.en}/">\n    <link rel="alternate" hreflang="en" href="https://tabi-plan.org/en/${city.en}/">\n    <link rel="alternate" hreflang="x-default" href="https://tabi-plan.org/en/${city.en}/">`
             : '';
         const enSwitchHref = hasEnCity ? `../en/${city.en}/` : '../en/';
-        const enSwitchLink = `<a href="${enSwitchHref}" hreflang="en" style="padding: 0.2rem 0.55rem; border: 1px solid rgba(255,255,255,0.4); border-radius: 4px; font-size: 0.8rem;" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>`;
+        const enSwitchMobile = `<a href="${enSwitchHref}" hreflang="en" class="lang-switch-btn lang-switch-mobile" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>`;
+        const enSwitchDrawer = `<a href="${enSwitchHref}" hreflang="en" class="lang-switch-drawer" title="English Guide"><i class="fa-solid fa-globe"></i> English Site (EN)</a>`;
+        const enSwitchLink = `<a href="${enSwitchHref}" hreflang="en" class="lang-switch-btn lang-switch-pc" title="English Guide"><i class="fa-solid fa-globe"></i> EN</a>`;
 
         const data = {
             '{{CITY_NAME}}': city.name,
             '{{CITY_EN}}': city.en,
             '{{HREFLANG_TAGS}}': hreflangTags,
+            '{{EN_SWITCH_MOBILE}}': enSwitchMobile,
+            '{{EN_SWITCH_DRAWER}}': enSwitchDrawer,
             '{{EN_SWITCH_LINK}}': enSwitchLink,
             '{{HERO_BG_IMAGE}}': city.bgImage,
             '{{OG_IMAGE}}': `https://tabi-plan.org/${CITY_BG_FILENAME[city.en]}`,
