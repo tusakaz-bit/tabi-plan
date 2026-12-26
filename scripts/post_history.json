@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 108333,
+    "hotelName": "東横ＩＮＮ福岡天神",
+    "postedAt": "2026-12-26T01:33:06.385Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 70206,
+    "hotelName": "ホテル天神プレイス",
+    "postedAt": "2026-12-26T01:33:06.384Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 167925,
+    "hotelName": "フォレストテラス天神南",
+    "postedAt": "2026-12-26T01:33:06.384Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 144936,
+    "hotelName": "ＫＡＲＩＹＵＳＨＩ　ＬＣＨ．Ｉｚｕｍｉｚａｋｉ　県庁前",
+    "postedAt": "2026-12-26T01:33:01.715Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 28626,
+    "hotelName": "福知山サンホテル",
+    "postedAt": "2026-12-26T01:32:43.397Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 187154,
+    "hotelName": "Ａｌｂａ　ＨＯＴＥＬ　＆　Ｇｌａｍｐｉｎｇ",
+    "postedAt": "2026-12-26T01:32:26.111Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 14471,
+    "hotelName": "志賀の郷温泉　いこいの村　能登半島",
+    "postedAt": "2026-12-26T01:32:07.392Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 182567,
     "hotelName": "ＦＯＲＺＡ　ホテルフォルツァ京都四条河原町",
     "postedAt": "2026-12-26T01:28:21.048Z",
