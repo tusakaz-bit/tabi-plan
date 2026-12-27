@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 183388,
+    "hotelName": "タッセルイン京都　河原町二条",
+    "postedAt": "2026-12-27T01:04:04.121Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 172256,
+    "hotelName": "ワシントンＲ＆Ｂホテル京都四条河原町",
+    "postedAt": "2026-12-27T01:04:04.121Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 166014,
+    "hotelName": "ホテルリソル京都　河原町三条",
+    "postedAt": "2026-12-27T01:04:04.120Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 180583,
+    "hotelName": "ホテル・トリフィート博多祇園",
+    "postedAt": "2026-12-27T01:03:56.646Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182107,
+    "hotelName": "ダイナスティホテル大阪",
+    "postedAt": "2026-12-27T01:03:38.073Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 79254,
+    "hotelName": "ホテル京阪　札幌",
+    "postedAt": "2026-12-27T01:03:19.194Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 37398,
+    "hotelName": "ビジネスホテル　マーキュリー",
+    "postedAt": "2026-12-27T01:03:02.547Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 165176,
     "hotelName": "ホテルインターゲート京都　四条新町",
     "postedAt": "2026-12-27T00:59:11.801Z",
