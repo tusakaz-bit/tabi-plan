@@ -427,6 +427,149 @@ function buildEnDestinationsGridHtml() {
 }
 
 /**
+ * 本番用アフィリエイトディープリンクか判定する（仮URLや空文字を除外）
+ * @param {string} url URL文字列
+ * @returns {boolean}
+ */
+function isValidEnAffiliateUrl(url) {
+    if (!url || typeof url !== 'string') return false;
+    const trimmed = url.trim();
+    if (!trimmed.startsWith('https://')) return false;
+    if (trimmed === 'https://www.agoda.com/' || trimmed === 'https://www.trip.com/') return false;
+    return true;
+}
+
+/**
+ * JST基準の現在日付から決定論的に本日のピックアップホテル1軒を選出する
+ * @returns {{hotel: object, cityObj: object, jstDateStr: string}|null}
+ */
+function selectDailyEnPickupHotel() {
+    if (!fs.existsSync(DATA_HOTELS_EN_PATH) || !fs.existsSync(DATA_CITIES_EN_PATH)) {
+        return null;
+    }
+    const hotelsData = JSON.parse(fs.readFileSync(DATA_HOTELS_EN_PATH, 'utf8'));
+    const citiesData = JSON.parse(fs.readFileSync(DATA_CITIES_EN_PATH, 'utf8'));
+
+    const allEligible = Object.values(hotelsData).filter(h =>
+        h &&
+        h.name_en &&
+        h.city &&
+        citiesData[h.city] &&
+        (isValidEnAffiliateUrl(h.agoda_url) || isValidEnAffiliateUrl(h.tripcom_url))
+    );
+
+    if (allEligible.length === 0) return null;
+
+    // 長期改修休館中のホテルは可能な限りピックアップ対象から除外
+    const openHotels = allEligible.filter(h =>
+        !(h.description_en || '').includes('Closed for major renovation')
+    );
+    const pool = openHotels.length > 0 ? openHotels : allEligible;
+
+    // JST（UTC+9）の日付文字列（YYYY-MM-DD）および通算日数を算出
+    const jstNow = new Date(Date.now() + 9 * 60 * 60 * 1000);
+    const jstDateStr = jstNow.toISOString().slice(0, 10);
+    const epochDays = Math.floor(Date.UTC(jstNow.getUTCFullYear(), jstNow.getUTCMonth(), jstNow.getUTCDate()) / 86400000);
+    const selectedIndex = epochDays % pool.length;
+    const hotel = pool[selectedIndex];
+
+    console.log(`[EN Pickup] ${jstDateStr} (index ${selectedIndex}/${pool.length}): ${hotel.name_en} (${hotel.city})`);
+    return {
+        hotel,
+        cityObj: citiesData[hotel.city],
+        jstDateStr
+    };
+}
+
+/**
+ * 英語版トップページ用の「Today's Pickup」セクションHTMLを生成する
+ * @returns {string}
+ */
+function buildEnDailyPickupHtml() {
+    const picked = selectDailyEnPickupHotel();
+    if (!picked) return '';
+
+    const { hotel, cityObj, jstDateStr } = picked;
+    const cityName = cityObj.name_en || hotel.city.toUpperCase();
+    const cityShortName = cityName.split(' (')[0];
+    const bgImage = (cityObj.hero && cityObj.hero.bg_image) ? cityObj.hero.bg_image : '/bg_tokyo_new.jpg';
+
+    const fallbackDesc = Array.isArray(hotel.highlights) && hotel.highlights.length > 0
+        ? hotel.highlights.slice(0, 2).join('. ') + '.'
+        : `Clean, station-adjacent stay in ${cityShortName} curated for comfort, safety, and great value.`;
+    const description = hotel.description_en || fallbackDesc;
+
+    const specs = [];
+    if (hotel.station) {
+        const walkText = hotel.walk_minutes ? ` (${hotel.walk_minutes} min walk)` : '';
+        specs.push(`<i class="fa-solid fa-train" style="color: #0284c7;"></i> ${hotel.station}${walkText}`);
+    }
+    if (hotel.rating) {
+        specs.push(`<i class="fa-solid fa-star" style="color: #f59e0b;"></i> ${hotel.rating} / 5.0`);
+    }
+    if (hotel.price_from_jpy) {
+        const usdStr = hotel.price_from_usd ? ` (~$${hotel.price_from_usd})` : '';
+        specs.push(`<i class="fa-solid fa-tag" style="color: #10b981;"></i> From &yen;${Number(hotel.price_from_jpy).toLocaleString()}${usdStr}`);
+    }
+
+    const targetsHtml = Array.isArray(hotel.targets) && hotel.targets.length > 0
+        ? hotel.targets.slice(0, 3).map(t => `<span style="background: #f1f5f9; color: #334155; font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.55rem; border-radius: 999px;">${t}</span>`).join('')
+        : '';
+
+    const agodaBtn = isValidEnAffiliateUrl(hotel.agoda_url)
+        ? `<a href="${hotel.agoda_url}" target="_blank" rel="noopener noreferrer sponsored" style="display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.65rem 1.2rem; background: #E12D2D; color: #ffffff; border-radius: 8px; font-weight: 700; font-size: 0.9rem; text-decoration: none; box-shadow: 0 4px 12px rgba(225, 45, 45, 0.25);">Check Availability on Agoda <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a>`
+        : '';
+
+    const tripBtn = isValidEnAffiliateUrl(hotel.tripcom_url)
+        ? `<a href="${hotel.tripcom_url}" target="_blank" rel="noopener noreferrer sponsored" style="display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.65rem 1.2rem; background: #eff6ff; color: #1d4ed8; border: 1.5px solid #287DFA; border-radius: 8px; font-weight: 700; font-size: 0.9rem; text-decoration: none;">Check on Trip.com <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a>`
+        : '';
+
+    const guideBtn = `<a href="/en/${hotel.city}/" style="display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.1rem; background: #f8fafc; color: #0f172a; border: 1px solid #cbd5e1; border-radius: 8px; font-weight: 600; font-size: 0.88rem; text-decoration: none;">View ${cityShortName} Guide <i class="fa-solid fa-arrow-right" style="font-size: 0.75rem;"></i></a>`;
+
+    return `
+            <section id="pickup" class="en-pickup-section">
+                <div class="container" style="max-width: 1100px; padding: 0 15px;">
+                    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.5rem; margin-bottom: 1.15rem;">
+                        <div>
+                            <span style="display: inline-block; background: #90B4CE; color: #ffffff; padding: 0.22rem 0.75rem; border-radius: 4px; font-weight: 800; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.45rem;">Today's Pickup</span>
+                            <h2 style="font-size: 1.55rem; color: #0f172a; margin: 0;">Today's Featured Stay</h2>
+                        </div>
+                        <p style="margin: 0; font-size: 0.85rem; color: #64748b;">Daily curated pick (${jstDateStr} JST)</p>
+                    </div>
+
+                    <div class="en-pickup-card">
+                        <div class="en-pickup-visual" style="background-image: url('${bgImage}');">
+                            <div class="en-pickup-visual-inner">
+                                <span style="display: inline-block; background: rgba(255,255,255,0.2); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,0.35); color: #ffffff; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px; margin-bottom: 0.55rem;">
+                                    <i class="fa-solid fa-location-dot"></i> ${cityShortName}, Japan
+                                </span>
+                                <div style="font-size: 1.15rem; font-weight: 800; line-height: 1.35; text-shadow: 0 2px 8px rgba(0,0,0,0.45);">
+                                    ${hotel.area || cityShortName}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="en-pickup-info">
+                            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin-bottom: 0.6rem;">
+                                <span style="font-size: 0.78rem; font-weight: 800; color: #0284c7; letter-spacing: 0.05em; text-transform: uppercase;">PICKUP - ${cityShortName}</span>
+                                ${targetsHtml}
+                            </div>
+                            <h3 style="font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 0.7rem; line-height: 1.35;">${hotel.name_en}</h3>
+                            <div style="display: flex; flex-wrap: wrap; gap: 0.6rem 1.1rem; font-size: 0.85rem; color: #334155; font-weight: 600; margin-bottom: 0.85rem;">
+                                ${specs.map(s => `<span>${s}</span>`).join('')}
+                            </div>
+                            <p style="margin: 0; font-size: 0.94rem; color: #475569; line-height: 1.65;">${description}</p>
+                            <div class="en-pickup-actions">
+                                ${agodaBtn}
+                                ${tripBtn}
+                                ${guideBtn}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>`;
+}
+
+/**
  * 英語固定ページ（/en/, /en/about/, /en/privacy/）の定義一覧
  */
 const STATIC_EN_PAGES = [
@@ -440,6 +583,7 @@ const STATIC_EN_PAGES = [
         jaEquivalentPath: '/',
         heroBgImage: "url('/bg_tokyo_new.jpg')",
         getMainContentHtml: () => {
+            const pickupHtml = buildEnDailyPickupHtml();
             const destinationsGridHtml = buildEnDestinationsGridHtml();
             const guidesGridHtml = buildEnGuidesGridHtml();
             return `
@@ -462,6 +606,8 @@ const STATIC_EN_PAGES = [
                     </p>
                 </div>
             </section>
+
+            ${pickupHtml}
 
             <section id="destinations" style="padding: 1rem 0 2rem;">
                 <div class="container" style="max-width: 1100px; padding: 0 15px;">
