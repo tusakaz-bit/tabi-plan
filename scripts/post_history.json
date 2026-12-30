@@ -1,5 +1,341 @@
 [
   {
+    "hotelNo": 2256,
+    "hotelName": "ホテルベルマーレ",
+    "postedAt": "2026-12-30T02:10:03.153Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 135911,
+    "hotelName": "ペットと泊まれる宿・弁天館",
+    "postedAt": "2026-12-30T02:10:03.152Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 191572,
+    "hotelName": "ホテルトーイン京都",
+    "postedAt": "2026-12-30T02:10:03.151Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 176620,
+    "hotelName": "与那原ホテル　ＳＵＮＲＩＺＥ・ＯＣＥＡＮ",
+    "postedAt": "2026-12-30T02:09:57.629Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 183254,
+    "hotelName": "アルファベッドイン那覇国際通りＥＡＳＴ",
+    "postedAt": "2026-12-30T02:09:35.433Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 184184,
+    "hotelName": "ホテル・アンドルームス札幌すすきの",
+    "postedAt": "2026-12-30T02:09:18.334Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 137031,
+    "hotelName": "ダイワロイネットホテル札幌すすきの",
+    "postedAt": "2026-12-30T02:09:00.362Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182423,
+    "hotelName": "天然温泉　加賀の宝泉　御宿　野乃金沢（ドーミーイン・御宿野乃　ホテルズグループ）",
+    "postedAt": "2026-12-30T02:05:09.579Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 187154,
+    "hotelName": "Ａｌｂａ　ＨＯＴＥＬ　＆　Ｇｌａｍｐｉｎｇ",
+    "postedAt": "2026-12-29T04:01:19.491Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 70215,
+    "hotelName": "ホテルマイステイズ福岡天神南",
+    "postedAt": "2026-12-29T04:01:19.491Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 10863,
+    "hotelName": "千草ホテル",
+    "postedAt": "2026-12-29T04:01:19.490Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 177528,
+    "hotelName": "ホテルアマネク京都河原町五条",
+    "postedAt": "2026-12-29T04:01:14.016Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 158776,
+    "hotelName": "相鉄フレッサイン　京都駅八条口",
+    "postedAt": "2026-12-29T04:00:54.398Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 10695,
+    "hotelName": "ホテル　ブーゲンビリア新宿（旧ホテル　ラ・ガール・ドゥ・ラ　ヴィー新宿）",
+    "postedAt": "2026-12-29T04:00:33.472Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 716,
+    "hotelName": "ホテルマイステイズプレミア浜松町",
+    "postedAt": "2026-12-29T04:00:15.185Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 15901,
+    "hotelName": "金沢シティホテル",
+    "postedAt": "2026-12-29T03:56:25.040Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 14471,
+    "hotelName": "志賀の郷温泉　いこいの村　能登半島",
+    "postedAt": "2026-12-28T01:30:25.888Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 9707,
+    "hotelName": "和倉温泉　宿守屋寿苑",
+    "postedAt": "2026-12-28T01:30:25.887Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 4817,
+    "hotelName": "一里野高原ホテル　ろあん",
+    "postedAt": "2026-12-28T01:30:25.886Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 160925,
+    "hotelName": "ホテルコード心斎橋",
+    "postedAt": "2026-12-28T01:30:18.733Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 199127,
+    "hotelName": "Ｒｉｔａ　Ｈｏｔｅｌ　Ｎａｍｂａ",
+    "postedAt": "2026-12-28T01:29:58.624Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182440,
+    "hotelName": "アパホテル〈新大阪駅前タワー〉",
+    "postedAt": "2026-12-28T01:29:39.189Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 181074,
+    "hotelName": "グランドべース福岡天神",
+    "postedAt": "2026-12-28T01:29:20.234Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 167573,
+    "hotelName": "京王プレリアホテル京都烏丸五条",
+    "postedAt": "2026-12-28T01:25:29.270Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 183388,
+    "hotelName": "タッセルイン京都　河原町二条",
+    "postedAt": "2026-12-27T01:04:04.121Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 172256,
+    "hotelName": "ワシントンＲ＆Ｂホテル京都四条河原町",
+    "postedAt": "2026-12-27T01:04:04.121Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 166014,
+    "hotelName": "ホテルリソル京都　河原町三条",
+    "postedAt": "2026-12-27T01:04:04.120Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 180583,
+    "hotelName": "ホテル・トリフィート博多祇園",
+    "postedAt": "2026-12-27T01:03:56.646Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182107,
+    "hotelName": "ダイナスティホテル大阪",
+    "postedAt": "2026-12-27T01:03:38.073Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 79254,
+    "hotelName": "ホテル京阪　札幌",
+    "postedAt": "2026-12-27T01:03:19.194Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 37398,
+    "hotelName": "ビジネスホテル　マーキュリー",
+    "postedAt": "2026-12-27T01:03:02.547Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 165176,
+    "hotelName": "ホテルインターゲート京都　四条新町",
+    "postedAt": "2026-12-27T00:59:11.801Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 108333,
+    "hotelName": "東横ＩＮＮ福岡天神",
+    "postedAt": "2026-12-26T01:33:06.385Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 70206,
+    "hotelName": "ホテル天神プレイス",
+    "postedAt": "2026-12-26T01:33:06.384Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 167925,
+    "hotelName": "フォレストテラス天神南",
+    "postedAt": "2026-12-26T01:33:06.384Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 144936,
+    "hotelName": "ＫＡＲＩＹＵＳＨＩ　ＬＣＨ．Ｉｚｕｍｉｚａｋｉ　県庁前",
+    "postedAt": "2026-12-26T01:33:01.715Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 28626,
+    "hotelName": "福知山サンホテル",
+    "postedAt": "2026-12-26T01:32:43.397Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 187154,
+    "hotelName": "Ａｌｂａ　ＨＯＴＥＬ　＆　Ｇｌａｍｐｉｎｇ",
+    "postedAt": "2026-12-26T01:32:26.111Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 14471,
+    "hotelName": "志賀の郷温泉　いこいの村　能登半島",
+    "postedAt": "2026-12-26T01:32:07.392Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 182567,
+    "hotelName": "ＦＯＲＺＡ　ホテルフォルツァ京都四条河原町",
+    "postedAt": "2026-12-26T01:28:21.048Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 178310,
+    "hotelName": "美川温泉　元湯　ほんだ",
+    "postedAt": "2026-12-25T01:40:15.793Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 182423,
+    "hotelName": "天然温泉　加賀の宝泉　御宿　野乃金沢（ドーミーイン・御宿野乃　ホテルズグループ）",
+    "postedAt": "2026-12-25T01:40:15.793Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 199082,
+    "hotelName": "天然温泉　碧宝の湯　ドーミーイン小松（２０２６年７月３日オープン）",
+    "postedAt": "2026-12-25T01:40:15.792Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 181418,
+    "hotelName": "ＦＩＲＳＴ　ＳＴＡＹ　ＡＴ　ＫＹＯＴＯ　ＫＡＷＡＲＡＭＡＣＨＩ（旧：清栄ホテル　京都河原町）",
+    "postedAt": "2026-12-25T01:40:09.767Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 17701,
+    "hotelName": "博多グリーンホテル天神",
+    "postedAt": "2026-12-25T01:39:52.346Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 9335,
+    "hotelName": "ＫＫＲホテル金沢（国家公務員共済組合連合会金沢共済会館）",
+    "postedAt": "2026-12-25T01:39:34.187Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 50577,
+    "hotelName": "金沢・深谷温泉　元湯石屋　能舞台のある秘湯の一軒宿",
+    "postedAt": "2026-12-25T01:39:15.830Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 76404,
+    "hotelName": "天然温泉　御笠の湯　ドーミーイン博多祇園",
+    "postedAt": "2026-12-25T01:35:29.385Z",
+    "category": "pickup"
+  },
+  {
+    "hotelNo": 184919,
+    "hotelName": "ゲストルーム心音ー金澤表参道ー",
+    "postedAt": "2026-12-24T01:42:16.226Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 15751,
+    "hotelName": "ホテル金沢　兼六荘",
+    "postedAt": "2026-12-24T01:42:16.225Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 176935,
+    "hotelName": "ホテルアマネク金沢",
+    "postedAt": "2026-12-24T01:42:16.224Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 179694,
+    "hotelName": "ハイアット　セントリック　金沢",
+    "postedAt": "2026-12-24T01:42:06.947Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 165979,
+    "hotelName": "ＤＥＬ　ｓｔｙｌｅ　福岡西中洲　（旧ダイワロイネットホテル福岡西中州）",
+    "postedAt": "2026-12-24T01:41:49.743Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 7251,
+    "hotelName": "ホテルクリオコート博多",
+    "postedAt": "2026-12-24T01:41:32.682Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 177055,
+    "hotelName": "ＴＨＥ　Ｌ．Ａ．ＭＡＲＴ　ＨＯＴＥＬ　ＫＹＯＴＯ",
+    "postedAt": "2026-12-24T01:41:15.332Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 195942,
+    "hotelName": "ラ・ジェント・ホテル沖縄那覇",
+    "postedAt": "2026-12-24T01:37:21.453Z",
+    "category": "pickup"
+  },
+  {
     "hotelNo": 171901,
     "hotelName": "ｗａｃａｓａ　旅音",
     "postedAt": "2026-12-23T01:38:18.162Z",
