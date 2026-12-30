@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 2256,
+    "hotelName": "ホテルベルマーレ",
+    "postedAt": "2026-12-30T02:10:03.153Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 135911,
+    "hotelName": "ペットと泊まれる宿・弁天館",
+    "postedAt": "2026-12-30T02:10:03.152Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 191572,
+    "hotelName": "ホテルトーイン京都",
+    "postedAt": "2026-12-30T02:10:03.151Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 176620,
+    "hotelName": "与那原ホテル　ＳＵＮＲＩＺＥ・ＯＣＥＡＮ",
+    "postedAt": "2026-12-30T02:09:57.629Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 183254,
+    "hotelName": "アルファベッドイン那覇国際通りＥＡＳＴ",
+    "postedAt": "2026-12-30T02:09:35.433Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 184184,
+    "hotelName": "ホテル・アンドルームス札幌すすきの",
+    "postedAt": "2026-12-30T02:09:18.334Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 137031,
+    "hotelName": "ダイワロイネットホテル札幌すすきの",
+    "postedAt": "2026-12-30T02:09:00.362Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 182423,
     "hotelName": "天然温泉　加賀の宝泉　御宿　野乃金沢（ドーミーイン・御宿野乃　ホテルズグループ）",
     "postedAt": "2026-12-30T02:05:09.579Z",
