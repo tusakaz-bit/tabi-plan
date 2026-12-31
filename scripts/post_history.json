@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 2770,
+    "hotelName": "アートホテル石垣島＜石垣島＞",
+    "postedAt": "2026-12-31T01:58:40.973Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 172063,
+    "hotelName": "Ｂ＆Ｂタンデム",
+    "postedAt": "2026-12-31T01:58:40.972Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 188469,
+    "hotelName": "ＲｅｓｏｒｔＶｉｌｌａーＫＡＰＵＫＡ＜古宇利島＞",
+    "postedAt": "2026-12-31T01:58:40.972Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 178484,
+    "hotelName": "ベストウェスタンプラス福岡天神南",
+    "postedAt": "2026-12-31T01:58:26.029Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 201837,
+    "hotelName": "ＩＮＮＥＳＴ　博多",
+    "postedAt": "2026-12-31T01:58:07.954Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 167127,
+    "hotelName": "ダイヤモンド京都ソサエティ",
+    "postedAt": "2026-12-31T01:57:50.377Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 177736,
+    "hotelName": "ＭＩＭＡＲＵ京都河原町五条",
+    "postedAt": "2026-12-31T01:57:33.308Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 181992,
     "hotelName": "ｈｏｔｅｌ　ＭＯＮｄａｙ　京都丸太町",
     "postedAt": "2026-12-31T01:53:42.103Z",
