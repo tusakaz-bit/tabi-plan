@@ -137,7 +137,7 @@ function writeEnHtmlSafely(relativeEnPath, htmlContent) {
 /**
  * 共通レイアウト（ヘッダー・フッター・SEOタグ）を適用してHTMLを完成させる汎用レンダラー
  */
-function renderEnPage({ enPath, jaEquivalentPath, title, metaDescription, ogImage, heroBgImage, mainContentHtml }) {
+function renderEnPage({ enPath, jaEquivalentPath, title, metaDescription, ogType, ogImage, heroBgImage, mainContentHtml }) {
     const templateHtml = fs.readFileSync(EN_GUIDE_TEMPLATE_PATH, 'utf8');
     const { headerTemplate, footerHtml } = loadEnPartials();
     const { canonicalUrl, metaTagsHtml } = buildEnSeoMetaTags(enPath, jaEquivalentPath);
@@ -152,6 +152,7 @@ function renderEnPage({ enPath, jaEquivalentPath, title, metaDescription, ogImag
         '{{CANONICAL_URL}}': canonicalUrl,
         '{{PAGE_TITLE}}': title,
         '{{META_DESCRIPTION}}': metaDescription || '',
+        '{{OG_TYPE}}': ogType || 'article',
         '{{OG_IMAGE}}': ogImage || `${BASE_URL}/bg_tokyo_new.jpg`,
         '{{HERO_BG_IMAGE}}': heroBgImage || "url('/bg_tokyo_new.jpg')",
         '{{HEADER}}': headerHtml,
@@ -578,8 +579,9 @@ const STATIC_EN_PAGES = [
         enPath: '/en/',
         sitemapPriority: '0.9',
         sitemapChangefreq: 'weekly',
-        title: 'TABI-PLAN | Curated Clean & High-Value Hotels Across Japan',
-        metaDescription: 'Discover handpicked, clean, and well-located hotels across Tokyo, Kyoto, Osaka, Kanazawa, and all 7 prefectures of Kyushu (Fukuoka, Kumamoto, Oita, Nagasaki, Kagoshima, Miyazaki, and Saga).',
+        ogType: 'website',
+        title: 'Where to Stay in Japan: Best Clean & Value Hotels Near Stations | TABI-PLAN',
+        metaDescription: 'Find handpicked, clean hotels near major stations in Tokyo, Kyoto, Osaka, Kanazawa & Kyushu. Compare top-rated value stays for solo travelers, couples, and families.',
         jaEquivalentPath: '/',
         heroBgImage: "url('/bg_tokyo_new.jpg')",
         getMainContentHtml: () => {
@@ -877,6 +879,7 @@ function buildEnStaticPages() {
             jaEquivalentPath: page.jaEquivalentPath,
             title: page.title,
             metaDescription: page.metaDescription,
+            ogType: page.ogType || 'article',
             ogImage: `${BASE_URL}/bg_tokyo_new.jpg`,
             heroBgImage: page.heroBgImage,
             mainContentHtml: contentHtml
