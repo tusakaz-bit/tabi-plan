@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 37398,
+    "hotelName": "ビジネスホテル　マーキュリー",
+    "postedAt": "2027-01-01T02:12:04.377Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 5926,
+    "hotelName": "八丈ビューホテル　＜八丈島＞",
+    "postedAt": "2027-01-01T02:12:04.376Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 24573,
+    "hotelName": "プラザイン羽村",
+    "postedAt": "2027-01-01T02:12:04.375Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 181851,
+    "hotelName": "ホテルリファレンス天神３",
+    "postedAt": "2027-01-01T02:11:55.756Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 18391,
+    "hotelName": "アパホテル〈金沢中央〉",
+    "postedAt": "2027-01-01T02:11:37.604Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 263,
+    "hotelName": "ＡＮＡクラウンプラザホテル金沢　ｂｙ　ＩＨＧ",
+    "postedAt": "2027-01-01T02:11:20.272Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 9004,
+    "hotelName": "金沢白鳥路　ホテル山楽",
+    "postedAt": "2027-01-01T02:11:02.912Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 167,
     "hotelName": "ホテル日航大阪",
     "postedAt": "2027-01-01T02:07:16.841Z",
