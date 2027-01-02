@@ -1,5 +1,47 @@
 [
   {
+    "hotelNo": 12570,
+    "hotelName": "カントリーイン　ミルキーハウス",
+    "postedAt": "2027-01-02T02:13:04.266Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 139962,
+    "hotelName": "ザ　レイクビュー　ＴＯＹＡ　乃の風リゾート",
+    "postedAt": "2027-01-02T02:13:04.261Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 50747,
+    "hotelName": "天然温泉プレミアホテル―ＣＡＢＩＮ―札幌",
+    "postedAt": "2027-01-02T02:13:04.260Z",
+    "category": "hatena"
+  },
+  {
+    "hotelNo": 28626,
+    "hotelName": "福知山サンホテル",
+    "postedAt": "2027-01-02T02:13:00.253Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 10863,
+    "hotelName": "千草ホテル",
+    "postedAt": "2027-01-02T02:12:42.768Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 4817,
+    "hotelName": "一里野高原ホテル　ろあん",
+    "postedAt": "2027-01-02T02:12:25.552Z",
+    "category": "x_post"
+  },
+  {
+    "hotelNo": 75325,
+    "hotelName": "天然温泉　御所の湯　スーパーホテル京都・四条河原町",
+    "postedAt": "2027-01-02T02:12:08.053Z",
+    "category": "x_post"
+  },
+  {
     "hotelNo": 14019,
     "hotelName": "石狩の湯　ドーミーインＰＲＥＭＩＵＭ札幌（ドーミーイン・御宿野乃　ホテルズグループ）",
     "postedAt": "2027-01-02T02:08:16.699Z",
